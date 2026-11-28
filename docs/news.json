@@ -1,14 +1,113 @@
 {
-  "last_updated": "2026-11-28T14:13:27.860091",
+  "last_updated": "2026-11-28T22:02:08.121841",
   "stats": {
     "zhkh": 2,
     "mchs": 3,
-    "works": 0,
+    "works": 1,
     "events": 0,
-    "news": 115,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "ce1826976b04",
+      "title": "Министерство труда Британии заявило о кибератаке на систему",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145122",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.11 22:01",
+      "parsed_at": "2026-11-28T22:01:39.508418"
+    },
+    {
+      "id": "90f0f8d28dd6",
+      "title": "Трое погибли и трое пострадали при атаке ВСУ на восточную часть Луганска",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145123",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.11 22:01",
+      "parsed_at": "2026-11-28T22:01:39.508408"
+    },
+    {
+      "id": "ab2a9a829316",
+      "title": "За день над Россией сбили 83 беспилотника",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145124",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.11 22:01",
+      "parsed_at": "2026-11-28T22:01:39.508397"
+    },
+    {
+      "id": "302a94dcb32b",
+      "title": "Нетаньяху заявил о готовности стать премьером Израиля в ротации после Айзенкота",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145126",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.11 22:01",
+      "parsed_at": "2026-11-28T22:01:39.508379"
+    },
+    {
+      "id": "e478823e8477",
+      "title": "Аэропорт Кельн/Бонн не работал больше двух часов из-за дрона",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145127",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.11 22:01",
+      "parsed_at": "2026-11-28T22:01:39.508368"
+    },
+    {
+      "id": "63c14762afbf",
+      "title": "В Луганске запустили два пункта обогрева после атаки ВСУ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145129",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.11 22:01",
+      "parsed_at": "2026-11-28T22:01:39.508356"
+    },
+    {
+      "id": "e384ec3668b3",
+      "title": "ТАСС: дело экс-замгубернатора ЯНАО связано с его работой в дирекции капстроительства",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145130",
+      "source": "kommersant.ru",
+      "category": "works",
+      "is_urgent": false,
+      "published_at": "28.11 22:01",
+      "parsed_at": "2026-11-28T22:01:39.508346"
+    },
+    {
+      "id": "5fe351f65511",
+      "title": "В лесу Карелии нашли тело 14-летней девочки со следами удушения и ранами от ножа",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145131",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.11 22:01",
+      "parsed_at": "2026-11-28T22:01:39.508334"
+    },
+    {
+      "id": "92a5c30fcff5",
+      "title": "Во Внуково ввели временные ограничения",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145132",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.11 22:01",
+      "parsed_at": "2026-11-28T22:01:39.508312"
+    },
     {
       "id": "78781034a881",
       "title": "В ЛНР задержали подозреваемого в работе на СБУ",
@@ -1229,105 +1328,6 @@
       "is_urgent": false,
       "published_at": "24.11 16:09",
       "parsed_at": "2026-11-24T16:09:04.130465"
-    },
-    {
-      "id": "5537f5966954",
-      "title": "Аузан встретился с Мальцевым перед передачей полномочий декана экономфака МГУ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129401",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.11 16:09",
-      "parsed_at": "2026-11-24T16:09:04.130454"
-    },
-    {
-      "id": "c14d5061f3ce",
-      "title": "«Т-Технологии» направили ЦИАН оферту на выкуп акций по 993 рублей за штуку",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129412",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.11 16:09",
-      "parsed_at": "2026-11-24T16:09:04.130443"
-    },
-    {
-      "id": "ea73529d3948",
-      "title": "В Китае к смертной казни за шпионаж приговорили чиновника по фамилии Ма",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129390",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.11 16:09",
-      "parsed_at": "2026-11-24T16:09:04.130421"
-    },
-    {
-      "id": "68652efdce4a",
-      "title": "Схваченного в Мексике наркобарона Эль Чапо Исидро не экстрадируют в США",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129404",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.11 16:09",
-      "parsed_at": "2026-11-24T16:09:04.130410"
-    },
-    {
-      "id": "04212d734911",
-      "title": "Израиль ликвидировал главу службы внутренней безопасности «Хамаса»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129418",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.11 16:09",
-      "parsed_at": "2026-11-24T16:09:04.130399"
-    },
-    {
-      "id": "ebb46b27c613",
-      "title": "«Одиссея» Кристофера Нолана лидирует в шорт-листах Critics Choice Awards",
-      "desc": "",
-      "url": "https://www.myweekend.ru/doc/9128845",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.11 16:09",
-      "parsed_at": "2026-11-24T16:09:04.130387"
-    },
-    {
-      "id": "408acb6ead5c",
-      "title": "Фонд рассчитывает зарабатывать на продаже углеродных единиц",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129287",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.11 16:09",
-      "parsed_at": "2026-11-24T16:09:04.130373"
-    },
-    {
-      "id": "9108b270a72c",
-      "title": "Экспорт нефти по нерегулярным направлениям из России вырос почти на 75%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129341",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.11 16:09",
-      "parsed_at": "2026-11-24T16:09:04.130348"
-    },
-    {
-      "id": "4bb87f9ff076",
-      "title": "Премьер Пакистана прилетит в Россию 30 ноября",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9128569",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.11 05:42",
-      "parsed_at": "2026-11-24T05:42:33.308686"
     }
   ]
 }
