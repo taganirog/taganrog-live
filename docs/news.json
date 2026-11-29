@@ -1,14 +1,113 @@
 {
-  "last_updated": "2026-11-29T03:45:22.429651",
+  "last_updated": "2026-11-29T11:12:09.568688",
   "stats": {
-    "zhkh": 2,
+    "zhkh": 1,
     "mchs": 4,
     "works": 1,
     "events": 0,
-    "news": 113,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "79706061bb84",
+      "title": "Умер сооснователь The Beach Boys Майк Лав",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145192",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 11:11",
+      "parsed_at": "2026-11-29T11:11:41.299453"
+    },
+    {
+      "id": "50651336dc8f",
+      "title": "Минобороны: ВС РФ поразили логистический центр «Мирс» в Одессе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145198",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 11:11",
+      "parsed_at": "2026-11-29T11:11:41.299444"
+    },
+    {
+      "id": "6782025c3eed",
+      "title": "Минобороны сообщило об уничтожении более 1 тыс. беспилотников за ночь",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145199",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 11:11",
+      "parsed_at": "2026-11-29T11:11:41.299434"
+    },
+    {
+      "id": "cb7c6c3bf87f",
+      "title": "Onet: Польша готова задействовать войска в случае нападения на страны Балтии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145204",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 11:11",
+      "parsed_at": "2026-11-29T11:11:41.299423"
+    },
+    {
+      "id": "bcb1766f835f",
+      "title": "Более 1,5 млн родителей смогут получить семейную налоговую выплату в 2027 году",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145205",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 11:11",
+      "parsed_at": "2026-11-29T11:11:41.299402"
+    },
+    {
+      "id": "eeba9bd80345",
+      "title": "Тольятти подвергся массированной атаке беспилотников",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145207",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 11:11",
+      "parsed_at": "2026-11-29T11:11:41.299390"
+    },
+    {
+      "id": "40514fcf9826",
+      "title": "Токен криптопроекта семьи Трампа подешевел более чем вдвое за сутки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145210",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 11:11",
+      "parsed_at": "2026-11-29T11:11:41.299377"
+    },
+    {
+      "id": "885720528f7a",
+      "title": "Соцфонд: пособие беременным студенткам и аспиранткам — около 100 тыс. рублей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145214",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 11:11",
+      "parsed_at": "2026-11-29T11:11:41.299365"
+    },
+    {
+      "id": "a9a094534a66",
+      "title": "Канада лишилась двух этапов Кубка мира по водным видам спорта",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145213",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 11:11",
+      "parsed_at": "2026-11-29T11:11:41.299342"
+    },
     {
       "id": "fd40bd814826",
       "title": "Выставочный бой Мейвезера в Бангкоке отменили из-за правовых рисков",
@@ -1229,105 +1328,6 @@
       "is_urgent": false,
       "published_at": "25.11 08:33",
       "parsed_at": "2026-11-25T08:33:21.671047"
-    },
-    {
-      "id": "d0a0008dbb7f",
-      "title": "Один человек погиб при атаке БПЛА на Самарскую область",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129834",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 08:33",
-      "parsed_at": "2026-11-25T08:33:21.671029"
-    },
-    {
-      "id": "fbee902760fc",
-      "title": "В МИД Польши предостерегли от эскалации в отношениях с Россией",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129815",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 08:33",
-      "parsed_at": "2026-11-25T08:33:21.671012"
-    },
-    {
-      "id": "366340696cf1",
-      "title": "Лесная служба США обнародовала архивные данные о Бигфуте",
-      "desc": "",
-      "url": "https://www.myweekend.ru/doc/9129576",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 08:33",
-      "parsed_at": "2026-11-25T08:33:21.670975"
-    },
-    {
-      "id": "50636e7dfff6",
-      "title": "Спрос на путешествия в Старый Свет вырос на 6%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129622",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "25.11 08:33",
-      "parsed_at": "2026-11-25T08:33:21.670949"
-    },
-    {
-      "id": "0514ea8937c9",
-      "title": "Минобороны России сообщило об ударе по энергетике и транспорту на Украине",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129845",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 08:33",
-      "parsed_at": "2026-11-25T08:33:21.670924"
-    },
-    {
-      "id": "19a973cf7a47",
-      "title": "FT: Трамп отложил идею о бизнес-сделках США с Россией ради мира на Украине",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129851",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 08:33",
-      "parsed_at": "2026-11-25T08:33:21.670905"
-    },
-    {
-      "id": "62bf00da7152",
-      "title": "Иран сообщил о подрыве двух нефтетанкеров в Ормузском проливе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129843",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 08:33",
-      "parsed_at": "2026-11-25T08:33:21.670883"
-    },
-    {
-      "id": "70f00b11697d",
-      "title": "Чукотка лидирует по размеру социальных пенсий в России",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129849",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 08:33",
-      "parsed_at": "2026-11-25T08:33:21.670854"
-    },
-    {
-      "id": "c52a37584c65",
-      "title": "Ирак потерял более $300 млрд из-за прекращения поставок нефти из Курдистана",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129768",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 02:09",
-      "parsed_at": "2026-11-25T02:09:42.943589"
     }
   ]
 }
