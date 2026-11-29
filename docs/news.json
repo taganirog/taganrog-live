@@ -1,14 +1,113 @@
 {
-  "last_updated": "2026-11-28T22:02:08.121841",
+  "last_updated": "2026-11-29T03:45:22.429651",
   "stats": {
     "zhkh": 2,
-    "mchs": 3,
+    "mchs": 4,
     "works": 1,
     "events": 0,
-    "news": 114,
+    "news": 113,
     "total": 120
   },
   "items": [
+    {
+      "id": "fd40bd814826",
+      "title": "Выставочный бой Мейвезера в Бангкоке отменили из-за правовых рисков",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145146",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 03:44",
+      "parsed_at": "2026-11-29T03:44:53.739968"
+    },
+    {
+      "id": "dc862b6a006d",
+      "title": "Бывшая порноактриса Чиччолина объявила о намерении баллотироваться в мэры Рима",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145147",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 03:44",
+      "parsed_at": "2026-11-29T03:44:53.739958"
+    },
+    {
+      "id": "41576dcf3243",
+      "title": "На подлете к Москве сбили 17 беспилотников",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145148",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 03:44",
+      "parsed_at": "2026-11-29T03:44:53.739948"
+    },
+    {
+      "id": "11ebfe197655",
+      "title": "ВМС Ирана сообщили о подрыве танкера на мине к востоку от Ормузского пролива",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145149",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 03:44",
+      "parsed_at": "2026-11-29T03:44:53.739930"
+    },
+    {
+      "id": "3d6debe613e3",
+      "title": "Жители Тайваня проголосовали за отмену безъядерного статуса острова",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145150",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 03:44",
+      "parsed_at": "2026-11-29T03:44:53.739920"
+    },
+    {
+      "id": "cee40d43a6b0",
+      "title": "Пожар на складе в подмосковных Химках локализовали на площади 11 тыс. кв. м",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145151",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "29.11 03:44",
+      "parsed_at": "2026-11-29T03:44:53.739910"
+    },
+    {
+      "id": "a47d480bd474",
+      "title": "В Индии полиция применила водометы против протестующих у офиса Meta*",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145152",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 03:44",
+      "parsed_at": "2026-11-29T03:44:53.739900"
+    },
+    {
+      "id": "bbeb25727138",
+      "title": "В РПЦ рассказали об интересе патриарха Кирилла к ИИ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145153",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 03:44",
+      "parsed_at": "2026-11-29T03:44:53.739889"
+    },
+    {
+      "id": "9337377f75d0",
+      "title": "Минтранс поддержал создание единого черного списка авиадебоширов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145154",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 03:44",
+      "parsed_at": "2026-11-29T03:44:53.739871"
+    },
     {
       "id": "ce1826976b04",
       "title": "Министерство труда Британии заявило о кибератаке на систему",
@@ -1229,105 +1328,6 @@
       "is_urgent": false,
       "published_at": "25.11 02:09",
       "parsed_at": "2026-11-25T02:09:42.943589"
-    },
-    {
-      "id": "d4233e23e9d5",
-      "title": "Дефицит свободных средств у банков достиг 3,3 трлн руб.",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129594",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 02:09",
-      "parsed_at": "2026-11-25T02:09:42.943570"
-    },
-    {
-      "id": "a6ce5c612897",
-      "title": "Продажи зимних шин перетекают на лето",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129597",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 02:09",
-      "parsed_at": "2026-11-25T02:09:42.943552"
-    },
-    {
-      "id": "586eead375db",
-      "title": "Единороссы привлекут гражданских активистов к реализации своей предвыборной программы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129613",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 02:09",
-      "parsed_at": "2026-11-25T02:09:42.943510"
-    },
-    {
-      "id": "b2f0d00a1bb9",
-      "title": "Снижение спроса на детские товары замедлилось до 2%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129619",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 02:09",
-      "parsed_at": "2026-11-25T02:09:42.943488"
-    },
-    {
-      "id": "42b84e80b422",
-      "title": "В следующем сезоне сбор пшеницы может сократиться на 6,8–8,3%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129641",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 02:09",
-      "parsed_at": "2026-11-25T02:09:42.943468"
-    },
-    {
-      "id": "c6b614adf0de",
-      "title": "НПФ раскритиковали законопроект о переводе средств ОПС в ПДС",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129715",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 02:09",
-      "parsed_at": "2026-11-25T02:09:42.943450"
-    },
-    {
-      "id": "41b38e1d2882",
-      "title": "«Реал» по-прежнему не теряет очки в Лиге чемпионов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129769",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 02:09",
-      "parsed_at": "2026-11-25T02:09:42.943430"
-    },
-    {
-      "id": "9403096258c3",
-      "title": "При атаке на порт в Ливии погибли двое военнослужащих",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129770",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 02:09",
-      "parsed_at": "2026-11-25T02:09:42.943401"
-    },
-    {
-      "id": "525b6f3c6b8a",
-      "title": "Госдума одобрила законопроект о списании долгов участников СВО",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129419",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.11 16:09",
-      "parsed_at": "2026-11-24T16:09:04.130465"
     }
   ]
 }
