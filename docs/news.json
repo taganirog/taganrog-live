@@ -1,14 +1,179 @@
 {
-  "last_updated": "2026-11-29T20:03:33.811541",
+  "last_updated": "2026-11-30T02:15:47.361662",
   "stats": {
     "zhkh": 1,
-    "mchs": 2,
+    "mchs": 4,
     "works": 1,
     "events": 0,
-    "news": 116,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "b1d067ddc8bb",
+      "title": "Юристы изучили практику «нормы-киллера» о снятии с выборов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9144595",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:18.997227"
+    },
+    {
+      "id": "0a65af870cb7",
+      "title": "Сторонники запрещения ядерного оружия постараются громко заявить о себе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145200",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:18.997210"
+    },
+    {
+      "id": "bff04db8c2fb",
+      "title": "Для печатных плат определят два уровня локализации",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145231",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:18.997193"
+    },
+    {
+      "id": "e1f64e045f97",
+      "title": "Единороссам поручено отпраздновать юбилей партии без «казенщины»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145333",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:18.997160"
+    },
+    {
+      "id": "e82aa22caee9",
+      "title": "Мониторинг малого бизнеса",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145341",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:18.997142"
+    },
+    {
+      "id": "a32926b9ea7b",
+      "title": "Количество тату-студий за год выросло на 9%",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145392",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:18.997125"
+    },
+    {
+      "id": "4017ab33aec8",
+      "title": "Ladoga начнет выпуск сладких настоек под брендом «Царская»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145393",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:18.997107"
+    },
+    {
+      "id": "0218a7904c22",
+      "title": "В ЕЦБ полагают, что выход Великобритании из ЕС сократил темпы роста ее экономики",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145431",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:18.997086"
+    },
+    {
+      "id": "9e82a3d7a46c",
+      "title": "Премьер Испании Педро Санчес признал поражение на парламентских выборах",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145498",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:18.997057"
+    },
+    {
+      "id": "aea370a444ee",
+      "title": "происшествия в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/proishestvia-v-taganroge",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:02.494905"
+    },
+    {
+      "id": "2c7952f8718b",
+      "title": "Транспорт в Ростове-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/transport-in-rostov",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:02.494654"
+    },
+    {
+      "id": "a6ce80a572fd",
+      "title": "Расписание рейсов аэропорта Ростова-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/aeroport-rostov-na-donu-raspisanie-reysov-onlayn-tablo-prileta-i-vyleta-samoletov",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:02.494633"
+    },
+    {
+      "id": "30e0fde45105",
+      "title": "Погода в Ростове-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
+      "source": "mytaganrog.com",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:02.494609"
+    },
+    {
+      "id": "71ba29294f6c",
+      "title": "Транспорт в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:02.494576"
+    },
+    {
+      "id": "5ebc7cabc5ee",
+      "title": "Погода в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/pogoda-v-taganroge",
+      "source": "mytaganrog.com",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "30.11 02:15",
+      "parsed_at": "2026-11-30T02:15:02.494537"
+    },
     {
       "id": "0a0252b2c5aa",
       "title": "Ущерб по делу о хищении средств «Роснано» составил около 770 млн рублей",
@@ -1163,171 +1328,6 @@
       "is_urgent": false,
       "published_at": "26.11 03:47",
       "parsed_at": "2026-11-26T03:47:46.371278"
-    },
-    {
-      "id": "7e95d1429185",
-      "title": "Как интегрировать ИИ-агентов и создавать персональные продукты для клиентов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9128040",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 03:47",
-      "parsed_at": "2026-11-26T03:47:46.371264"
-    },
-    {
-      "id": "2fc88e80eb45",
-      "title": "Из чего складывается технологический и организационный фундамент AI-native компании",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9128042",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 03:47",
-      "parsed_at": "2026-11-26T03:47:46.371251"
-    },
-    {
-      "id": "a560a8483998",
-      "title": "Как меняются полномочия и мотивация при переходе к контролю результата",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9128043",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 03:47",
-      "parsed_at": "2026-11-26T03:47:46.371226"
-    },
-    {
-      "id": "863745c5a2f3",
-      "title": "Как выбрать первый процесс для пилота, ограничить риски и масштабировать опыт",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9128047",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 03:47",
-      "parsed_at": "2026-11-26T03:47:46.371212"
-    },
-    {
-      "id": "82168b174916",
-      "title": "Почему ИИ-пилоты не окупаются и как оценить полную стоимость решения",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9128050",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 03:47",
-      "parsed_at": "2026-11-26T03:47:46.371199"
-    },
-    {
-      "id": "20de3e1005d2",
-      "title": "Как цифровые представители компаний будут находить, проверять и заключать сделки в сети",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9128056",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 03:47",
-      "parsed_at": "2026-11-26T03:47:46.371185"
-    },
-    {
-      "id": "1bd0b97b2436",
-      "title": "ИИ трансформирует бизнес-процессы, но стратегия и ответственность остаются за человеком",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9128058",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 03:47",
-      "parsed_at": "2026-11-26T03:47:46.371169"
-    },
-    {
-      "id": "c27e8ded99af",
-      "title": "Промзона Невинномысска подверглась атаке БПЛА",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9130808",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 03:47",
-      "parsed_at": "2026-11-26T03:47:46.371132"
-    },
-    {
-      "id": "647006a875b4",
-      "title": "Госдума поддержала проект о единоличном рассмотрении жалоб на заочные приговоры",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9130643",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:20.801343"
-    },
-    {
-      "id": "c7d9d8c3daa9",
-      "title": "Лапорта пригрозил Пересу иском о клевете из-за заявлений об «украденных титулах»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9130652",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:20.801326"
-    },
-    {
-      "id": "71d962540f0d",
-      "title": "Ассоциация владельцев кинотеатров предупредила о последствиях квотирования кино",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9130593",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:20.801308"
-    },
-    {
-      "id": "3f816f7cadb7",
-      "title": "Стоимость трудовых патентов для иностранцев в Москве увеличится",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9130636",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:20.801274"
-    },
-    {
-      "id": "dd74cf7742f5",
-      "title": "Всемирный русский народный собор открылся в храме Христа Спасителя",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9130564",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:20.801251"
-    },
-    {
-      "id": "05ece32eaaf9",
-      "title": "Леван Назаров консолидировал 20% акций ЦИАН",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9130653",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:20.801233"
-    },
-    {
-      "id": "5be598ee16ca",
-      "title": "В парке «Зарядье» открылась гостиница «Россия»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9130557",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:20.801216"
     }
   ]
 }
