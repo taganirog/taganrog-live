@@ -1,14 +1,113 @@
 {
-  "last_updated": "2026-11-29T11:12:09.568688",
+  "last_updated": "2026-11-29T20:03:33.811541",
   "stats": {
     "zhkh": 1,
-    "mchs": 4,
+    "mchs": 2,
     "works": 1,
     "events": 0,
-    "news": 114,
+    "news": 116,
     "total": 120
   },
   "items": [
+    {
+      "id": "0a0252b2c5aa",
+      "title": "Ущерб по делу о хищении средств «Роснано» составил около 770 млн рублей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145334",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 20:03",
+      "parsed_at": "2026-11-29T20:03:05.374257"
+    },
+    {
+      "id": "0643d9b79d7d",
+      "title": "Московский музей современного искусства отмечает 150-летие Петра Кончаловского",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145317",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 20:03",
+      "parsed_at": "2026-11-29T20:03:05.374242"
+    },
+    {
+      "id": "3072f1450da3",
+      "title": "Главные новости за выходные 28–29 ноября",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145372",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 20:03",
+      "parsed_at": "2026-11-29T20:03:05.374227"
+    },
+    {
+      "id": "3ffec4cba0a6",
+      "title": "Спортивный арбитражный суд объяснил допуск России",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145351",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 20:03",
+      "parsed_at": "2026-11-29T20:03:05.374198"
+    },
+    {
+      "id": "651b85161bdd",
+      "title": "Новак: формат «семерки» ОПЕК+ прекращает работу",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145412",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 20:03",
+      "parsed_at": "2026-11-29T20:03:05.374185"
+    },
+    {
+      "id": "05e1cac979a5",
+      "title": "Чиновники обсудили готовность к внедрению ИИ-агентов в экономику",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145410",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 20:03",
+      "parsed_at": "2026-11-29T20:03:05.374170"
+    },
+    {
+      "id": "88870fdf9c40",
+      "title": "На севере Турции упал беспилотник украинского производства",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145415",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 20:03",
+      "parsed_at": "2026-11-29T20:03:05.374154"
+    },
+    {
+      "id": "bb892c42ff5b",
+      "title": "Осужденный банкир Олег Власов оспаривает законность своего приговора",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145403",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 20:03",
+      "parsed_at": "2026-11-29T20:03:05.374135"
+    },
+    {
+      "id": "2b9e9d5bde1c",
+      "title": "В культурном центре «Дом» проиндексировали музыку",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145361",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.11 20:03",
+      "parsed_at": "2026-11-29T20:03:05.374108"
+    },
     {
       "id": "79706061bb84",
       "title": "Умер сооснователь The Beach Boys Майк Лав",
@@ -1229,105 +1328,6 @@
       "is_urgent": false,
       "published_at": "25.11 19:35",
       "parsed_at": "2026-11-25T19:35:20.801216"
-    },
-    {
-      "id": "8e5d0ab24e48",
-      "title": "На 88-м году жизни умерла супермодель Вера фон Лендорф",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9130651",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:20.801195"
-    },
-    {
-      "id": "8f5dbc79e7ce",
-      "title": "Долю Левана Назарова в ЦИАН оценили в 15 млрд рублей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9130658",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:20.801168"
-    },
-    {
-      "id": "aea370a444ee",
-      "title": "происшествия в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/proishestvia-v-taganroge",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:14.635975"
-    },
-    {
-      "id": "2c7952f8718b",
-      "title": "Транспорт в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/transport-in-rostov",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:14.635693"
-    },
-    {
-      "id": "a6ce80a572fd",
-      "title": "Расписание рейсов аэропорта Ростова-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/aeroport-rostov-na-donu-raspisanie-reysov-onlayn-tablo-prileta-i-vyleta-samoletov",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:14.635672"
-    },
-    {
-      "id": "30e0fde45105",
-      "title": "Погода в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:14.635647"
-    },
-    {
-      "id": "71ba29294f6c",
-      "title": "Транспорт в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:14.635614"
-    },
-    {
-      "id": "5ebc7cabc5ee",
-      "title": "Погода в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/pogoda-v-taganroge",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "25.11 19:35",
-      "parsed_at": "2026-11-25T19:35:14.635577"
-    },
-    {
-      "id": "be7a3da111ac",
-      "title": "Rapporteur: НАТО обеспокоено частым применением четвертой статьи альянса",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129833",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.11 08:33",
-      "parsed_at": "2026-11-25T08:33:21.671047"
     }
   ]
 }
