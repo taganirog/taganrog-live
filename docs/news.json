@@ -1,14 +1,113 @@
 {
-  "last_updated": "2026-11-30T02:15:47.361662",
+  "last_updated": "2026-11-30T07:23:59.574231",
   "stats": {
-    "zhkh": 1,
+    "zhkh": 2,
     "mchs": 4,
     "works": 1,
     "events": 0,
-    "news": 114,
+    "news": 113,
     "total": 120
   },
   "items": [
+    {
+      "id": "31a90a9555cd",
+      "title": "Китай отреагировал на выборы на Тайване новым призывом к воссоединению",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145514",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 07:23",
+      "parsed_at": "2026-11-30T07:23:30.970221"
+    },
+    {
+      "id": "0ae29c315653",
+      "title": "Жители Швейцарии проголосовали за запрет фейерверков и петард",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145515",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 07:23",
+      "parsed_at": "2026-11-30T07:23:30.970199"
+    },
+    {
+      "id": "eb15dc118a54",
+      "title": "Странам ОДКБ предложат правила применения своих РЭБ у союзников",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145516",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 07:23",
+      "parsed_at": "2026-11-30T07:23:30.970183"
+    },
+    {
+      "id": "f79eac0a9c7f",
+      "title": "Экспорт угля в Южную Корею с начала года вырос на 20%",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145375",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 07:23",
+      "parsed_at": "2026-11-30T07:23:30.970151"
+    },
+    {
+      "id": "aebef025d087",
+      "title": "Над Ленинградской областью за ночь сбили 15 украинских беспилотников",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145518",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 07:23",
+      "parsed_at": "2026-11-30T07:23:30.970134"
+    },
+    {
+      "id": "dca2b8c0ff37",
+      "title": "Эстония призвала запретить участие россиян в спортивных соревнованиях в ЕС",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145520",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 07:23",
+      "parsed_at": "2026-11-30T07:23:30.970117"
+    },
+    {
+      "id": "24f35e361904",
+      "title": "МВД предупредило о новой схеме мошенничества с «модернизацией домофонов»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145521",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 07:23",
+      "parsed_at": "2026-11-30T07:23:30.970098"
+    },
+    {
+      "id": "91b09b095cc8",
+      "title": "Цена серебра превысила $45 впервые с 19 ноября",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145522",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 07:23",
+      "parsed_at": "2026-11-30T07:23:30.970077"
+    },
+    {
+      "id": "346103dad8f6",
+      "title": "Нефтегазовый сектор выплатит акционерам более 540 млрд рублей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9145438",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "30.11 07:23",
+      "parsed_at": "2026-11-30T07:23:30.970048"
+    },
     {
       "id": "b1d067ddc8bb",
       "title": "Юристы изучили практику «нормы-киллера» о снятии с выборов",
@@ -1229,105 +1328,6 @@
       "is_urgent": false,
       "published_at": "26.11 12:03",
       "parsed_at": "2026-11-26T12:03:41.081174"
-    },
-    {
-      "id": "bba06ce7024a",
-      "title": "Бывший начальник управления Ространснадзора получил пять лет за взятку",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131062",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 12:03",
-      "parsed_at": "2026-11-26T12:03:41.081163"
-    },
-    {
-      "id": "817628dce903",
-      "title": "Российский болельщик умер во время матча Лиги чемпионов «Сабах»—«Барселона»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131086",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 12:03",
-      "parsed_at": "2026-11-26T12:03:41.081142"
-    },
-    {
-      "id": "38160c0c0526",
-      "title": "Реставраторы подтвердили, что «Мадонну с гранатом» написал Боттичелли",
-      "desc": "",
-      "url": "https://www.myweekend.ru/doc/9130591",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 12:03",
-      "parsed_at": "2026-11-26T12:03:41.081130"
-    },
-    {
-      "id": "0e666e0bcc84",
-      "title": "Главное на рынке недвижимости к утру 26 ноября",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131094",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 12:03",
-      "parsed_at": "2026-11-26T12:03:41.081118"
-    },
-    {
-      "id": "768813690564",
-      "title": "На Кубани запретили продажу электронных сигарет и вейпов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131049",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 12:03",
-      "parsed_at": "2026-11-26T12:03:41.081108"
-    },
-    {
-      "id": "b115bc8cc721",
-      "title": "Ozon запустил инвестиционное направление бизнеса",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131091",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 12:03",
-      "parsed_at": "2026-11-26T12:03:41.081095"
-    },
-    {
-      "id": "1fc28f10a0e9",
-      "title": "Жителя Приморья обвинили в госизмене за 5 тыс. рублей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131068",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 12:03",
-      "parsed_at": "2026-11-26T12:03:41.081076"
-    },
-    {
-      "id": "182dbd0cbfa6",
-      "title": "культура в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/culture-in-taganrog",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 12:03",
-      "parsed_at": "2026-11-26T12:03:37.891903"
-    },
-    {
-      "id": "8aa5ff476e4e",
-      "title": "Как сохранить конкурентоспособность на фоне стремительного удешевления ИИ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9128034",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 03:47",
-      "parsed_at": "2026-11-26T03:47:46.371278"
     }
   ]
 }
