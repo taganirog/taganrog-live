@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T07:23:59.574231",
+  "last_updated": "2026-11-30T18:56:10.581080",
   "stats": {
     "zhkh": 2,
     "mchs": 4,
@@ -9,6 +9,127 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "513221b82ce6",
+      "title": "Девелопер Glorax выкупил акции на 1,44 млрд рублей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146248",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 18:55",
+      "parsed_at": "2026-11-30T18:55:42.163384"
+    },
+    {
+      "id": "1dc88e730997",
+      "title": "Большой театр показал нового «Евгения Онегина»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146218",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 18:55",
+      "parsed_at": "2026-11-30T18:55:42.163373"
+    },
+    {
+      "id": "f38a93cc37da",
+      "title": "Дмитрий Дризе — о проблеме домашнего насилия",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146235",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 18:55",
+      "parsed_at": "2026-11-30T18:55:42.163362"
+    },
+    {
+      "id": "9e2361e8e9b7",
+      "title": "Как проходит выход России из изоляции в зимних видах",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146188",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 18:55",
+      "parsed_at": "2026-11-30T18:55:42.163350"
+    },
+    {
+      "id": "0218a4a9416d",
+      "title": "С бывшего управляющего и арендаторов парка «Ривьера-Сочи» взыскано 216 млн рублей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146247",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 18:55",
+      "parsed_at": "2026-11-30T18:55:42.163337"
+    },
+    {
+      "id": "f3b788f3d917",
+      "title": "Путин подписал закон о налоговых поправках",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146263",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 18:55",
+      "parsed_at": "2026-11-30T18:55:42.163311"
+    },
+    {
+      "id": "a40626e99431",
+      "title": "«Почта» и «Евросиб СПб-ТС»: непрерывный контейнерный поток между Россией и Китаем",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146131",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 18:55",
+      "parsed_at": "2026-11-30T18:55:42.163299"
+    },
+    {
+      "id": "bfa41c4e8295",
+      "title": "Мерц призвал Украину не расширять географию ударов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146281",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 18:55",
+      "parsed_at": "2026-11-30T18:55:42.163285"
+    },
+    {
+      "id": "c91de5f25895",
+      "title": "Власти Ливана арестовали бывшего военного советника Башара Асада",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146270",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 18:55",
+      "parsed_at": "2026-11-30T18:55:42.163272"
+    },
+    {
+      "id": "7888a0956f47",
+      "title": "Ким Чен Ын отправился с первым государственным визитом в Пекин",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146208",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 18:55",
+      "parsed_at": "2026-11-30T18:55:42.163251"
+    },
+    {
+      "id": "182dbd0cbfa6",
+      "title": "культура в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/culture-in-taganrog",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.11 18:55",
+      "parsed_at": "2026-11-30T18:55:38.102834"
+    },
     {
       "id": "31a90a9555cd",
       "title": "Китай отреагировал на выборы на Тайване новым призывом к воссоединению",
@@ -1207,127 +1328,6 @@
       "is_urgent": false,
       "published_at": "26.11 22:11",
       "parsed_at": "2026-11-26T22:11:29.508808"
-    },
-    {
-      "id": "a2e202fc0cf0",
-      "title": "FT: новым главой ЕЦБ станет испанец Пабло Эрнандес де Кос",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131750",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 22:11",
-      "parsed_at": "2026-11-26T22:11:29.508798"
-    },
-    {
-      "id": "b634838d80b5",
-      "title": "В Москве простились с Сергеем Чуприниным",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131629",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 22:11",
-      "parsed_at": "2026-11-26T22:11:29.508787"
-    },
-    {
-      "id": "3b7375883269",
-      "title": "В Мурманской области появился второй за три дня исполняющий обязанности губернатора",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131751",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 22:11",
-      "parsed_at": "2026-11-26T22:11:29.508768"
-    },
-    {
-      "id": "7637e0a18676",
-      "title": "Умер сооснователь группы King Crimson Майкл Джайлз",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131765",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 22:11",
-      "parsed_at": "2026-11-26T22:11:29.508756"
-    },
-    {
-      "id": "8f0c99388157",
-      "title": "Социологи узнали мнение россиян о родных местах и местных властях",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131705",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 22:11",
-      "parsed_at": "2026-11-26T22:11:29.508744"
-    },
-    {
-      "id": "ef7ed684d119",
-      "title": "Минздрав утвердил клинические рекомендации по контрацепции",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9129469",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 22:11",
-      "parsed_at": "2026-11-26T22:11:29.508729"
-    },
-    {
-      "id": "113ce94fee37",
-      "title": "Швеция вызвала российского посла и выразила ему демарш",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131762",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 22:11",
-      "parsed_at": "2026-11-26T22:11:29.508717"
-    },
-    {
-      "id": "32de42234957",
-      "title": "Греф исключил риски финансового кризиса из-за «пузыря» на мировом рынке ИИ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131771",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 22:11",
-      "parsed_at": "2026-11-26T22:11:29.508696"
-    },
-    {
-      "id": "b25acd87df3e",
-      "title": "ГлавнаяУстав предприятияО предприятии",
-      "desc": "",
-      "url": "https://tgnvoda.ru/avarii.php#1031c14edeef",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 22:11",
-      "parsed_at": "2026-11-26T22:11:27.817902"
-    },
-    {
-      "id": "67a3835e61fd",
-      "title": "Лукашенко предложил провести амнистию в честь «Года белорусской женщины»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131064",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 12:03",
-      "parsed_at": "2026-11-26T12:03:41.081185"
-    },
-    {
-      "id": "1e99ba8098fa",
-      "title": "Трамп хочет обложить новыми пошлинами товары из ЕС и Китая: реакция СМИ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131035",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 12:03",
-      "parsed_at": "2026-11-26T12:03:41.081174"
     }
   ]
 }
