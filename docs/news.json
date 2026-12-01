@@ -1,14 +1,135 @@
 {
-  "last_updated": "2026-11-30T18:56:10.581080",
+  "last_updated": "2026-12-01T09:21:49.443010",
   "stats": {
     "zhkh": 2,
-    "mchs": 4,
+    "mchs": 3,
     "works": 1,
     "events": 0,
-    "news": 113,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "73c3888e4ee2",
+      "title": "Минобороны России сообщило об ударах по двум электроподстанциям на Украине",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146519",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.12 09:21",
+      "parsed_at": "2026-12-01T09:21:21.081760"
+    },
+    {
+      "id": "759409c3f34a",
+      "title": "Госдолг США достиг рекордных $40,8 трлн",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146523",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.12 09:21",
+      "parsed_at": "2026-12-01T09:21:21.081747"
+    },
+    {
+      "id": "d6a19d59a161",
+      "title": "Александр Ведяхин, первый зампред правления Сбера, — о заработке на ИИ-агентах",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146356",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.12 09:21",
+      "parsed_at": "2026-12-01T09:21:21.081735"
+    },
+    {
+      "id": "489ff1cfdc57",
+      "title": "ВТБ зафиксировал двукратный рост трансграничных переводов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146378",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.12 09:21",
+      "parsed_at": "2026-12-01T09:21:21.081723"
+    },
+    {
+      "id": "45f92bb70e01",
+      "title": "Путин поучаствует в благотворительной акции «Елка желаний»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146528",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.12 09:21",
+      "parsed_at": "2026-12-01T09:21:21.081711"
+    },
+    {
+      "id": "f9dee5960115",
+      "title": "Эффект оказался заметнее при тревоге или раздражении",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146238",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.12 09:21",
+      "parsed_at": "2026-12-01T09:21:21.081698"
+    },
+    {
+      "id": "3e218ee75a28",
+      "title": "Андрей Белевцев, старший вице-президент Сбербанка, — о том, как ИИ-агенты заключают сделки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146358",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.12 09:21",
+      "parsed_at": "2026-12-01T09:21:21.081686"
+    },
+    {
+      "id": "faaf70eaf5ad",
+      "title": "На вокзале в Польше задержали россиянина",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146533",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.12 09:21",
+      "parsed_at": "2026-12-01T09:21:21.081672"
+    },
+    {
+      "id": "145da952e90d",
+      "title": "Владимир Толмачев, гендиректор «Салют для бизнеса», — о работе компаний с ИИ-агентами",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146367",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.12 09:21",
+      "parsed_at": "2026-12-01T09:21:21.081658"
+    },
+    {
+      "id": "ea5f3204d89f",
+      "title": "Александр Павлов, главный управляющий партнер ВЭБ.РФ, —  о внедрении ИИ в бизнесе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9146363",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.12 09:21",
+      "parsed_at": "2026-12-01T09:21:21.081636"
+    },
+    {
+      "id": "b25acd87df3e",
+      "title": "ГлавнаяУстав предприятияО предприятии",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#1031c14edeef",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.12 09:21",
+      "parsed_at": "2026-12-01T09:21:19.972256"
+    },
     {
       "id": "513221b82ce6",
       "title": "Девелопер Glorax выкупил акции на 1,44 млрд рублей",
@@ -1207,127 +1328,6 @@
       "is_urgent": false,
       "published_at": "27.11 05:19",
       "parsed_at": "2026-11-27T05:19:39.695564"
-    },
-    {
-      "id": "7b62465ef1e7",
-      "title": "Трамп: США предоставляют Ирану все возможности для заключения сделки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131839",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 05:19",
-      "parsed_at": "2026-11-27T05:19:39.695547"
-    },
-    {
-      "id": "2daef3ec9545",
-      "title": "Макрон: успехи России в сельском хозяйстве бьют по французским аграриям",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131838",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 05:19",
-      "parsed_at": "2026-11-27T05:19:39.695530"
-    },
-    {
-      "id": "03804d98419d",
-      "title": "Трамп о завершении конфликта на Украине: для танго нужны двое",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131840",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 05:19",
-      "parsed_at": "2026-11-27T05:19:39.695495"
-    },
-    {
-      "id": "802112c1647d",
-      "title": "Трамп: G7 менее интересный формат, чем G8 с участием России",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131842",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 05:19",
-      "parsed_at": "2026-11-27T05:19:39.695472"
-    },
-    {
-      "id": "ccb96d1c8fd9",
-      "title": "Кошта: 24 страны ЕС поддержали выделение кредита Украине на €45 млрд",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131841",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 05:19",
-      "parsed_at": "2026-11-27T05:19:39.695455"
-    },
-    {
-      "id": "d414b2714666",
-      "title": "Трамп: Россия и Китай содействуют достижению мира между США и Ираном",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131843",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 05:19",
-      "parsed_at": "2026-11-27T05:19:39.695436"
-    },
-    {
-      "id": "cfd101ce3ea6",
-      "title": "Над Ленинградской областью сбиты четыре беспилотника",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131844",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 05:19",
-      "parsed_at": "2026-11-27T05:19:39.695416"
-    },
-    {
-      "id": "b80195ea61a6",
-      "title": "При пожаре в Салехарде погибли женщина и трое детей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131846",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "27.11 05:19",
-      "parsed_at": "2026-11-27T05:19:39.695387"
-    },
-    {
-      "id": "2f957a2a3529",
-      "title": "Повышение финансовой грамотности населения",
-      "desc": "",
-      "url": "https://tgnvoda.ru/avarii.php#64f7c422ec0d",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 05:19",
-      "parsed_at": "2026-11-27T05:19:38.827432"
-    },
-    {
-      "id": "628813efdc90",
-      "title": "АбонентамИнформация для абонентовГрафики работыРуководящие документыРаскрытие информацииПовышение финансовой грамотности",
-      "desc": "населенияКалькулятор",
-      "url": "https://tgnvoda.ru/avarii.php#734e9ce10602",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 05:19",
-      "parsed_at": "2026-11-27T05:19:38.827399"
-    },
-    {
-      "id": "b6358c6d0676",
-      "title": "Иностранный покупатель активов ЛУКОЙЛа раскрыл условия сделки и дальнейшие планы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131755",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.11 22:11",
-      "parsed_at": "2026-11-26T22:11:29.508808"
     }
   ]
 }
