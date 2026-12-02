@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T09:21:49.443010",
+  "last_updated": "2026-12-02T06:16:05.722104",
   "stats": {
     "zhkh": 2,
     "mchs": 3,
@@ -9,6 +9,138 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "38e0eba56e77",
+      "title": "Россия и Пакистан договорились расширять энергетическое сотрудничество",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9147514",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.965721"
+    },
+    {
+      "id": "c65329faef1a",
+      "title": "Вблизи Москвы сбиты еще 20 беспилотников",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9147521",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.965707"
+    },
+    {
+      "id": "06520737b730",
+      "title": "Arcom потребовал от Meta*, Telegram и X блокировать российские СМИ во Франции",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9147519",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.965695"
+    },
+    {
+      "id": "d16d0ff58dc0",
+      "title": "Грушко: ОБСЕ вытеснена на периферию политических процессов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9147522",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.965683"
+    },
+    {
+      "id": "b919d2d45d0b",
+      "title": "Уиткофф: всем сторонам конфликта на Украине придется принять сложные решения",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9147523",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.965671"
+    },
+    {
+      "id": "9d1f9e73a551",
+      "title": "Макрон: страны ЕС не успевают адаптироваться к развитию ИИ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9147524",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.965657"
+    },
+    {
+      "id": "7faa518b5391",
+      "title": "Пентагон подтвердил сообщения о военных испытаниях Китая в космосе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9147528",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.965644"
+    },
+    {
+      "id": "1f23e4d99ee4",
+      "title": "Уиткофф: США не прекращали обмен разведданными с Украиной",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9147529",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.965630"
+    },
+    {
+      "id": "143785705ae8",
+      "title": "Песков: движения по улучшению дипотношений России и США пока нет",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9147530",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.965616"
+    },
+    {
+      "id": "276b837d8f1d",
+      "title": "Биржевые объемы торгов китайской валютой сокращаются второй месяц подряд",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9147380",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.965593"
+    },
+    {
+      "id": "2f957a2a3529",
+      "title": "Повышение финансовой грамотности населения",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#64f7c422ec0d",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.019448"
+    },
+    {
+      "id": "628813efdc90",
+      "title": "АбонентамИнформация для абонентовГрафики работыРуководящие документыРаскрытие информацииПовышение финансовой грамотности",
+      "desc": "населенияКалькулятор",
+      "url": "https://tgnvoda.ru/avarii.php#734e9ce10602",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.12 06:15",
+      "parsed_at": "2026-12-02T06:15:36.019424"
+    },
     {
       "id": "73c3888e4ee2",
       "title": "Минобороны России сообщило об ударах по двум электроподстанциям на Украине",
@@ -1196,138 +1328,6 @@
       "is_urgent": false,
       "published_at": "27.11 23:06",
       "parsed_at": "2026-11-27T23:06:49.387949"
-    },
-    {
-      "id": "8a067b04b4a9",
-      "title": "Российский боксер уступил в поединке за пояс IBF кубинцу Энди Крусу",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144616",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 23:06",
-      "parsed_at": "2026-11-27T23:06:49.387933"
-    },
-    {
-      "id": "90ddfc71fdbc",
-      "title": "Генералу Малькову добавили обвинение в незаконном хранении патронов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144622",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 23:06",
-      "parsed_at": "2026-11-27T23:06:49.387910"
-    },
-    {
-      "id": "f70646d4243f",
-      "title": "Волгоградская область стала литературным флагманом России",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144167",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 14:07",
-      "parsed_at": "2026-11-27T14:07:05.363270"
-    },
-    {
-      "id": "30b4a2434e82",
-      "title": "Тысячу матрешек показывают в Сергиевом Посаде",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144155",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 14:07",
-      "parsed_at": "2026-11-27T14:07:05.363258"
-    },
-    {
-      "id": "6def68d2da6c",
-      "title": "Денис Хуснияров может стать новым худруком электротеатра «Станиславский»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144144",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 14:07",
-      "parsed_at": "2026-11-27T14:07:05.363246"
-    },
-    {
-      "id": "b187e5a15b9e",
-      "title": "Совет федерации одобрил повышение МРОТ до 28,9 тыс. руб. в 2027 году",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144220",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 14:07",
-      "parsed_at": "2026-11-27T14:07:05.363221"
-    },
-    {
-      "id": "f86298c17252",
-      "title": "Лыжница Терентьева стала четвертой в разделке на 10 км на этапе Кубка мира",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144221",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 14:07",
-      "parsed_at": "2026-11-27T14:07:05.363209"
-    },
-    {
-      "id": "9a88d6650c5b",
-      "title": "Уфимский хоккейный клуб «Салават Юлаев» отметил юбилей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144222",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 14:07",
-      "parsed_at": "2026-11-27T14:07:05.363196"
-    },
-    {
-      "id": "97348139b952",
-      "title": "Новак призвал «не нагнетать лишнего» перед встречей ОПЕК+",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144200",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 14:07",
-      "parsed_at": "2026-11-27T14:07:05.363182"
-    },
-    {
-      "id": "94982176c034",
-      "title": "Эрмитаж привез в Москву ранние работы великого голландца",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144197",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 14:07",
-      "parsed_at": "2026-11-27T14:07:05.363168"
-    },
-    {
-      "id": "11fefccdc705",
-      "title": "Минцифры пока не договорилось с Apple о 5G и «Максе»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144219",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 14:07",
-      "parsed_at": "2026-11-27T14:07:05.363148"
-    },
-    {
-      "id": "9665eadccfb3",
-      "title": "Суд в Белграде арестовал главреда Informer Вучичевича на 30 дней",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9131837",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 05:19",
-      "parsed_at": "2026-11-27T05:19:39.695564"
     }
   ]
 }
