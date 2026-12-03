@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T06:16:05.722104",
+  "last_updated": "2026-12-03T05:50:17.552197",
   "stats": {
     "zhkh": 2,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "96d4ec989949",
+      "title": "США оценили стоимость размещения войск в Польше",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9148457",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "03.12 05:49",
+      "parsed_at": "2026-12-03T05:49:48.673402"
+    },
+    {
+      "id": "617f6a3b4357",
+      "title": "В Чечне произошло землетрясение магнитудой 3",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9148458",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "03.12 05:49",
+      "parsed_at": "2026-12-03T05:49:48.673393"
+    },
+    {
+      "id": "c99f7d322c72",
+      "title": "В США задержан журналист «Первого канала»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9148460",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "03.12 05:49",
+      "parsed_at": "2026-12-03T05:49:48.673383"
+    },
+    {
+      "id": "045c46340ca0",
+      "title": "Обломки ракеты упали на здание в Эр-Рияде",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9148462",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "03.12 05:49",
+      "parsed_at": "2026-12-03T05:49:48.673373"
+    },
+    {
+      "id": "3f52d0210254",
+      "title": "Суд США разрешил казнить бывшего военнослужащего",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9148461",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "03.12 05:49",
+      "parsed_at": "2026-12-03T05:49:48.673363"
+    },
+    {
+      "id": "5ca3398d1c6a",
+      "title": "Рубио: США продолжат попытки сблизить позиции России и Украины",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9148468",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "03.12 05:49",
+      "parsed_at": "2026-12-03T05:49:48.673352"
+    },
+    {
+      "id": "442e5e8458d6",
+      "title": "Китай вывел на орбиту комплекс для экспериментальных исследований",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9148469",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "03.12 05:49",
+      "parsed_at": "2026-12-03T05:49:48.673332"
+    },
     {
       "id": "38e0eba56e77",
       "title": "Россия и Пакистан договорились расширять энергетическое сотрудничество",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "28.11 05:51",
       "parsed_at": "2026-11-28T05:51:39.619600"
-    },
-    {
-      "id": "d5d3f73f12e9",
-      "title": "«Аэроэкспресс» с 16 декабря изменит цены на билеты при покупке офлайн",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144610",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 23:06",
-      "parsed_at": "2026-11-27T23:06:49.388067"
-    },
-    {
-      "id": "fd42f50a6e3a",
-      "title": "Минюст внес Илью Яшина* в реестр лиц под временными ограничениями",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144615",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 23:06",
-      "parsed_at": "2026-11-27T23:06:49.388054"
-    },
-    {
-      "id": "ea6a74f105eb",
-      "title": "В Минтрансе рассказали об альтернативных маршрутах для поездок в Крым",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144614",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 23:06",
-      "parsed_at": "2026-11-27T23:06:49.388036"
-    },
-    {
-      "id": "8b2b34fb89e4",
-      "title": "В Польше заявили о скором завершении расследования смоленской авиакатастрофы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144617",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 23:06",
-      "parsed_at": "2026-11-27T23:06:49.387992"
-    },
-    {
-      "id": "c119fe5ae785",
-      "title": "Число приговоренных к принудительным работам выросло на 56,3% с начала года",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144619",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 23:06",
-      "parsed_at": "2026-11-27T23:06:49.387977"
-    },
-    {
-      "id": "90fa77224df6",
-      "title": "Социальные вопросы стали самой популярной темой обращений на прямую линию Путина",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144621",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 23:06",
-      "parsed_at": "2026-11-27T23:06:49.387963"
-    },
-    {
-      "id": "1d4798ef15f6",
-      "title": "В Санкт-Петербурге выявили третий за сутки случай заражения оспой обезьян",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144623",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.11 23:06",
-      "parsed_at": "2026-11-27T23:06:49.387949"
     }
   ]
 }
