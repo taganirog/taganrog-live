@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T16:51:38.514699",
+  "last_updated": "2026-12-05T00:46:03.941639",
   "stats": {
     "zhkh": 2,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "188a82c10616",
+      "title": "Суд в Москве отказался досрочно снять с Улюкаева запрет на работу на госслужбе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163977",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": true,
+      "published_at": "05.12 00:45",
+      "parsed_at": "2026-12-05T00:45:35.767580"
+    },
+    {
+      "id": "86528cb436ca",
+      "title": "Певица Аида Гарифуллина выступила в Большом зале Московской консерватории",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163980",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 00:45",
+      "parsed_at": "2026-12-05T00:45:35.767567"
+    },
+    {
+      "id": "25721bafb0be",
+      "title": "В Скадовске объявили траур после удара беспилотников по пансионату",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163981",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 00:45",
+      "parsed_at": "2026-12-05T00:45:35.767554"
+    },
+    {
+      "id": "d0cbc98b3d15",
+      "title": "Стубб: без прямого диалога Европы с Путиным мира на Украине не будет",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163983",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 00:45",
+      "parsed_at": "2026-12-05T00:45:35.767530"
+    },
+    {
+      "id": "29ab9f1d5766",
+      "title": "Трамп назвал осужденного экс-советника Болтона «настоящим мерзавцем»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163986",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 00:45",
+      "parsed_at": "2026-12-05T00:45:35.767517"
+    },
+    {
+      "id": "a22633e3f3d7",
+      "title": "Биткойн опускался ниже $47 тыс. впервые с февраля 2024 года",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163988",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 00:45",
+      "parsed_at": "2026-12-05T00:45:35.767502"
+    },
+    {
+      "id": "67f40e73ca29",
+      "title": "Кушнер и Уиткофф обсудили с Украиной и ЕС контакты с Россией",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164286",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 00:45",
+      "parsed_at": "2026-12-05T00:45:35.767481"
+    },
     {
       "id": "5ac18f26af58",
       "title": "Подростка в Волгоградской области арестовали по делу об убийстве матери",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "28.11 22:01",
       "parsed_at": "2026-11-28T22:01:39.508346"
-    },
-    {
-      "id": "5fe351f65511",
-      "title": "В лесу Карелии нашли тело 14-летней девочки со следами удушения и ранами от ножа",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145131",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 22:01",
-      "parsed_at": "2026-11-28T22:01:39.508334"
-    },
-    {
-      "id": "92a5c30fcff5",
-      "title": "Во Внуково ввели временные ограничения",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145132",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 22:01",
-      "parsed_at": "2026-11-28T22:01:39.508312"
-    },
-    {
-      "id": "78781034a881",
-      "title": "В ЛНР задержали подозреваемого в работе на СБУ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145019",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 14:12",
-      "parsed_at": "2026-11-28T14:12:56.748039"
-    },
-    {
-      "id": "cd807569ff3b",
-      "title": "МИД России сообщил о более чем 130 пострадавших медиках с начала года",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145021",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 14:12",
-      "parsed_at": "2026-11-28T14:12:56.748030"
-    },
-    {
-      "id": "08fd51aa1d31",
-      "title": "Александр Золотовицкий возглавит московский театр «Практика»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145026",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 14:12",
-      "parsed_at": "2026-11-28T14:12:56.748021"
-    },
-    {
-      "id": "463586cf17ff",
-      "title": "Мемуары Байдена разошлись хуже воспоминаний Обамы и Клинтона",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145027",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 14:12",
-      "parsed_at": "2026-11-28T14:12:56.748012"
-    },
-    {
-      "id": "bdd14bf65c2e",
-      "title": "Трофейная недвижимость: почему ее все хотят",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9091133",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 14:12",
-      "parsed_at": "2026-11-28T14:12:56.748003"
     }
   ]
 }
