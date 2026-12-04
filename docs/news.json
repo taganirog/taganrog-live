@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-04T06:47:04.985884",
+  "last_updated": "2026-12-04T16:51:38.514699",
   "stats": {
-    "zhkh": 1,
+    "zhkh": 2,
     "mchs": 3,
     "works": 1,
     "events": 0,
-    "news": 115,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "5ac18f26af58",
+      "title": "Подростка в Волгоградской области арестовали по делу об убийстве матери",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163754",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 16:51",
+      "parsed_at": "2026-12-04T16:51:09.726208"
+    },
+    {
+      "id": "c9f61a65b335",
+      "title": "За шесть месяцев работодатели разместили 65,8 тыс. вакансий с новой разметкой",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163602",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 16:51",
+      "parsed_at": "2026-12-04T16:51:09.726197"
+    },
+    {
+      "id": "34c881818873",
+      "title": "Nvidia, Google и Microsoft согласовали десять принципов развития ИИ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163727",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 16:51",
+      "parsed_at": "2026-12-04T16:51:09.726185"
+    },
+    {
+      "id": "edb3d7dee1ce",
+      "title": "Маргарита Пушкина – о коллекционировании и современном искусстве",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163734",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 16:51",
+      "parsed_at": "2026-12-04T16:51:09.726175"
+    },
+    {
+      "id": "bbb3789a6fec",
+      "title": "BBC: в Афганистане не запрещали использовать женские имена в документах",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163709",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 16:51",
+      "parsed_at": "2026-12-04T16:51:09.726162"
+    },
+    {
+      "id": "7704ade9449c",
+      "title": "Светлана Бардина — о деловых кластерах в столице",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163543",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "04.12 16:51",
+      "parsed_at": "2026-12-04T16:51:09.726150"
+    },
+    {
+      "id": "41f5cdde2c67",
+      "title": "Капитан мадридского «Реала» Вальверде продлил контракт с клубом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163777",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 16:51",
+      "parsed_at": "2026-12-04T16:51:09.726133"
+    },
     {
       "id": "a1ec2f73d382",
       "title": "По Севморпути в Азию за июнь—ноябрь отправили 4,45 млн тонн СПГ",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "28.11 14:12",
       "parsed_at": "2026-11-28T14:12:56.748003"
-    },
-    {
-      "id": "6e6ad2353c77",
-      "title": "Стоит ли запрещать некорпоративные нейросети ради безопасности компаний",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145031",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 14:12",
-      "parsed_at": "2026-11-28T14:12:56.747994"
-    },
-    {
-      "id": "7da892b921fc",
-      "title": "Шахтеры в ЛНР оказались заблокированы под землей из-за атак ВСУ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145034",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 14:12",
-      "parsed_at": "2026-11-28T14:12:56.747985"
-    },
-    {
-      "id": "1da078a78d99",
-      "title": "Свадебное пальто Джорджа Харрисона выставят на Sotheby’s",
-      "desc": "",
-      "url": "https://www.myweekend.ru/doc/9144451",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 14:12",
-      "parsed_at": "2026-11-28T14:12:56.747975"
-    },
-    {
-      "id": "6eb111384f31",
-      "title": "Суд арестовал отца умершей от истощения девочки из Вологды",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145037",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 14:12",
-      "parsed_at": "2026-11-28T14:12:56.747965"
-    },
-    {
-      "id": "95bd31bd70c6",
-      "title": "При взрыве в школе в Афганистане погибли семь человек",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145035",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 14:12",
-      "parsed_at": "2026-11-28T14:12:56.747949"
-    },
-    {
-      "id": "5b11622f7c70",
-      "title": "КСИР сообщил о подрыве двух нефтяных танкеров на минах у Ормузского пролива",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144896",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 05:51",
-      "parsed_at": "2026-11-28T05:51:39.619731"
-    },
-    {
-      "id": "5b2f4ce9c895",
-      "title": "На подлете к Москве сбили 33 беспилотника",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144901",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 05:51",
-      "parsed_at": "2026-11-28T05:51:39.619718"
     }
   ]
 }
