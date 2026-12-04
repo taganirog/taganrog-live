@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-03T05:50:17.552197",
+  "last_updated": "2026-12-04T06:47:04.985884",
   "stats": {
-    "zhkh": 2,
+    "zhkh": 1,
     "mchs": 3,
     "works": 1,
     "events": 0,
-    "news": 114,
+    "news": 115,
     "total": 120
   },
   "items": [
+    {
+      "id": "a1ec2f73d382",
+      "title": "По Севморпути в Азию за июнь—ноябрь отправили 4,45 млн тонн СПГ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9149185",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 06:46",
+      "parsed_at": "2026-12-04T06:46:34.733453"
+    },
+    {
+      "id": "17e2885f5177",
+      "title": "Главный оттенок 2027 года",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9149366",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 06:46",
+      "parsed_at": "2026-12-04T06:46:34.733436"
+    },
+    {
+      "id": "c3e732c4939d",
+      "title": "Литва приостановила развертывание войск на границе с Калининградской областью",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9149387",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 06:46",
+      "parsed_at": "2026-12-04T06:46:34.733420"
+    },
+    {
+      "id": "13c7512dc377",
+      "title": "«Дальтрансуголь» оштрафован за загрязнение Татарского пролива на 400 млн рублей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9149389",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 06:46",
+      "parsed_at": "2026-12-04T06:46:34.733401"
+    },
+    {
+      "id": "18db905a48f4",
+      "title": "Яйца подорожали в рознице за год на 23,5%",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9149208",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 06:46",
+      "parsed_at": "2026-12-04T06:46:34.733381"
+    },
+    {
+      "id": "06434605ec6c",
+      "title": "Россияне отправили рекордное число вопросов на прямую линию с Путиным",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9149391",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 06:46",
+      "parsed_at": "2026-12-04T06:46:34.733362"
+    },
+    {
+      "id": "b37beb8dc20d",
+      "title": "НСПК на год отложила снижение межбанковской комиссии по картам Visa и Mastercard",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9149392",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "04.12 06:46",
+      "parsed_at": "2026-12-04T06:46:34.733333"
+    },
     {
       "id": "96d4ec989949",
       "title": "США оценили стоимость размещения войск в Польше",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "28.11 05:51",
       "parsed_at": "2026-11-28T05:51:39.619718"
-    },
-    {
-      "id": "3849114781d4",
-      "title": "Минпросвещения сократило зимние каникулы для школьников на один день",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144898",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 05:51",
-      "parsed_at": "2026-11-28T05:51:39.619706"
-    },
-    {
-      "id": "439c619abb1d",
-      "title": "Хорватия отказалась выдавать ФРГ подозреваемого в подрыве «Северных потоков»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144903",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 05:51",
-      "parsed_at": "2026-11-28T05:51:39.619681"
-    },
-    {
-      "id": "5509ae309d29",
-      "title": "Минтранс доработает соглашение с Китаем о пересечении границы на личных авто",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144899",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 05:51",
-      "parsed_at": "2026-11-28T05:51:39.619668"
-    },
-    {
-      "id": "09ebb7bb3f8c",
-      "title": "Мошенники начали рассылать фишинговые открытки ко Дню матери",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144900",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 05:51",
-      "parsed_at": "2026-11-28T05:51:39.619654"
-    },
-    {
-      "id": "4d17b74be9ec",
-      "title": "На подлете к Москве сбили 48 беспилотников",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144905",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 05:51",
-      "parsed_at": "2026-11-28T05:51:39.619641"
-    },
-    {
-      "id": "cb526bcd4548",
-      "title": "Telegram предупредил владельцев iPhone об угрозе массовых взломов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144906",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 05:51",
-      "parsed_at": "2026-11-28T05:51:39.619625"
-    },
-    {
-      "id": "c79b9588e76f",
-      "title": "Bloomberg: отношения Италии и Украины испортились после удара ВСУ по порту Бенгази",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144907",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "28.11 05:51",
-      "parsed_at": "2026-11-28T05:51:39.619600"
     }
   ]
 }
