@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-05T06:15:11.579346",
+  "last_updated": "2026-12-05T15:22:45.254476",
   "stats": {
     "zhkh": 2,
-    "mchs": 4,
+    "mchs": 3,
     "works": 0,
     "events": 0,
-    "news": 114,
+    "news": 115,
     "total": 120
   },
   "items": [
+    {
+      "id": "05cbaf5c6861",
+      "title": "Минобороны сообщило об уничтожении 324 беспилотников ВСУ за сутки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164403",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 15:22",
+      "parsed_at": "2026-12-05T15:22:16.482003"
+    },
+    {
+      "id": "3d65caf4b6d0",
+      "title": "Минобороны сообщило об ударах по инфраструктуре ВСУ в 144 районах",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164406",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 15:22",
+      "parsed_at": "2026-12-05T15:22:16.481993"
+    },
+    {
+      "id": "6a2c10c27601",
+      "title": "В Кремле усомнились в полезности переговоров по Украине с участием Европы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164408",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 15:22",
+      "parsed_at": "2026-12-05T15:22:16.481983"
+    },
+    {
+      "id": "e1525220d164",
+      "title": "Песков: решение об участии Европы в переговорах по Украине примет Путин",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164409",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 15:22",
+      "parsed_at": "2026-12-05T15:22:16.481972"
+    },
+    {
+      "id": "b635ecaf32b6",
+      "title": "Лыжник Большунов выиграл гонку на 10 км на этапе Кубка России",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164412",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 15:22",
+      "parsed_at": "2026-12-05T15:22:16.481961"
+    },
+    {
+      "id": "d83075a61bfa",
+      "title": "Руководитель «Молодой гвардии Единой России» Антон Демидов ушел в отставку",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164410",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 15:22",
+      "parsed_at": "2026-12-05T15:22:16.481950"
+    },
+    {
+      "id": "5b318a6d8275",
+      "title": "Катар предупредил о продлении ограничений на поставки СПГ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164413",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 15:22",
+      "parsed_at": "2026-12-05T15:22:16.481930"
+    },
     {
       "id": "1bd3757fb221",
       "title": "КСИР сообщил о подрыве нефтяного танкера восточнее Ормузского пролива",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "29.11 03:44",
       "parsed_at": "2026-11-29T03:44:53.739958"
-    },
-    {
-      "id": "41576dcf3243",
-      "title": "На подлете к Москве сбили 17 беспилотников",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145148",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 03:44",
-      "parsed_at": "2026-11-29T03:44:53.739948"
-    },
-    {
-      "id": "11ebfe197655",
-      "title": "ВМС Ирана сообщили о подрыве танкера на мине к востоку от Ормузского пролива",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145149",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 03:44",
-      "parsed_at": "2026-11-29T03:44:53.739930"
-    },
-    {
-      "id": "3d6debe613e3",
-      "title": "Жители Тайваня проголосовали за отмену безъядерного статуса острова",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145150",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 03:44",
-      "parsed_at": "2026-11-29T03:44:53.739920"
-    },
-    {
-      "id": "cee40d43a6b0",
-      "title": "Пожар на складе в подмосковных Химках локализовали на площади 11 тыс. кв. м",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145151",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "29.11 03:44",
-      "parsed_at": "2026-11-29T03:44:53.739910"
-    },
-    {
-      "id": "a47d480bd474",
-      "title": "В Индии полиция применила водометы против протестующих у офиса Meta*",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145152",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 03:44",
-      "parsed_at": "2026-11-29T03:44:53.739900"
-    },
-    {
-      "id": "bbeb25727138",
-      "title": "В РПЦ рассказали об интересе патриарха Кирилла к ИИ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145153",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 03:44",
-      "parsed_at": "2026-11-29T03:44:53.739889"
-    },
-    {
-      "id": "9337377f75d0",
-      "title": "Минтранс поддержал создание единого черного списка авиадебоширов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145154",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 03:44",
-      "parsed_at": "2026-11-29T03:44:53.739871"
     }
   ]
 }
