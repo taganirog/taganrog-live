@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-05T00:46:03.941639",
+  "last_updated": "2026-12-05T06:15:11.579346",
   "stats": {
     "zhkh": 2,
-    "mchs": 3,
-    "works": 1,
+    "mchs": 4,
+    "works": 0,
     "events": 0,
     "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "1bd3757fb221",
+      "title": "КСИР сообщил о подрыве нефтяного танкера восточнее Ормузского пролива",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164292",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 06:14",
+      "parsed_at": "2026-12-05T06:14:43.407636"
+    },
+    {
+      "id": "97fff2645c3c",
+      "title": "Глава Nvidia Хуанг на допросе в Конгрессе 260 раз ответил «не знаю» и «не помню»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164293",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 06:14",
+      "parsed_at": "2026-12-05T06:14:43.407619"
+    },
+    {
+      "id": "b90d562bc398",
+      "title": "США не согласовали с Европой общее заявление по переговорам с Россией",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164294",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 06:14",
+      "parsed_at": "2026-12-05T06:14:43.407600"
+    },
+    {
+      "id": "d247de578aee",
+      "title": "Россия не станет закрывать погранпереходы в ответ на закрытие границы Эстонией",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164295",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 06:14",
+      "parsed_at": "2026-12-05T06:14:43.407583"
+    },
+    {
+      "id": "96ae5caa374d",
+      "title": "Признанное иноагнетом издание «Рабкор» объявило о прекращении работы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164296",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 06:14",
+      "parsed_at": "2026-12-05T06:14:43.407563"
+    },
+    {
+      "id": "923c45d284b3",
+      "title": "Axios: республиканцы допустили импичмент Трампа из-за скандала вокруг Nvidia",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164297",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 06:14",
+      "parsed_at": "2026-12-05T06:14:43.407543"
+    },
+    {
+      "id": "a7ce1be033ea",
+      "title": "В Китае из-за пожара в туннеле погибли 22 человека",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164298",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "05.12 06:14",
+      "parsed_at": "2026-12-05T06:14:43.407514"
+    },
     {
       "id": "188a82c10616",
       "title": "Суд в Москве отказался досрочно снять с Улюкаева запрет на работу на госслужбе",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "29.11 03:44",
       "parsed_at": "2026-11-29T03:44:53.739871"
-    },
-    {
-      "id": "ce1826976b04",
-      "title": "Министерство труда Британии заявило о кибератаке на систему",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145122",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 22:01",
-      "parsed_at": "2026-11-28T22:01:39.508418"
-    },
-    {
-      "id": "90f0f8d28dd6",
-      "title": "Трое погибли и трое пострадали при атаке ВСУ на восточную часть Луганска",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145123",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 22:01",
-      "parsed_at": "2026-11-28T22:01:39.508408"
-    },
-    {
-      "id": "ab2a9a829316",
-      "title": "За день над Россией сбили 83 беспилотника",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145124",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 22:01",
-      "parsed_at": "2026-11-28T22:01:39.508397"
-    },
-    {
-      "id": "302a94dcb32b",
-      "title": "Нетаньяху заявил о готовности стать премьером Израиля в ротации после Айзенкота",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145126",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 22:01",
-      "parsed_at": "2026-11-28T22:01:39.508379"
-    },
-    {
-      "id": "e478823e8477",
-      "title": "Аэропорт Кельн/Бонн не работал больше двух часов из-за дрона",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145127",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 22:01",
-      "parsed_at": "2026-11-28T22:01:39.508368"
-    },
-    {
-      "id": "63c14762afbf",
-      "title": "В Луганске запустили два пункта обогрева после атаки ВСУ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145129",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.11 22:01",
-      "parsed_at": "2026-11-28T22:01:39.508356"
-    },
-    {
-      "id": "e384ec3668b3",
-      "title": "ТАСС: дело экс-замгубернатора ЯНАО связано с его работой в дирекции капстроительства",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145130",
-      "source": "kommersant.ru",
-      "category": "works",
-      "is_urgent": false,
-      "published_at": "28.11 22:01",
-      "parsed_at": "2026-11-28T22:01:39.508346"
     }
   ]
 }
