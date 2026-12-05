@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-05T15:22:45.254476",
+  "last_updated": "2026-12-05T23:46:16.630577",
   "stats": {
-    "zhkh": 2,
+    "zhkh": 3,
     "mchs": 3,
     "works": 0,
     "events": 0,
-    "news": 115,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "54abe374d4d2",
+      "title": "Минобрнауки: российские приборы составляют почти 50% доли закупок вузов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164513",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 23:45",
+      "parsed_at": "2026-12-05T23:45:46.635609"
+    },
+    {
+      "id": "182f3d61beef",
+      "title": "Open AI и Anthropic сообщили об уязвимостях в алгоритмах защиты интернета",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164515",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 23:45",
+      "parsed_at": "2026-12-05T23:45:46.635596"
+    },
+    {
+      "id": "9ee0a60f5992",
+      "title": "165 лет назад родился Константин Коровин",
+      "desc": "",
+      "url": "https://www.myweekend.ru/doc/9163862",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 23:45",
+      "parsed_at": "2026-12-05T23:45:46.635583"
+    },
+    {
+      "id": "95d4ec4f1a20",
+      "title": "«Манчестер Юнайтед» прервал серию матчей без побед после протеста болельщиков",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164519",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 23:45",
+      "parsed_at": "2026-12-05T23:45:46.635570"
+    },
+    {
+      "id": "a15b649d2e4b",
+      "title": "Число сбитых на подлете к Москве беспилотников достигло 37",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164520",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 23:45",
+      "parsed_at": "2026-12-05T23:45:46.635554"
+    },
+    {
+      "id": "d4419c15bdd0",
+      "title": "В США казнили бывшего военнослужащего Нидала Хасана",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164521",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "05.12 23:45",
+      "parsed_at": "2026-12-05T23:45:46.635533"
+    },
+    {
+      "id": "6342eeae5b0a",
+      "title": "Атака ВСУ оставила без света более 80 тыс. людей в ЛНР",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164524",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": true,
+      "published_at": "05.12 23:45",
+      "parsed_at": "2026-12-05T23:45:46.635509"
+    },
     {
       "id": "05cbaf5c6861",
       "title": "Минобороны сообщило об уничтожении 324 беспилотников ВСУ за сутки",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "29.11 11:11",
       "parsed_at": "2026-11-29T11:11:41.299423"
-    },
-    {
-      "id": "bcb1766f835f",
-      "title": "Более 1,5 млн родителей смогут получить семейную налоговую выплату в 2027 году",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145205",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 11:11",
-      "parsed_at": "2026-11-29T11:11:41.299402"
-    },
-    {
-      "id": "eeba9bd80345",
-      "title": "Тольятти подвергся массированной атаке беспилотников",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145207",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 11:11",
-      "parsed_at": "2026-11-29T11:11:41.299390"
-    },
-    {
-      "id": "40514fcf9826",
-      "title": "Токен криптопроекта семьи Трампа подешевел более чем вдвое за сутки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145210",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 11:11",
-      "parsed_at": "2026-11-29T11:11:41.299377"
-    },
-    {
-      "id": "885720528f7a",
-      "title": "Соцфонд: пособие беременным студенткам и аспиранткам — около 100 тыс. рублей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145214",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 11:11",
-      "parsed_at": "2026-11-29T11:11:41.299365"
-    },
-    {
-      "id": "a9a094534a66",
-      "title": "Канада лишилась двух этапов Кубка мира по водным видам спорта",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145213",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 11:11",
-      "parsed_at": "2026-11-29T11:11:41.299342"
-    },
-    {
-      "id": "fd40bd814826",
-      "title": "Выставочный бой Мейвезера в Бангкоке отменили из-за правовых рисков",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145146",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 03:44",
-      "parsed_at": "2026-11-29T03:44:53.739968"
-    },
-    {
-      "id": "dc862b6a006d",
-      "title": "Бывшая порноактриса Чиччолина объявила о намерении баллотироваться в мэры Рима",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145147",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 03:44",
-      "parsed_at": "2026-11-29T03:44:53.739958"
     }
   ]
 }
