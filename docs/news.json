@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T23:46:16.630577",
+  "last_updated": "2026-12-06T04:59:41.692013",
   "stats": {
     "zhkh": 3,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "8bc637451817",
+      "title": "На подлете к Москве сбили 21 беспилотник",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164532",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 04:59",
+      "parsed_at": "2026-12-06T04:59:13.041011"
+    },
+    {
+      "id": "983ea449ffcf",
+      "title": "Британия решила привлечь частные компании к охоте на российские подлодки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164533",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 04:59",
+      "parsed_at": "2026-12-06T04:59:13.041002"
+    },
+    {
+      "id": "60f430f2896b",
+      "title": "«Золотой граммофон» раздал 34 статуэтки по новой системе отбора победителей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164534",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 04:59",
+      "parsed_at": "2026-12-06T04:59:13.040993"
+    },
+    {
+      "id": "8d5bb7b04e88",
+      "title": "Глава ЦРУ сообщил о контактах с российскими спецслужбами",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164535",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 04:59",
+      "parsed_at": "2026-12-06T04:59:13.040983"
+    },
+    {
+      "id": "733be035dafc",
+      "title": "В Бейруте в столкновениях с «Хезболлой» пострадали 100 ливанских силовиков",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164536",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 04:59",
+      "parsed_at": "2026-12-06T04:59:13.040974"
+    },
+    {
+      "id": "e6429971e597",
+      "title": "Хегсет рассказал о планах США ускорить переход к «НАТО 3.0»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164537",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 04:59",
+      "parsed_at": "2026-12-06T04:59:13.040963"
+    },
+    {
+      "id": "d20d24caa880",
+      "title": "В США резко выросли продажи оружия после победы демократов на выборах",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164539",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 04:59",
+      "parsed_at": "2026-12-06T04:59:13.040949"
+    },
     {
       "id": "54abe374d4d2",
       "title": "Минобрнауки: российские приборы составляют почти 50% доли закупок вузов",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "29.11 20:03",
       "parsed_at": "2026-11-29T20:03:05.374170"
-    },
-    {
-      "id": "88870fdf9c40",
-      "title": "На севере Турции упал беспилотник украинского производства",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145415",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 20:03",
-      "parsed_at": "2026-11-29T20:03:05.374154"
-    },
-    {
-      "id": "bb892c42ff5b",
-      "title": "Осужденный банкир Олег Власов оспаривает законность своего приговора",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145403",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 20:03",
-      "parsed_at": "2026-11-29T20:03:05.374135"
-    },
-    {
-      "id": "2b9e9d5bde1c",
-      "title": "В культурном центре «Дом» проиндексировали музыку",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145361",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 20:03",
-      "parsed_at": "2026-11-29T20:03:05.374108"
-    },
-    {
-      "id": "79706061bb84",
-      "title": "Умер сооснователь The Beach Boys Майк Лав",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145192",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 11:11",
-      "parsed_at": "2026-11-29T11:11:41.299453"
-    },
-    {
-      "id": "50651336dc8f",
-      "title": "Минобороны: ВС РФ поразили логистический центр «Мирс» в Одессе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145198",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 11:11",
-      "parsed_at": "2026-11-29T11:11:41.299444"
-    },
-    {
-      "id": "6782025c3eed",
-      "title": "Минобороны сообщило об уничтожении более 1 тыс. беспилотников за ночь",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145199",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 11:11",
-      "parsed_at": "2026-11-29T11:11:41.299434"
-    },
-    {
-      "id": "cb7c6c3bf87f",
-      "title": "Onet: Польша готова задействовать войска в случае нападения на страны Балтии",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145204",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "29.11 11:11",
-      "parsed_at": "2026-11-29T11:11:41.299423"
     }
   ]
 }
