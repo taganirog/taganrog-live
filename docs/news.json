@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T13:03:20.422917",
+  "last_updated": "2026-12-06T21:48:36.205029",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
@@ -9,6 +9,94 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "45daaf4ed7eb",
+      "title": "Совет племен Ливии призвал выдворить граждан Украины из страны",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164776",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 21:48",
+      "parsed_at": "2026-12-06T21:48:03.531326"
+    },
+    {
+      "id": "59430a00a37f",
+      "title": "В молодежном крыле «Единой России» сменился лидер",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164750",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 21:48",
+      "parsed_at": "2026-12-06T21:48:03.531312"
+    },
+    {
+      "id": "3151e5c595f0",
+      "title": "«Единая Россия» отчиталась за прошедшую четверть века и наметила планы на следующую",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164770",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 21:48",
+      "parsed_at": "2026-12-06T21:48:03.531296"
+    },
+    {
+      "id": "f24236b83f88",
+      "title": "Новый пресс-секретарь Белого дома заявил о ежедневных контактах с Россией",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164781",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 21:48",
+      "parsed_at": "2026-12-06T21:48:03.531264"
+    },
+    {
+      "id": "16572656dbb7",
+      "title": "Reuters: правительственный самолет США приземлился в Москве",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164783",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 21:48",
+      "parsed_at": "2026-12-06T21:48:03.531248"
+    },
+    {
+      "id": "29d2e056a12d",
+      "title": "Московский клуб выиграл дерби со «Спартаком» и стал зимним чемпионом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164773",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 21:48",
+      "parsed_at": "2026-12-06T21:48:03.531231"
+    },
+    {
+      "id": "9b64528fc222",
+      "title": "Трамп призвал провести «гигантское» снижение базовой ставки в США",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164791",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "06.12 21:48",
+      "parsed_at": "2026-12-06T21:48:03.531204"
+    },
+    {
+      "id": "5ebc7cabc5ee",
+      "title": "Погода в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/pogoda-v-taganroge",
+      "source": "mytaganrog.com",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "06.12 21:47",
+      "parsed_at": "2026-12-06T21:47:58.757140"
+    },
     {
       "id": "a6b6b1b59b27",
       "title": "Крайне левые во Франции призвали молодежь шантажировать старших",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "30.11 02:15",
       "parsed_at": "2026-11-30T02:15:18.997125"
-    },
-    {
-      "id": "4017ab33aec8",
-      "title": "Ladoga начнет выпуск сладких настоек под брендом «Царская»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145393",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:18.997107"
-    },
-    {
-      "id": "0218a7904c22",
-      "title": "В ЕЦБ полагают, что выход Великобритании из ЕС сократил темпы роста ее экономики",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145431",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:18.997086"
-    },
-    {
-      "id": "9e82a3d7a46c",
-      "title": "Премьер Испании Педро Санчес признал поражение на парламентских выборах",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145498",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:18.997057"
-    },
-    {
-      "id": "aea370a444ee",
-      "title": "происшествия в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/proishestvia-v-taganroge",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:02.494905"
-    },
-    {
-      "id": "2c7952f8718b",
-      "title": "Транспорт в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/transport-in-rostov",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:02.494654"
-    },
-    {
-      "id": "a6ce80a572fd",
-      "title": "Расписание рейсов аэропорта Ростова-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/aeroport-rostov-na-donu-raspisanie-reysov-onlayn-tablo-prileta-i-vyleta-samoletov",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:02.494633"
-    },
-    {
-      "id": "30e0fde45105",
-      "title": "Погода в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:02.494609"
-    },
-    {
-      "id": "71ba29294f6c",
-      "title": "Транспорт в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:02.494576"
     }
   ]
 }
