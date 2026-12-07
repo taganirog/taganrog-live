@@ -1,14 +1,146 @@
 {
-  "last_updated": "2026-12-06T21:48:36.205029",
+  "last_updated": "2026-12-07T03:50:44.008808",
   "stats": {
-    "zhkh": 3,
-    "mchs": 2,
+    "zhkh": 2,
+    "mchs": 3,
     "works": 0,
     "events": 0,
     "news": 115,
     "total": 120
   },
   "items": [
+    {
+      "id": "c1e8c01e515a",
+      "title": "SVT: в Швеции задержали подозреваемого в проникновении в дом главы МИД",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164832",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:15.455665"
+    },
+    {
+      "id": "cca2be4641ff",
+      "title": "Reuters: АНБ планирует ограничить поиск уязвимостей в шифровании с помощью ИИ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164834",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:15.455649"
+    },
+    {
+      "id": "dab5f98fcf14",
+      "title": "Bloomberg: США отказали Японии в расширении производства ракет Patriot",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164835",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:15.455630"
+    },
+    {
+      "id": "c5d9c3eaa866",
+      "title": "Глава ЦРУ заявил о способности КСИР сместить Моджтабу Хаменеи",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164837",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:15.455611"
+    },
+    {
+      "id": "835c284785ad",
+      "title": "США атаковали танкер в Оманском заливе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164836",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:15.455585"
+    },
+    {
+      "id": "47c621f13b53",
+      "title": "В Минвостокразвитии заявили о плановой подготовке СМП к круглогодичной навигации",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164838",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:15.455564"
+    },
+    {
+      "id": "1a5225894160",
+      "title": "Глава венгерской OTP назвал уход банков из России большой ошибкой",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9164840",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:15.455536"
+    },
+    {
+      "id": "aea370a444ee",
+      "title": "происшествия в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/proishestvia-v-taganroge",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:11.914401"
+    },
+    {
+      "id": "2c7952f8718b",
+      "title": "Транспорт в Ростове-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/transport-in-rostov",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:11.914138"
+    },
+    {
+      "id": "a6ce80a572fd",
+      "title": "Расписание рейсов аэропорта Ростова-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/aeroport-rostov-na-donu-raspisanie-reysov-onlayn-tablo-prileta-i-vyleta-samoletov",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:11.914117"
+    },
+    {
+      "id": "30e0fde45105",
+      "title": "Погода в Ростове-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
+      "source": "mytaganrog.com",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:11.914092"
+    },
+    {
+      "id": "71ba29294f6c",
+      "title": "Транспорт в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 03:50",
+      "parsed_at": "2026-12-07T03:50:11.914058"
+    },
     {
       "id": "45daaf4ed7eb",
       "title": "Совет племен Ливии призвал выдворить граждан Украины из страны",
@@ -1196,138 +1328,6 @@
       "is_urgent": false,
       "published_at": "30.11 07:23",
       "parsed_at": "2026-11-30T07:23:30.970183"
-    },
-    {
-      "id": "f79eac0a9c7f",
-      "title": "Экспорт угля в Южную Корею с начала года вырос на 20%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145375",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 07:23",
-      "parsed_at": "2026-11-30T07:23:30.970151"
-    },
-    {
-      "id": "aebef025d087",
-      "title": "Над Ленинградской областью за ночь сбили 15 украинских беспилотников",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145518",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 07:23",
-      "parsed_at": "2026-11-30T07:23:30.970134"
-    },
-    {
-      "id": "dca2b8c0ff37",
-      "title": "Эстония призвала запретить участие россиян в спортивных соревнованиях в ЕС",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145520",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 07:23",
-      "parsed_at": "2026-11-30T07:23:30.970117"
-    },
-    {
-      "id": "24f35e361904",
-      "title": "МВД предупредило о новой схеме мошенничества с «модернизацией домофонов»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145521",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 07:23",
-      "parsed_at": "2026-11-30T07:23:30.970098"
-    },
-    {
-      "id": "91b09b095cc8",
-      "title": "Цена серебра превысила $45 впервые с 19 ноября",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145522",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 07:23",
-      "parsed_at": "2026-11-30T07:23:30.970077"
-    },
-    {
-      "id": "346103dad8f6",
-      "title": "Нефтегазовый сектор выплатит акционерам более 540 млрд рублей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145438",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "30.11 07:23",
-      "parsed_at": "2026-11-30T07:23:30.970048"
-    },
-    {
-      "id": "b1d067ddc8bb",
-      "title": "Юристы изучили практику «нормы-киллера» о снятии с выборов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9144595",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:18.997227"
-    },
-    {
-      "id": "0a65af870cb7",
-      "title": "Сторонники запрещения ядерного оружия постараются громко заявить о себе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145200",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:18.997210"
-    },
-    {
-      "id": "bff04db8c2fb",
-      "title": "Для печатных плат определят два уровня локализации",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145231",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:18.997193"
-    },
-    {
-      "id": "e1f64e045f97",
-      "title": "Единороссам поручено отпраздновать юбилей партии без «казенщины»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145333",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:18.997160"
-    },
-    {
-      "id": "e82aa22caee9",
-      "title": "Мониторинг малого бизнеса",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145341",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:18.997142"
-    },
-    {
-      "id": "a32926b9ea7b",
-      "title": "Количество тату-студий за год выросло на 9%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145392",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 02:15",
-      "parsed_at": "2026-11-30T02:15:18.997125"
     }
   ]
 }
