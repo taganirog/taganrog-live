@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-07T03:50:44.008808",
+  "last_updated": "2026-12-07T12:17:37.156775",
   "stats": {
-    "zhkh": 2,
+    "zhkh": 3,
     "mchs": 3,
     "works": 0,
     "events": 0,
-    "news": 115,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "384ab341a8f0",
+      "title": "ЦБ рассмотрит «меры быстрого реагирования» на нарушения аудиторов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9165087",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 12:17",
+      "parsed_at": "2026-12-07T12:17:06.850086"
+    },
+    {
+      "id": "6e1444371acb",
+      "title": "Эксперт определил расход топлива Volga C50",
+      "desc": "",
+      "url": "https://www.autopilot.ru/doc/9163783",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 12:17",
+      "parsed_at": "2026-12-07T12:17:06.850069"
+    },
+    {
+      "id": "bb1e726a3573",
+      "title": "Президент Узбекистана поедет на саммит G20 по приглашению Трампа",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9165101",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 12:17",
+      "parsed_at": "2026-12-07T12:17:06.850052"
+    },
+    {
+      "id": "b72b4558ca20",
+      "title": "Главное на рынке недвижимости к утру 7 декабря",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9165114",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 12:17",
+      "parsed_at": "2026-12-07T12:17:06.850034"
+    },
+    {
+      "id": "81805755e545",
+      "title": "Giper.fm арендовал склады в Подмосковье и Екатеринбурге",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9163938",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 12:17",
+      "parsed_at": "2026-12-07T12:17:06.850016"
+    },
+    {
+      "id": "1dcb09be2c74",
+      "title": "Правительство одобрило инвестнадбавки к тарифам ЖКХ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9165118",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "07.12 12:17",
+      "parsed_at": "2026-12-07T12:17:06.849996"
+    },
+    {
+      "id": "da93523c56bd",
+      "title": "В Великобритании возродят марку TVR со спорткаром Griffith",
+      "desc": "",
+      "url": "https://www.autopilot.ru/doc/9165120",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "07.12 12:17",
+      "parsed_at": "2026-12-07T12:17:06.849971"
+    },
     {
       "id": "c1e8c01e515a",
       "title": "SVT: в Швеции задержали подозреваемого в проникновении в дом главы МИД",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "30.11 18:55",
       "parsed_at": "2026-11-30T18:55:42.163299"
-    },
-    {
-      "id": "bfa41c4e8295",
-      "title": "Мерц призвал Украину не расширять географию ударов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146281",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 18:55",
-      "parsed_at": "2026-11-30T18:55:42.163285"
-    },
-    {
-      "id": "c91de5f25895",
-      "title": "Власти Ливана арестовали бывшего военного советника Башара Асада",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146270",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 18:55",
-      "parsed_at": "2026-11-30T18:55:42.163272"
-    },
-    {
-      "id": "7888a0956f47",
-      "title": "Ким Чен Ын отправился с первым государственным визитом в Пекин",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146208",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 18:55",
-      "parsed_at": "2026-11-30T18:55:42.163251"
-    },
-    {
-      "id": "182dbd0cbfa6",
-      "title": "культура в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/culture-in-taganrog",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 18:55",
-      "parsed_at": "2026-11-30T18:55:38.102834"
-    },
-    {
-      "id": "31a90a9555cd",
-      "title": "Китай отреагировал на выборы на Тайване новым призывом к воссоединению",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145514",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 07:23",
-      "parsed_at": "2026-11-30T07:23:30.970221"
-    },
-    {
-      "id": "0ae29c315653",
-      "title": "Жители Швейцарии проголосовали за запрет фейерверков и петард",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145515",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 07:23",
-      "parsed_at": "2026-11-30T07:23:30.970199"
-    },
-    {
-      "id": "eb15dc118a54",
-      "title": "Странам ОДКБ предложат правила применения своих РЭБ у союзников",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9145516",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "30.11 07:23",
-      "parsed_at": "2026-11-30T07:23:30.970183"
     }
   ]
 }
