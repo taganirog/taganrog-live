@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T11:24:10.187021",
+  "last_updated": "2026-12-08T23:41:11.894528",
   "stats": {
     "zhkh": 3,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "395509429bc5",
+      "title": "Губернатор Калининградской области заявил о достаточных запасах топлива",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166570",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 23:40",
+      "parsed_at": "2026-12-08T23:40:43.745739"
+    },
+    {
+      "id": "8fcdd1197c3b",
+      "title": "В работе «Билайна» произошел массовый сбой",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166576",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 23:40",
+      "parsed_at": "2026-12-08T23:40:43.745728"
+    },
+    {
+      "id": "5c94f1fc4690",
+      "title": "Один из крупнейших видеохостингов Vevo закрывается после 17-ти лет работы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166571",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 23:40",
+      "parsed_at": "2026-12-08T23:40:43.745716"
+    },
+    {
+      "id": "af46add2efc5",
+      "title": "В Краснодарском крае при атаке БПЛА пострадали пять человек",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166580",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 23:40",
+      "parsed_at": "2026-12-08T23:40:43.745703"
+    },
+    {
+      "id": "2ff7e77cd252",
+      "title": "Депутат Госдумы Андрей Козлов может возглавить Мурманскую область",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166579",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 23:40",
+      "parsed_at": "2026-12-08T23:40:43.745692"
+    },
+    {
+      "id": "7c1042733201",
+      "title": "Нетаньяху призвал выйти на митинг против нового правительства Израиля",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166581",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 23:40",
+      "parsed_at": "2026-12-08T23:40:43.745674"
+    },
+    {
+      "id": "be9497762e00",
+      "title": "В столице Албании прошли столкновения протестующих и полиции",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166583",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 23:40",
+      "parsed_at": "2026-12-08T23:40:43.745651"
+    },
     {
       "id": "3f7e7d575b20",
       "title": "Сотрудники стали больше ценить возможности профессионального роста",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "02.12 06:15",
       "parsed_at": "2026-12-02T06:15:36.965644"
-    },
-    {
-      "id": "1f23e4d99ee4",
-      "title": "Уиткофф: США не прекращали обмен разведданными с Украиной",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9147529",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.965630"
-    },
-    {
-      "id": "143785705ae8",
-      "title": "Песков: движения по улучшению дипотношений России и США пока нет",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9147530",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.965616"
-    },
-    {
-      "id": "276b837d8f1d",
-      "title": "Биржевые объемы торгов китайской валютой сокращаются второй месяц подряд",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9147380",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.965593"
-    },
-    {
-      "id": "2f957a2a3529",
-      "title": "Повышение финансовой грамотности населения",
-      "desc": "",
-      "url": "https://tgnvoda.ru/avarii.php#64f7c422ec0d",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.019448"
-    },
-    {
-      "id": "628813efdc90",
-      "title": "АбонентамИнформация для абонентовГрафики работыРуководящие документыРаскрытие информацииПовышение финансовой грамотности",
-      "desc": "населенияКалькулятор",
-      "url": "https://tgnvoda.ru/avarii.php#734e9ce10602",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.019424"
-    },
-    {
-      "id": "73c3888e4ee2",
-      "title": "Минобороны России сообщило об ударах по двум электроподстанциям на Украине",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146519",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "01.12 09:21",
-      "parsed_at": "2026-12-01T09:21:21.081760"
-    },
-    {
-      "id": "759409c3f34a",
-      "title": "Госдолг США достиг рекордных $40,8 трлн",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146523",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "01.12 09:21",
-      "parsed_at": "2026-12-01T09:21:21.081747"
     }
   ]
 }
