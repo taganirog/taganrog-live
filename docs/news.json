@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T02:07:09.550593",
+  "last_updated": "2026-12-08T11:24:10.187021",
   "stats": {
     "zhkh": 3,
     "mchs": 3,
@@ -9,6 +9,94 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "3f7e7d575b20",
+      "title": "Сотрудники стали больше ценить возможности профессионального роста",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9165524",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 11:23",
+      "parsed_at": "2026-12-08T11:23:41.510195"
+    },
+    {
+      "id": "d8dad0fdd2f8",
+      "title": "«Россети» разрабатывают проект линии тока из Красноярского края в Бурятию",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9165899",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 11:23",
+      "parsed_at": "2026-12-08T11:23:41.510183"
+    },
+    {
+      "id": "5ee00379ca3c",
+      "title": "Самолет Минюста США улетел из Москвы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9165917",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 11:23",
+      "parsed_at": "2026-12-08T11:23:41.510170"
+    },
+    {
+      "id": "634d29413b35",
+      "title": "Как меняется рынок изделий из меха",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9165188",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 11:23",
+      "parsed_at": "2026-12-08T11:23:41.510158"
+    },
+    {
+      "id": "6f3a3691c1a2",
+      "title": "NYT подала иск к компании Маска из-за обучения чат-бота Grok по ее публикациям",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9165914",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 11:23",
+      "parsed_at": "2026-12-08T11:23:41.510145"
+    },
+    {
+      "id": "9888fc691484",
+      "title": "Смогут ли ЦОДы зарезервировать 10% мощностей под госнужды",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9165918",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 11:23",
+      "parsed_at": "2026-12-08T11:23:41.510130"
+    },
+    {
+      "id": "530346bd825b",
+      "title": "Голкипер «Колорадо» Набоков признан второй звездой дня после дебютного матча НХЛ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9165927",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 11:23",
+      "parsed_at": "2026-12-08T11:23:41.510107"
+    },
+    {
+      "id": "b25acd87df3e",
+      "title": "ГлавнаяУстав предприятияО предприятии",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#1031c14edeef",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "08.12 11:23",
+      "parsed_at": "2026-12-08T11:23:40.770935"
+    },
     {
       "id": "0948d7278921",
       "title": "Российский корпоративный ИТ-рынок за год вырастет на 10%",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "01.12 09:21",
       "parsed_at": "2026-12-01T09:21:21.081747"
-    },
-    {
-      "id": "d6a19d59a161",
-      "title": "Александр Ведяхин, первый зампред правления Сбера, — о заработке на ИИ-агентах",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146356",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "01.12 09:21",
-      "parsed_at": "2026-12-01T09:21:21.081735"
-    },
-    {
-      "id": "489ff1cfdc57",
-      "title": "ВТБ зафиксировал двукратный рост трансграничных переводов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146378",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "01.12 09:21",
-      "parsed_at": "2026-12-01T09:21:21.081723"
-    },
-    {
-      "id": "45f92bb70e01",
-      "title": "Путин поучаствует в благотворительной акции «Елка желаний»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146528",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "01.12 09:21",
-      "parsed_at": "2026-12-01T09:21:21.081711"
-    },
-    {
-      "id": "f9dee5960115",
-      "title": "Эффект оказался заметнее при тревоге или раздражении",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146238",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "01.12 09:21",
-      "parsed_at": "2026-12-01T09:21:21.081698"
-    },
-    {
-      "id": "3e218ee75a28",
-      "title": "Андрей Белевцев, старший вице-президент Сбербанка, — о том, как ИИ-агенты заключают сделки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146358",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "01.12 09:21",
-      "parsed_at": "2026-12-01T09:21:21.081686"
-    },
-    {
-      "id": "faaf70eaf5ad",
-      "title": "На вокзале в Польше задержали россиянина",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146533",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "01.12 09:21",
-      "parsed_at": "2026-12-01T09:21:21.081672"
-    },
-    {
-      "id": "145da952e90d",
-      "title": "Владимир Толмачев, гендиректор «Салют для бизнеса», — о работе компаний с ИИ-агентами",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146367",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "01.12 09:21",
-      "parsed_at": "2026-12-01T09:21:21.081658"
-    },
-    {
-      "id": "ea5f3204d89f",
-      "title": "Александр Павлов, главный управляющий партнер ВЭБ.РФ, —  о внедрении ИИ в бизнесе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9146363",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "01.12 09:21",
-      "parsed_at": "2026-12-01T09:21:21.081636"
     }
   ]
 }
