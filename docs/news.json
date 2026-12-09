@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T08:15:26.001133",
+  "last_updated": "2026-12-09T22:13:22.607076",
   "stats": {
     "zhkh": 3,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "7c804b942d8f",
+      "title": "Правительству дадут право устанавливать порядок внебюджетных разработок вооружений",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167423",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 22:12",
+      "parsed_at": "2026-12-09T22:12:54.324481"
+    },
+    {
+      "id": "48f071dd0483",
+      "title": "Эндрю Тейта обвинили в Британии в преступлениях против 15-летней",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167518",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 22:12",
+      "parsed_at": "2026-12-09T22:12:54.324463"
+    },
+    {
+      "id": "28b30f7c6cec",
+      "title": "Законопроект о вакцинации от ВПЧ рассмотрят сразу во втором чтении",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167320",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 22:12",
+      "parsed_at": "2026-12-09T22:12:54.324446"
+    },
+    {
+      "id": "174cc7c11228",
+      "title": "«Черкизово» может выкупить активы ГК «Останкино»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167503",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 22:12",
+      "parsed_at": "2026-12-09T22:12:54.324427"
+    },
+    {
+      "id": "2c289958e34c",
+      "title": "Axios: глава ФБР 6 декабря встречался с российскими чиновниками в Москве",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167515",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 22:12",
+      "parsed_at": "2026-12-09T22:12:54.324409"
+    },
+    {
+      "id": "bf442b6eecff",
+      "title": "«Авито» заблокировал объявления о перепродаже билетов на «Щелкунчика» в Большом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167531",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 22:12",
+      "parsed_at": "2026-12-09T22:12:54.324389"
+    },
+    {
+      "id": "a673817a7879",
+      "title": "ФРС повысила ставку до 4-4,25%",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167522",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 22:12",
+      "parsed_at": "2026-12-09T22:12:54.324361"
+    },
     {
       "id": "4ca46ce82b11",
       "title": "Песков: журналисты из США отказались ехать на пресс-конференцию Путина",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "04.12 06:46",
       "parsed_at": "2026-12-04T06:46:34.733381"
-    },
-    {
-      "id": "06434605ec6c",
-      "title": "Россияне отправили рекордное число вопросов на прямую линию с Путиным",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9149391",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 06:46",
-      "parsed_at": "2026-12-04T06:46:34.733362"
-    },
-    {
-      "id": "b37beb8dc20d",
-      "title": "НСПК на год отложила снижение межбанковской комиссии по картам Visa и Mastercard",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9149392",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 06:46",
-      "parsed_at": "2026-12-04T06:46:34.733333"
-    },
-    {
-      "id": "96d4ec989949",
-      "title": "США оценили стоимость размещения войск в Польше",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9148457",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "03.12 05:49",
-      "parsed_at": "2026-12-03T05:49:48.673402"
-    },
-    {
-      "id": "617f6a3b4357",
-      "title": "В Чечне произошло землетрясение магнитудой 3",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9148458",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "03.12 05:49",
-      "parsed_at": "2026-12-03T05:49:48.673393"
-    },
-    {
-      "id": "c99f7d322c72",
-      "title": "В США задержан журналист «Первого канала»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9148460",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "03.12 05:49",
-      "parsed_at": "2026-12-03T05:49:48.673383"
-    },
-    {
-      "id": "045c46340ca0",
-      "title": "Обломки ракеты упали на здание в Эр-Рияде",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9148462",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "03.12 05:49",
-      "parsed_at": "2026-12-03T05:49:48.673373"
-    },
-    {
-      "id": "3f52d0210254",
-      "title": "Суд США разрешил казнить бывшего военнослужащего",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9148461",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "03.12 05:49",
-      "parsed_at": "2026-12-03T05:49:48.673363"
     }
   ]
 }
