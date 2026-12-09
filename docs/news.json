@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T23:41:11.894528",
+  "last_updated": "2026-12-09T08:15:26.001133",
   "stats": {
     "zhkh": 3,
     "mchs": 3,
@@ -9,6 +9,105 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "4ca46ce82b11",
+      "title": "Песков: журналисты из США отказались ехать на пресс-конференцию Путина",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166660",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 08:14",
+      "parsed_at": "2026-12-09T08:14:57.403503"
+    },
+    {
+      "id": "263d294bdf95",
+      "title": "Число вакансий разработчиков ИИ выросло почти на треть",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166477",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 08:14",
+      "parsed_at": "2026-12-09T08:14:57.403485"
+    },
+    {
+      "id": "62d3083a18ae",
+      "title": "Силы ПВО сбили более 50 БПЛА в Ростовской области",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166649",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 08:14",
+      "parsed_at": "2026-12-09T08:14:57.403467"
+    },
+    {
+      "id": "4c5f79536b5a",
+      "title": "В Южной Корее инициировали импичмент председателя Верховного суда",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166669",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 08:14",
+      "parsed_at": "2026-12-09T08:14:57.403449"
+    },
+    {
+      "id": "b9c7af59e771",
+      "title": "Минобороны Эстонии: страны НАТО не смогут воевать с Россией дольше недели",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166671",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 08:14",
+      "parsed_at": "2026-12-09T08:14:57.403422"
+    },
+    {
+      "id": "33d1a64b285e",
+      "title": "Объем вторичного рынка билетов по итогам года может составить 10,8 млрд рублей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166403",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 08:14",
+      "parsed_at": "2026-12-09T08:14:57.403401"
+    },
+    {
+      "id": "7cf07656880a",
+      "title": "Кремль пока не видит готовности Европы к переговорам",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9166676",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 08:14",
+      "parsed_at": "2026-12-09T08:14:57.403371"
+    },
+    {
+      "id": "2f957a2a3529",
+      "title": "Повышение финансовой грамотности населения",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#64f7c422ec0d",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 08:14",
+      "parsed_at": "2026-12-09T08:14:56.456003"
+    },
+    {
+      "id": "628813efdc90",
+      "title": "АбонентамИнформация для абонентовГрафики работыРуководящие документыРаскрытие информацииПовышение финансовой грамотности",
+      "desc": "населенияКалькулятор",
+      "url": "https://tgnvoda.ru/avarii.php#734e9ce10602",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "09.12 08:14",
+      "parsed_at": "2026-12-09T08:14:56.455967"
+    },
     {
       "id": "395509429bc5",
       "title": "Губернатор Калининградской области заявил о достаточных запасах топлива",
@@ -1229,105 +1328,6 @@
       "is_urgent": false,
       "published_at": "03.12 05:49",
       "parsed_at": "2026-12-03T05:49:48.673363"
-    },
-    {
-      "id": "5ca3398d1c6a",
-      "title": "Рубио: США продолжат попытки сблизить позиции России и Украины",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9148468",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "03.12 05:49",
-      "parsed_at": "2026-12-03T05:49:48.673352"
-    },
-    {
-      "id": "442e5e8458d6",
-      "title": "Китай вывел на орбиту комплекс для экспериментальных исследований",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9148469",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "03.12 05:49",
-      "parsed_at": "2026-12-03T05:49:48.673332"
-    },
-    {
-      "id": "38e0eba56e77",
-      "title": "Россия и Пакистан договорились расширять энергетическое сотрудничество",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9147514",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.965721"
-    },
-    {
-      "id": "c65329faef1a",
-      "title": "Вблизи Москвы сбиты еще 20 беспилотников",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9147521",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.965707"
-    },
-    {
-      "id": "06520737b730",
-      "title": "Arcom потребовал от Meta*, Telegram и X блокировать российские СМИ во Франции",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9147519",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.965695"
-    },
-    {
-      "id": "d16d0ff58dc0",
-      "title": "Грушко: ОБСЕ вытеснена на периферию политических процессов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9147522",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.965683"
-    },
-    {
-      "id": "b919d2d45d0b",
-      "title": "Уиткофф: всем сторонам конфликта на Украине придется принять сложные решения",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9147523",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.965671"
-    },
-    {
-      "id": "9d1f9e73a551",
-      "title": "Макрон: страны ЕС не успевают адаптироваться к развитию ИИ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9147524",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.965657"
-    },
-    {
-      "id": "7faa518b5391",
-      "title": "Пентагон подтвердил сообщения о военных испытаниях Китая в космосе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9147528",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "02.12 06:15",
-      "parsed_at": "2026-12-02T06:15:36.965644"
     }
   ]
 }
