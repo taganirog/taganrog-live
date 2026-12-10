@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-09T22:13:22.607076",
+  "last_updated": "2026-12-10T11:27:39.373068",
   "stats": {
-    "zhkh": 3,
-    "mchs": 3,
+    "zhkh": 2,
+    "mchs": 4,
     "works": 0,
     "events": 0,
     "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "6cecd677dd19",
+      "title": "Дубль Грицюка помог «Нью-Джерси» разгромить «Детройт» в матче НХЛ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167782",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "10.12 11:27",
+      "parsed_at": "2026-12-10T11:27:07.774896"
+    },
+    {
+      "id": "739725cecb39",
+      "title": "Очередь журналистов на «Итоги года» с Путиным достигла ста метров",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167787",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "10.12 11:27",
+      "parsed_at": "2026-12-10T11:27:07.774878"
+    },
+    {
+      "id": "f7e3b77f0c53",
+      "title": "Лишь 26% опрошенных видят перспективы у нынешнего работодателя",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167391",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "10.12 11:27",
+      "parsed_at": "2026-12-10T11:27:07.774861"
+    },
+    {
+      "id": "f33d7af2b0e2",
+      "title": "Выручка TSMC в ноябре выросла на 63,5% благодаря спросу на ИИ-чипы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167786",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "10.12 11:27",
+      "parsed_at": "2026-12-10T11:27:07.774842"
+    },
+    {
+      "id": "79b1257b5680",
+      "title": "Армия России заняла Зеленую Долину в Днепропетровской области",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167799",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "10.12 11:27",
+      "parsed_at": "2026-12-10T11:27:07.774823"
+    },
+    {
+      "id": "0a060a9d92b7",
+      "title": "Площадь пожара на складе у Павелецкого вокзала в Москве достигла 600 кв. м",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167793",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "10.12 11:27",
+      "parsed_at": "2026-12-10T11:27:07.774800"
+    },
+    {
+      "id": "624cc6d99301",
+      "title": "Число погибших при атаке ВСУ на Таганрог выросло до девяти",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9167804",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "10.12 11:27",
+      "parsed_at": "2026-12-10T11:27:07.774758"
+    },
     {
       "id": "7c804b942d8f",
       "title": "Правительству дадут право устанавливать порядок внебюджетных разработок вооружений",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "04.12 16:51",
       "parsed_at": "2026-12-04T16:51:09.726162"
-    },
-    {
-      "id": "7704ade9449c",
-      "title": "Светлана Бардина — о деловых кластерах в столице",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163543",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "04.12 16:51",
-      "parsed_at": "2026-12-04T16:51:09.726150"
-    },
-    {
-      "id": "41f5cdde2c67",
-      "title": "Капитан мадридского «Реала» Вальверде продлил контракт с клубом",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163777",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 16:51",
-      "parsed_at": "2026-12-04T16:51:09.726133"
-    },
-    {
-      "id": "a1ec2f73d382",
-      "title": "По Севморпути в Азию за июнь—ноябрь отправили 4,45 млн тонн СПГ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9149185",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 06:46",
-      "parsed_at": "2026-12-04T06:46:34.733453"
-    },
-    {
-      "id": "17e2885f5177",
-      "title": "Главный оттенок 2027 года",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9149366",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 06:46",
-      "parsed_at": "2026-12-04T06:46:34.733436"
-    },
-    {
-      "id": "c3e732c4939d",
-      "title": "Литва приостановила развертывание войск на границе с Калининградской областью",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9149387",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 06:46",
-      "parsed_at": "2026-12-04T06:46:34.733420"
-    },
-    {
-      "id": "13c7512dc377",
-      "title": "«Дальтрансуголь» оштрафован за загрязнение Татарского пролива на 400 млн рублей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9149389",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 06:46",
-      "parsed_at": "2026-12-04T06:46:34.733401"
-    },
-    {
-      "id": "18db905a48f4",
-      "title": "Яйца подорожали в рознице за год на 23,5%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9149208",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 06:46",
-      "parsed_at": "2026-12-04T06:46:34.733381"
     }
   ]
 }
