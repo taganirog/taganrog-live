@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-11T04:48:29.771498",
+  "last_updated": "2026-12-11T20:26:38.659883",
   "stats": {
     "zhkh": 2,
-    "mchs": 4,
+    "mchs": 3,
     "works": 0,
-    "events": 0,
-    "news": 114,
+    "events": 2,
+    "news": 113,
     "total": 120
   },
   "items": [
+    {
+      "id": "f8a6c5c38941",
+      "title": "В «Лужниках» пройдет фестиваль «Зимний день московского спорта»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9182795",
+      "source": "kommersant.ru",
+      "category": "events",
+      "is_urgent": false,
+      "published_at": "11.12 20:26",
+      "parsed_at": "2026-12-11T20:26:07.978642"
+    },
+    {
+      "id": "584d39d13937",
+      "title": "Путин сообщил о решении Трампа освободить журналиста Акинченко",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9182944",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "11.12 20:26",
+      "parsed_at": "2026-12-11T20:26:07.978627"
+    },
+    {
+      "id": "1e4173d4c2a2",
+      "title": "Число сбитых на подлете к Москве беспилотников увеличилось до 40",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9182946",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "11.12 20:26",
+      "parsed_at": "2026-12-11T20:26:07.978611"
+    },
+    {
+      "id": "ef603a4d5dcf",
+      "title": "На ВДНХ покажут российские павильоны на всемирных выставках разных лет",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9182790",
+      "source": "kommersant.ru",
+      "category": "events",
+      "is_urgent": false,
+      "published_at": "11.12 20:26",
+      "parsed_at": "2026-12-11T20:26:07.978594"
+    },
+    {
+      "id": "aaea4710a4df",
+      "title": "Трамп: РФ и Украина договорились обменяться военными по формуле «1702 на 1702»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9182952",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "11.12 20:26",
+      "parsed_at": "2026-12-11T20:26:07.978575"
+    },
+    {
+      "id": "6d7677441363",
+      "title": "Фармкомпании столкнулись с трудностями при регистрации препарата по зарубежным данным",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9168304",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "11.12 20:26",
+      "parsed_at": "2026-12-11T20:26:07.978556"
+    },
+    {
+      "id": "0aefc62313c6",
+      "title": "ЦБ оштрафовал Райффайзенбанк на 5 млн руб. за нарушение антисанкционных мер",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9182927",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "11.12 20:26",
+      "parsed_at": "2026-12-11T20:26:07.978529"
+    },
     {
       "id": "7edf3b539749",
       "title": "Канада впервые создала собственную службу внешней разведки",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "05.12 06:14",
       "parsed_at": "2026-12-05T06:14:43.407543"
-    },
-    {
-      "id": "a7ce1be033ea",
-      "title": "В Китае из-за пожара в туннеле погибли 22 человека",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164298",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "05.12 06:14",
-      "parsed_at": "2026-12-05T06:14:43.407514"
-    },
-    {
-      "id": "188a82c10616",
-      "title": "Суд в Москве отказался досрочно снять с Улюкаева запрет на работу на госслужбе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163977",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": true,
-      "published_at": "05.12 00:45",
-      "parsed_at": "2026-12-05T00:45:35.767580"
-    },
-    {
-      "id": "86528cb436ca",
-      "title": "Певица Аида Гарифуллина выступила в Большом зале Московской консерватории",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163980",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 00:45",
-      "parsed_at": "2026-12-05T00:45:35.767567"
-    },
-    {
-      "id": "25721bafb0be",
-      "title": "В Скадовске объявили траур после удара беспилотников по пансионату",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163981",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 00:45",
-      "parsed_at": "2026-12-05T00:45:35.767554"
-    },
-    {
-      "id": "d0cbc98b3d15",
-      "title": "Стубб: без прямого диалога Европы с Путиным мира на Украине не будет",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163983",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 00:45",
-      "parsed_at": "2026-12-05T00:45:35.767530"
-    },
-    {
-      "id": "29ab9f1d5766",
-      "title": "Трамп назвал осужденного экс-советника Болтона «настоящим мерзавцем»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163986",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 00:45",
-      "parsed_at": "2026-12-05T00:45:35.767517"
-    },
-    {
-      "id": "a22633e3f3d7",
-      "title": "Биткойн опускался ниже $47 тыс. впервые с февраля 2024 года",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163988",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 00:45",
-      "parsed_at": "2026-12-05T00:45:35.767502"
     }
   ]
 }
