@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T11:27:39.373068",
+  "last_updated": "2026-12-11T04:48:29.771498",
   "stats": {
     "zhkh": 2,
     "mchs": 4,
@@ -9,6 +9,72 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "7edf3b539749",
+      "title": "Канада впервые создала собственную службу внешней разведки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9168547",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "11.12 04:48",
+      "parsed_at": "2026-12-11T04:48:01.075080"
+    },
+    {
+      "id": "406ac70584e5",
+      "title": "Аэропорт Пулково обслуживает рейсы с ограничениями",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9168550",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "11.12 04:48",
+      "parsed_at": "2026-12-11T04:48:01.075068"
+    },
+    {
+      "id": "95cf79b35724",
+      "title": "CENTCOM: Иран с конца лета недополучил более $35 млрд из-за блокады",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9168552",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "11.12 04:48",
+      "parsed_at": "2026-12-11T04:48:01.075058"
+    },
+    {
+      "id": "5fce7ad83c35",
+      "title": "От Full Face до Barbie Botox: как меняются возможности ботулинотерапии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9168496",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "11.12 04:48",
+      "parsed_at": "2026-12-11T04:48:01.075048"
+    },
+    {
+      "id": "13561b09bdd7",
+      "title": "Силы ПВО сбили 8 БПЛА над Ленобластью",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9168553",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "11.12 04:48",
+      "parsed_at": "2026-12-11T04:48:01.075035"
+    },
+    {
+      "id": "97d0fcc956ae",
+      "title": "Semafor: владелец UFC и WWE обсуждал покупку «Формулы-1»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9168554",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "11.12 04:48",
+      "parsed_at": "2026-12-11T04:48:01.075021"
+    },
     {
       "id": "6cecd677dd19",
       "title": "Дубль Грицюка помог «Нью-Джерси» разгромить «Детройт» в матче НХЛ",
@@ -1262,72 +1328,6 @@
       "is_urgent": false,
       "published_at": "05.12 00:45",
       "parsed_at": "2026-12-05T00:45:35.767502"
-    },
-    {
-      "id": "67f40e73ca29",
-      "title": "Кушнер и Уиткофф обсудили с Украиной и ЕС контакты с Россией",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164286",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 00:45",
-      "parsed_at": "2026-12-05T00:45:35.767481"
-    },
-    {
-      "id": "5ac18f26af58",
-      "title": "Подростка в Волгоградской области арестовали по делу об убийстве матери",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163754",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 16:51",
-      "parsed_at": "2026-12-04T16:51:09.726208"
-    },
-    {
-      "id": "c9f61a65b335",
-      "title": "За шесть месяцев работодатели разместили 65,8 тыс. вакансий с новой разметкой",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163602",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 16:51",
-      "parsed_at": "2026-12-04T16:51:09.726197"
-    },
-    {
-      "id": "34c881818873",
-      "title": "Nvidia, Google и Microsoft согласовали десять принципов развития ИИ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163727",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 16:51",
-      "parsed_at": "2026-12-04T16:51:09.726185"
-    },
-    {
-      "id": "edb3d7dee1ce",
-      "title": "Маргарита Пушкина – о коллекционировании и современном искусстве",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163734",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 16:51",
-      "parsed_at": "2026-12-04T16:51:09.726175"
-    },
-    {
-      "id": "bbb3789a6fec",
-      "title": "BBC: в Афганистане не запрещали использовать женские имена в документах",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163709",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "04.12 16:51",
-      "parsed_at": "2026-12-04T16:51:09.726162"
     }
   ]
 }
