@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T20:26:38.659883",
+  "last_updated": "2026-12-12T11:54:48.109908",
   "stats": {
     "zhkh": 2,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "f761a8d2d7ab",
+      "title": "Собянин сообщил об атаке более 600 беспилотников на Московский регион",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183389",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "12.12 11:54",
+      "parsed_at": "2026-12-12T11:54:17.880214"
+    },
+    {
+      "id": "b61958d4cc6a",
+      "title": "Минобороны сообщило об ударе по дата-центру «Укртелекома»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183391",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "12.12 11:54",
+      "parsed_at": "2026-12-12T11:54:17.880197"
+    },
+    {
+      "id": "6f8ed484b4c1",
+      "title": "При взрыве на оборонном предприятии в Сербии пострадали сотни человек",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183393",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "12.12 11:54",
+      "parsed_at": "2026-12-12T11:54:17.880181"
+    },
+    {
+      "id": "67a04b4e0801",
+      "title": "Spiegel рассказал о ссоре Мерца с главой Саксонии-Анхальт из-за помощи Украине",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183394",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "12.12 11:54",
+      "parsed_at": "2026-12-12T11:54:17.880165"
+    },
+    {
+      "id": "7a5a62de48ce",
+      "title": "Старейшая жительница Земли умерла в возрасте 117 лет",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183397",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "12.12 11:54",
+      "parsed_at": "2026-12-12T11:54:17.880147"
+    },
+    {
+      "id": "db0b1b341324",
+      "title": "Собянин предупредил москвичей о сильном снегопаде",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183398",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "12.12 11:54",
+      "parsed_at": "2026-12-12T11:54:17.880123"
+    },
+    {
+      "id": "0b8bf11d7396",
+      "title": "Республика Сербская предложила Сербии помощь после взрыва на заводе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183404",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "12.12 11:54",
+      "parsed_at": "2026-12-12T11:54:17.880087"
+    },
     {
       "id": "f8a6c5c38941",
       "title": "В «Лужниках» пройдет фестиваль «Зимний день московского спорта»",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "05.12 15:22",
       "parsed_at": "2026-12-05T15:22:16.481950"
-    },
-    {
-      "id": "5b318a6d8275",
-      "title": "Катар предупредил о продлении ограничений на поставки СПГ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164413",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 15:22",
-      "parsed_at": "2026-12-05T15:22:16.481930"
-    },
-    {
-      "id": "1bd3757fb221",
-      "title": "КСИР сообщил о подрыве нефтяного танкера восточнее Ормузского пролива",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164292",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 06:14",
-      "parsed_at": "2026-12-05T06:14:43.407636"
-    },
-    {
-      "id": "97fff2645c3c",
-      "title": "Глава Nvidia Хуанг на допросе в Конгрессе 260 раз ответил «не знаю» и «не помню»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164293",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 06:14",
-      "parsed_at": "2026-12-05T06:14:43.407619"
-    },
-    {
-      "id": "b90d562bc398",
-      "title": "США не согласовали с Европой общее заявление по переговорам с Россией",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164294",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 06:14",
-      "parsed_at": "2026-12-05T06:14:43.407600"
-    },
-    {
-      "id": "d247de578aee",
-      "title": "Россия не станет закрывать погранпереходы в ответ на закрытие границы Эстонией",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164295",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 06:14",
-      "parsed_at": "2026-12-05T06:14:43.407583"
-    },
-    {
-      "id": "96ae5caa374d",
-      "title": "Признанное иноагнетом издание «Рабкор» объявило о прекращении работы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164296",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 06:14",
-      "parsed_at": "2026-12-05T06:14:43.407563"
-    },
-    {
-      "id": "923c45d284b3",
-      "title": "Axios: республиканцы допустили импичмент Трампа из-за скандала вокруг Nvidia",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164297",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 06:14",
-      "parsed_at": "2026-12-05T06:14:43.407543"
     }
   ]
 }
