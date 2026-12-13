@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-12T11:54:48.109908",
+  "last_updated": "2026-12-13T03:47:43.377725",
   "stats": {
-    "zhkh": 2,
+    "zhkh": 1,
     "mchs": 3,
     "works": 0,
     "events": 2,
-    "news": 113,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "41f566208894",
+      "title": "Число пострадавших при взрыве в бане в Ставрополье увеличилось до 12",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183581",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 03:47",
+      "parsed_at": "2026-12-13T03:47:10.552721"
+    },
+    {
+      "id": "059df3a64f85",
+      "title": "NYT: США предложили руководству Кубы изгнание в Турции",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183576",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 03:47",
+      "parsed_at": "2026-12-13T03:47:10.552708"
+    },
+    {
+      "id": "d58ccf7b1a5c",
+      "title": "Полиция Рима применила водометы против протестующих",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183582",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 03:47",
+      "parsed_at": "2026-12-13T03:47:10.552695"
+    },
+    {
+      "id": "b64d5749e1ba",
+      "title": "Трамп подписал закон о финансировании правительства",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183583",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 03:47",
+      "parsed_at": "2026-12-13T03:47:10.552683"
+    },
+    {
+      "id": "88e5332bd7c7",
+      "title": "Сторонники Нетаньяху перекрыли шоссе и развели костер",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183584",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 03:47",
+      "parsed_at": "2026-12-13T03:47:10.552670"
+    },
+    {
+      "id": "1168a4066760",
+      "title": "Вэнс заявил о завершении эпохи глобализма",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183585",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 03:47",
+      "parsed_at": "2026-12-13T03:47:10.552656"
+    },
+    {
+      "id": "393d57e95984",
+      "title": "Bloomberg: США выступает за экономическую блокаду Ирана вместо эскалации",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183586",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 03:47",
+      "parsed_at": "2026-12-13T03:47:10.552636"
+    },
     {
       "id": "f761a8d2d7ab",
       "title": "Собянин сообщил об атаке более 600 беспилотников на Московский регион",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "05.12 23:45",
       "parsed_at": "2026-12-05T23:45:46.635533"
-    },
-    {
-      "id": "6342eeae5b0a",
-      "title": "Атака ВСУ оставила без света более 80 тыс. людей в ЛНР",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164524",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": true,
-      "published_at": "05.12 23:45",
-      "parsed_at": "2026-12-05T23:45:46.635509"
-    },
-    {
-      "id": "05cbaf5c6861",
-      "title": "Минобороны сообщило об уничтожении 324 беспилотников ВСУ за сутки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164403",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 15:22",
-      "parsed_at": "2026-12-05T15:22:16.482003"
-    },
-    {
-      "id": "3d65caf4b6d0",
-      "title": "Минобороны сообщило об ударах по инфраструктуре ВСУ в 144 районах",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164406",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 15:22",
-      "parsed_at": "2026-12-05T15:22:16.481993"
-    },
-    {
-      "id": "6a2c10c27601",
-      "title": "В Кремле усомнились в полезности переговоров по Украине с участием Европы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164408",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 15:22",
-      "parsed_at": "2026-12-05T15:22:16.481983"
-    },
-    {
-      "id": "e1525220d164",
-      "title": "Песков: решение об участии Европы в переговорах по Украине примет Путин",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164409",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 15:22",
-      "parsed_at": "2026-12-05T15:22:16.481972"
-    },
-    {
-      "id": "b635ecaf32b6",
-      "title": "Лыжник Большунов выиграл гонку на 10 км на этапе Кубка России",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164412",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 15:22",
-      "parsed_at": "2026-12-05T15:22:16.481961"
-    },
-    {
-      "id": "d83075a61bfa",
-      "title": "Руководитель «Молодой гвардии Единой России» Антон Демидов ушел в отставку",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164410",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 15:22",
-      "parsed_at": "2026-12-05T15:22:16.481950"
     }
   ]
 }
