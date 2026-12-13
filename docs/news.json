@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T03:47:43.377725",
+  "last_updated": "2026-12-13T17:01:50.471813",
   "stats": {
     "zhkh": 1,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "1615d24197de",
+      "title": "Какие иски сотрудников и работодателей рассматривают суды",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183752",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 17:01",
+      "parsed_at": "2026-12-13T17:01:22.235255"
+    },
+    {
+      "id": "0edb774a956f",
+      "title": "Путин заявил о готовности России отразить возможную агрессию Европы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183768",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 17:01",
+      "parsed_at": "2026-12-13T17:01:22.235240"
+    },
+    {
+      "id": "180dd6549c58",
+      "title": "Суд отказал в заключении под стражу бывшего замдиректора ГМИИ им. А. С. Пушкина",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183760",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 17:01",
+      "parsed_at": "2026-12-13T17:01:22.235213"
+    },
+    {
+      "id": "9ed10a1c1f89",
+      "title": "Президент Кубы призвал укрепить оборону страны из-за угрозы со стороны США",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183769",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 17:01",
+      "parsed_at": "2026-12-13T17:01:22.235198"
+    },
+    {
+      "id": "cb6b97e33ac3",
+      "title": "WSJ: известному корпоративному рейдеру Карлу Айкану грозит банкротство",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183745",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 17:01",
+      "parsed_at": "2026-12-13T17:01:22.235182"
+    },
+    {
+      "id": "375689f6d31d",
+      "title": "Почему взрывы на сербском оборонном заводе могут быть не случайны: мнения СМИ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183738",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 17:01",
+      "parsed_at": "2026-12-13T17:01:22.235164"
+    },
+    {
+      "id": "60a7ce9551c8",
+      "title": "Какова обстановка в городе на фоне снегопада",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183771",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "13.12 17:01",
+      "parsed_at": "2026-12-13T17:01:22.235138"
+    },
     {
       "id": "41f566208894",
       "title": "Число пострадавших при взрыве в бане в Ставрополье увеличилось до 12",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "06.12 04:59",
       "parsed_at": "2026-12-06T04:59:13.040963"
-    },
-    {
-      "id": "d20d24caa880",
-      "title": "В США резко выросли продажи оружия после победы демократов на выборах",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164539",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 04:59",
-      "parsed_at": "2026-12-06T04:59:13.040949"
-    },
-    {
-      "id": "54abe374d4d2",
-      "title": "Минобрнауки: российские приборы составляют почти 50% доли закупок вузов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164513",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 23:45",
-      "parsed_at": "2026-12-05T23:45:46.635609"
-    },
-    {
-      "id": "182f3d61beef",
-      "title": "Open AI и Anthropic сообщили об уязвимостях в алгоритмах защиты интернета",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164515",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 23:45",
-      "parsed_at": "2026-12-05T23:45:46.635596"
-    },
-    {
-      "id": "9ee0a60f5992",
-      "title": "165 лет назад родился Константин Коровин",
-      "desc": "",
-      "url": "https://www.myweekend.ru/doc/9163862",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 23:45",
-      "parsed_at": "2026-12-05T23:45:46.635583"
-    },
-    {
-      "id": "95d4ec4f1a20",
-      "title": "«Манчестер Юнайтед» прервал серию матчей без побед после протеста болельщиков",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164519",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 23:45",
-      "parsed_at": "2026-12-05T23:45:46.635570"
-    },
-    {
-      "id": "a15b649d2e4b",
-      "title": "Число сбитых на подлете к Москве беспилотников достигло 37",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164520",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 23:45",
-      "parsed_at": "2026-12-05T23:45:46.635554"
-    },
-    {
-      "id": "d4419c15bdd0",
-      "title": "В США казнили бывшего военнослужащего Нидала Хасана",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164521",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "05.12 23:45",
-      "parsed_at": "2026-12-05T23:45:46.635533"
     }
   ]
 }
