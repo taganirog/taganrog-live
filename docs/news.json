@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T17:01:50.471813",
+  "last_updated": "2026-12-14T08:11:23.729351",
   "stats": {
     "zhkh": 1,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "afb31f3982f7",
+      "title": "Boeing поставит вьетнамской авиакомпании до 20 самолетов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183977",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "14.12 08:10",
+      "parsed_at": "2026-12-14T08:10:50.884969"
+    },
+    {
+      "id": "7911d1fd40bc",
+      "title": "Правительство Таиланда устояло после парламентских дебатов о вотуме недоверия",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183984",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "14.12 08:10",
+      "parsed_at": "2026-12-14T08:10:50.884956"
+    },
+    {
+      "id": "00d093aaed17",
+      "title": "БПЛА атаковали в Черном море три следовавших в Россию турецких судна",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183990",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "14.12 08:10",
+      "parsed_at": "2026-12-14T08:10:50.884942"
+    },
+    {
+      "id": "082997a5c144",
+      "title": "Стоимость огурцов за год выросла на 15–30%",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183485",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "14.12 08:10",
+      "parsed_at": "2026-12-14T08:10:50.884929"
+    },
+    {
+      "id": "b4ad9dd69127",
+      "title": "История непальца, потерявшего зрение на СВО",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183883",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "14.12 08:10",
+      "parsed_at": "2026-12-14T08:10:50.884915"
+    },
+    {
+      "id": "a4ace735b20a",
+      "title": "Владельцы iPhone смогут скачать нацмессенджер из App Store под другим названием",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9183988",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "14.12 08:10",
+      "parsed_at": "2026-12-14T08:10:50.884902"
+    },
+    {
+      "id": "fc769771e687",
+      "title": "Предприятиям предложили усилить контроль за действиями руководителей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9182640",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "14.12 08:10",
+      "parsed_at": "2026-12-14T08:10:50.884881"
+    },
     {
       "id": "1615d24197de",
       "title": "Какие иски сотрудников и работодателей рассматривают суды",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "06.12 13:02",
       "parsed_at": "2026-12-06T13:02:51.783981"
-    },
-    {
-      "id": "d01b70b92c95",
-      "title": "Google и Mozilla поменяют стандарт шифрования из-за угрозы ИИ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164612",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 13:02",
-      "parsed_at": "2026-12-06T13:02:51.783952"
-    },
-    {
-      "id": "8bc637451817",
-      "title": "На подлете к Москве сбили 21 беспилотник",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164532",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 04:59",
-      "parsed_at": "2026-12-06T04:59:13.041011"
-    },
-    {
-      "id": "983ea449ffcf",
-      "title": "Британия решила привлечь частные компании к охоте на российские подлодки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164533",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 04:59",
-      "parsed_at": "2026-12-06T04:59:13.041002"
-    },
-    {
-      "id": "60f430f2896b",
-      "title": "«Золотой граммофон» раздал 34 статуэтки по новой системе отбора победителей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164534",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 04:59",
-      "parsed_at": "2026-12-06T04:59:13.040993"
-    },
-    {
-      "id": "8d5bb7b04e88",
-      "title": "Глава ЦРУ сообщил о контактах с российскими спецслужбами",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164535",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 04:59",
-      "parsed_at": "2026-12-06T04:59:13.040983"
-    },
-    {
-      "id": "733be035dafc",
-      "title": "В Бейруте в столкновениях с «Хезболлой» пострадали 100 ливанских силовиков",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164536",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 04:59",
-      "parsed_at": "2026-12-06T04:59:13.040974"
-    },
-    {
-      "id": "e6429971e597",
-      "title": "Хегсет рассказал о планах США ускорить переход к «НАТО 3.0»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164537",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 04:59",
-      "parsed_at": "2026-12-06T04:59:13.040963"
     }
   ]
 }
