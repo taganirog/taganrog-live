@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-15T02:04:33.531827",
+  "last_updated": "2026-12-15T19:54:49.729917",
   "stats": {
     "zhkh": 1,
-    "mchs": 2,
+    "mchs": 3,
     "works": 0,
     "events": 2,
-    "news": 115,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "9a451cab8566",
+      "title": "Пираты проникли на борт сухогруза в Аденском заливе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9185833",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "15.12 19:54",
+      "parsed_at": "2026-12-15T19:54:21.310330"
+    },
+    {
+      "id": "7f141a550fea",
+      "title": "Нейросети лучше человека составляют заключения по итогу беседы с пациентом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9185801",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "15.12 19:54",
+      "parsed_at": "2026-12-15T19:54:21.310317"
+    },
+    {
+      "id": "c4e2b0a97e0e",
+      "title": "Микрофинансисты массово просят отсрочку от обязательного применения биометрии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9185795",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "15.12 19:54",
+      "parsed_at": "2026-12-15T19:54:21.310303"
+    },
+    {
+      "id": "884bb4c7a849",
+      "title": "Замгендиректора ЦБТ Владислав Святик о ходе внедрения биометрической идентификации",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9185673",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "15.12 19:54",
+      "parsed_at": "2026-12-15T19:54:21.310290"
+    },
+    {
+      "id": "15cf85423051",
+      "title": "Бывшего калининградского чиновника приговорили к 14 годам за сотрудничество с ВСУ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9185793",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "15.12 19:54",
+      "parsed_at": "2026-12-15T19:54:21.310276"
+    },
+    {
+      "id": "cb47d04dc60d",
+      "title": "Трамп сообщил об устранении разногласий с Турцией по С-400",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9185849",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "15.12 19:54",
+      "parsed_at": "2026-12-15T19:54:21.310260"
+    },
+    {
+      "id": "85608524da4f",
+      "title": "В кинотеатрах начинают показывать «Времена любви»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9185759",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "15.12 19:54",
+      "parsed_at": "2026-12-15T19:54:21.310238"
+    },
+    {
+      "id": "5ebc7cabc5ee",
+      "title": "Погода в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/pogoda-v-taganroge",
+      "source": "mytaganrog.com",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "15.12 19:54",
+      "parsed_at": "2026-12-15T19:54:16.318641"
+    },
     {
       "id": "d31496220a27",
       "title": "Трамп выразил надежду на постоянное перемирие между Россией и Украиной",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "07.12 03:50",
       "parsed_at": "2026-12-07T03:50:11.914092"
-    },
-    {
-      "id": "71ba29294f6c",
-      "title": "Транспорт в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:11.914058"
-    },
-    {
-      "id": "45daaf4ed7eb",
-      "title": "Совет племен Ливии призвал выдворить граждан Украины из страны",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164776",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 21:48",
-      "parsed_at": "2026-12-06T21:48:03.531326"
-    },
-    {
-      "id": "59430a00a37f",
-      "title": "В молодежном крыле «Единой России» сменился лидер",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164750",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 21:48",
-      "parsed_at": "2026-12-06T21:48:03.531312"
-    },
-    {
-      "id": "3151e5c595f0",
-      "title": "«Единая Россия» отчиталась за прошедшую четверть века и наметила планы на следующую",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164770",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 21:48",
-      "parsed_at": "2026-12-06T21:48:03.531296"
-    },
-    {
-      "id": "f24236b83f88",
-      "title": "Новый пресс-секретарь Белого дома заявил о ежедневных контактах с Россией",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164781",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 21:48",
-      "parsed_at": "2026-12-06T21:48:03.531264"
-    },
-    {
-      "id": "16572656dbb7",
-      "title": "Reuters: правительственный самолет США приземлился в Москве",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164783",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 21:48",
-      "parsed_at": "2026-12-06T21:48:03.531248"
-    },
-    {
-      "id": "29d2e056a12d",
-      "title": "Московский клуб выиграл дерби со «Спартаком» и стал зимним чемпионом",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164773",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 21:48",
-      "parsed_at": "2026-12-06T21:48:03.531231"
-    },
-    {
-      "id": "9b64528fc222",
-      "title": "Трамп призвал провести «гигантское» снижение базовой ставки в США",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164791",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "06.12 21:48",
-      "parsed_at": "2026-12-06T21:48:03.531204"
     }
   ]
 }
