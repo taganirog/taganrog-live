@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-15T19:54:49.729917",
+  "last_updated": "2026-12-16T10:50:37.027768",
   "stats": {
-    "zhkh": 1,
-    "mchs": 3,
+    "zhkh": 2,
+    "mchs": 2,
     "works": 0,
     "events": 2,
     "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "8d9a96d5888b",
+      "title": "В Гомель прибыли первые самолеты с украинскими военнопленными для обмена",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186151",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 10:50",
+      "parsed_at": "2026-12-16T10:50:08.857137"
+    },
+    {
+      "id": "24092bba5737",
+      "title": "Суд дал 20 лет участнику нападения на российских военных в Чечне в 1999 году",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186150",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 10:50",
+      "parsed_at": "2026-12-16T10:50:08.857125"
+    },
+    {
+      "id": "cc7dab16467c",
+      "title": "После взрыва в Верхней Салде разрушены 20 квартир",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186163",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 10:50",
+      "parsed_at": "2026-12-16T10:50:08.857111"
+    },
+    {
+      "id": "6de7df299006",
+      "title": "Эстония готова поставить Украине десятки локомотивов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186154",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 10:50",
+      "parsed_at": "2026-12-16T10:50:08.857099"
+    },
+    {
+      "id": "f5695c94117b",
+      "title": "Танкер подорвался на мине к востоку от Ормузского пролива",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186156",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 10:50",
+      "parsed_at": "2026-12-16T10:50:08.857081"
+    },
+    {
+      "id": "dc3c5da9a840",
+      "title": "После взрыва в Верхней Салде прошли обыски в газообслуживающей организации",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186176",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "16.12 10:50",
+      "parsed_at": "2026-12-16T10:50:08.857067"
+    },
+    {
+      "id": "9e4766be896a",
+      "title": "Макрон ответил на вопрос о переходе Трампа на сторону России",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186175",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 10:50",
+      "parsed_at": "2026-12-16T10:50:08.857047"
+    },
+    {
+      "id": "71ba29294f6c",
+      "title": "Транспорт в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 10:50",
+      "parsed_at": "2026-12-16T10:50:06.008976"
+    },
     {
       "id": "9a451cab8566",
       "title": "Пираты проникли на борт сухогруза в Аденском заливе",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "07.12 03:50",
       "parsed_at": "2026-12-07T03:50:15.455630"
-    },
-    {
-      "id": "c5d9c3eaa866",
-      "title": "Глава ЦРУ заявил о способности КСИР сместить Моджтабу Хаменеи",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164837",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:15.455611"
-    },
-    {
-      "id": "835c284785ad",
-      "title": "США атаковали танкер в Оманском заливе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164836",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:15.455585"
-    },
-    {
-      "id": "47c621f13b53",
-      "title": "В Минвостокразвитии заявили о плановой подготовке СМП к круглогодичной навигации",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164838",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:15.455564"
-    },
-    {
-      "id": "1a5225894160",
-      "title": "Глава венгерской OTP назвал уход банков из России большой ошибкой",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164840",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:15.455536"
-    },
-    {
-      "id": "aea370a444ee",
-      "title": "происшествия в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/proishestvia-v-taganroge",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:11.914401"
-    },
-    {
-      "id": "2c7952f8718b",
-      "title": "Транспорт в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/transport-in-rostov",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:11.914138"
-    },
-    {
-      "id": "a6ce80a572fd",
-      "title": "Расписание рейсов аэропорта Ростова-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/aeroport-rostov-na-donu-raspisanie-reysov-onlayn-tablo-prileta-i-vyleta-samoletov",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:11.914117"
-    },
-    {
-      "id": "30e0fde45105",
-      "title": "Погода в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:11.914092"
     }
   ]
 }
