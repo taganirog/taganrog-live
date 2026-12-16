@@ -1,14 +1,135 @@
 {
-  "last_updated": "2026-12-16T10:50:37.027768",
+  "last_updated": "2026-12-16T21:34:34.734851",
   "stats": {
-    "zhkh": 2,
-    "mchs": 2,
-    "works": 0,
+    "zhkh": 1,
+    "mchs": 3,
+    "works": 2,
     "events": 2,
-    "news": 114,
+    "news": 112,
     "total": 120
   },
   "items": [
+    {
+      "id": "f554e501f1c6",
+      "title": "Центризбирком начал подготовку к следующим выборам президента",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186851",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 21:34",
+      "parsed_at": "2026-12-16T21:34:04.639829"
+    },
+    {
+      "id": "8c6b6f07d707",
+      "title": "Владелец Zara стал самой дорогой модной компанией Европы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186899",
+      "source": "kommersant.ru",
+      "category": "works",
+      "is_urgent": false,
+      "published_at": "16.12 21:34",
+      "parsed_at": "2026-12-16T21:34:04.639812"
+    },
+    {
+      "id": "df08f932d926",
+      "title": "Роспотребнадзор заинтересовался жалобами на стекло в продуктах «Вкусвилла»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186889",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 21:34",
+      "parsed_at": "2026-12-16T21:34:04.639794"
+    },
+    {
+      "id": "f777ddbdb33e",
+      "title": "Банки символически удлиняют сроки депозитов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186775",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 21:34",
+      "parsed_at": "2026-12-16T21:34:04.639775"
+    },
+    {
+      "id": "dec39990d418",
+      "title": "Минэнерго дорабатывает модель возврата инвестиций в строительство ГЭС",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186893",
+      "source": "kommersant.ru",
+      "category": "works",
+      "is_urgent": false,
+      "published_at": "16.12 21:34",
+      "parsed_at": "2026-12-16T21:34:04.639757"
+    },
+    {
+      "id": "894ceb926233",
+      "title": "Google заплатит штраф в $1 млрд в США и создаст поисковик без ИИ для школьников",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186905",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 21:34",
+      "parsed_at": "2026-12-16T21:34:04.639737"
+    },
+    {
+      "id": "f1c1145b159a",
+      "title": "Google согласилась выплатить рекордный штраф за нарушение прав детей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186910",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 21:34",
+      "parsed_at": "2026-12-16T21:34:04.639709"
+    },
+    {
+      "id": "aea370a444ee",
+      "title": "происшествия в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/proishestvia-v-taganroge",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 21:34",
+      "parsed_at": "2026-12-16T21:34:01.459986"
+    },
+    {
+      "id": "2c7952f8718b",
+      "title": "Транспорт в Ростове-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/transport-in-rostov",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 21:34",
+      "parsed_at": "2026-12-16T21:34:01.459722"
+    },
+    {
+      "id": "a6ce80a572fd",
+      "title": "Расписание рейсов аэропорта Ростова-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/aeroport-rostov-na-donu-raspisanie-reysov-onlayn-tablo-prileta-i-vyleta-samoletov",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "16.12 21:34",
+      "parsed_at": "2026-12-16T21:34:01.459701"
+    },
+    {
+      "id": "30e0fde45105",
+      "title": "Погода в Ростове-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
+      "source": "mytaganrog.com",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "16.12 21:34",
+      "parsed_at": "2026-12-16T21:34:01.459676"
+    },
     {
       "id": "8d9a96d5888b",
       "title": "В Гомель прибыли первые самолеты с украинскими военнопленными для обмена",
@@ -1207,127 +1328,6 @@
       "is_urgent": false,
       "published_at": "08.12 02:06",
       "parsed_at": "2026-12-08T02:06:41.007746"
-    },
-    {
-      "id": "182dbd0cbfa6",
-      "title": "культура в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/culture-in-taganrog",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 02:06",
-      "parsed_at": "2026-12-08T02:06:37.678474"
-    },
-    {
-      "id": "384ab341a8f0",
-      "title": "ЦБ рассмотрит «меры быстрого реагирования» на нарушения аудиторов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165087",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 12:17",
-      "parsed_at": "2026-12-07T12:17:06.850086"
-    },
-    {
-      "id": "6e1444371acb",
-      "title": "Эксперт определил расход топлива Volga C50",
-      "desc": "",
-      "url": "https://www.autopilot.ru/doc/9163783",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 12:17",
-      "parsed_at": "2026-12-07T12:17:06.850069"
-    },
-    {
-      "id": "bb1e726a3573",
-      "title": "Президент Узбекистана поедет на саммит G20 по приглашению Трампа",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165101",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 12:17",
-      "parsed_at": "2026-12-07T12:17:06.850052"
-    },
-    {
-      "id": "b72b4558ca20",
-      "title": "Главное на рынке недвижимости к утру 7 декабря",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165114",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 12:17",
-      "parsed_at": "2026-12-07T12:17:06.850034"
-    },
-    {
-      "id": "81805755e545",
-      "title": "Giper.fm арендовал склады в Подмосковье и Екатеринбурге",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9163938",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 12:17",
-      "parsed_at": "2026-12-07T12:17:06.850016"
-    },
-    {
-      "id": "1dcb09be2c74",
-      "title": "Правительство одобрило инвестнадбавки к тарифам ЖКХ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165118",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "07.12 12:17",
-      "parsed_at": "2026-12-07T12:17:06.849996"
-    },
-    {
-      "id": "da93523c56bd",
-      "title": "В Великобритании возродят марку TVR со спорткаром Griffith",
-      "desc": "",
-      "url": "https://www.autopilot.ru/doc/9165120",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 12:17",
-      "parsed_at": "2026-12-07T12:17:06.849971"
-    },
-    {
-      "id": "c1e8c01e515a",
-      "title": "SVT: в Швеции задержали подозреваемого в проникновении в дом главы МИД",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164832",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:15.455665"
-    },
-    {
-      "id": "cca2be4641ff",
-      "title": "Reuters: АНБ планирует ограничить поиск уязвимостей в шифровании с помощью ИИ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164834",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:15.455649"
-    },
-    {
-      "id": "dab5f98fcf14",
-      "title": "Bloomberg: США отказали Японии в расширении производства ракет Patriot",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9164835",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "07.12 03:50",
-      "parsed_at": "2026-12-07T03:50:15.455630"
     }
   ]
 }
