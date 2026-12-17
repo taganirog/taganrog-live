@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-17T21:47:05.967290",
+  "last_updated": "2026-12-18T01:38:20.005980",
   "stats": {
     "zhkh": 2,
     "mchs": 4,
-    "works": 2,
+    "works": 3,
     "events": 2,
-    "news": 110,
+    "news": 109,
     "total": 120
   },
   "items": [
+    {
+      "id": "39ebef8a210d",
+      "title": "Чего ожидать в 2027 году и в чем его встречать",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9182607",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 01:37",
+      "parsed_at": "2026-12-18T01:37:51.602103"
+    },
+    {
+      "id": "20dce568abf6",
+      "title": "Ароматы, средства для ухода и макияжа",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9182609",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 01:37",
+      "parsed_at": "2026-12-18T01:37:51.602087"
+    },
+    {
+      "id": "b8dbb6b6698c",
+      "title": "в Barvikha Hotel & Spa",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9182610",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 01:37",
+      "parsed_at": "2026-12-18T01:37:51.602071"
+    },
+    {
+      "id": "1a649889477c",
+      "title": "Медведев назвал визовый запрет ЕС наградой для участников СВО",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188001",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 01:37",
+      "parsed_at": "2026-12-18T01:37:51.602054"
+    },
+    {
+      "id": "5d5a5ecc7f17",
+      "title": "Сторонники Нетаньяху перекрыли дороги на протестах против правительства Израиля",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188005",
+      "source": "kommersant.ru",
+      "category": "works",
+      "is_urgent": false,
+      "published_at": "18.12 01:37",
+      "parsed_at": "2026-12-18T01:37:51.602037"
+    },
+    {
+      "id": "6c8df39c370e",
+      "title": "В МИД РФ увидели риск провокаций Киева и Кишинева против Приднестровья",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188006",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 01:37",
+      "parsed_at": "2026-12-18T01:37:51.602011"
+    },
+    {
+      "id": "2f957a2a3529",
+      "title": "Повышение финансовой грамотности населения",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#64f7c422ec0d",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 01:37",
+      "parsed_at": "2026-12-18T01:37:50.582074"
+    },
     {
       "id": "19b17b295d9e",
       "title": "Как Верховный главнокомандующий выступил в Национальном центре управления обороной",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "10.12 11:27",
       "parsed_at": "2026-12-10T11:27:07.774758"
-    },
-    {
-      "id": "7c804b942d8f",
-      "title": "Правительству дадут право устанавливать порядок внебюджетных разработок вооружений",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167423",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 22:12",
-      "parsed_at": "2026-12-09T22:12:54.324481"
-    },
-    {
-      "id": "48f071dd0483",
-      "title": "Эндрю Тейта обвинили в Британии в преступлениях против 15-летней",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167518",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 22:12",
-      "parsed_at": "2026-12-09T22:12:54.324463"
-    },
-    {
-      "id": "28b30f7c6cec",
-      "title": "Законопроект о вакцинации от ВПЧ рассмотрят сразу во втором чтении",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167320",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 22:12",
-      "parsed_at": "2026-12-09T22:12:54.324446"
-    },
-    {
-      "id": "174cc7c11228",
-      "title": "«Черкизово» может выкупить активы ГК «Останкино»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167503",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 22:12",
-      "parsed_at": "2026-12-09T22:12:54.324427"
-    },
-    {
-      "id": "2c289958e34c",
-      "title": "Axios: глава ФБР 6 декабря встречался с российскими чиновниками в Москве",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167515",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 22:12",
-      "parsed_at": "2026-12-09T22:12:54.324409"
-    },
-    {
-      "id": "bf442b6eecff",
-      "title": "«Авито» заблокировал объявления о перепродаже билетов на «Щелкунчика» в Большом",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167531",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 22:12",
-      "parsed_at": "2026-12-09T22:12:54.324389"
-    },
-    {
-      "id": "a673817a7879",
-      "title": "ФРС повысила ставку до 4-4,25%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167522",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 22:12",
-      "parsed_at": "2026-12-09T22:12:54.324361"
     }
   ]
 }
