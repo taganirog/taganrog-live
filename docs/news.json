@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-17T03:42:19.401377",
+  "last_updated": "2026-12-17T09:49:11.524810",
   "stats": {
-    "zhkh": 1,
+    "zhkh": 2,
     "mchs": 4,
     "works": 2,
     "events": 2,
-    "news": 111,
+    "news": 110,
     "total": 120
   },
   "items": [
+    {
+      "id": "d2cf0306d10c",
+      "title": "Путин заявил о беспокойстве россиян из-за роста тарифов ЖКХ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187071",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "17.12 09:48",
+      "parsed_at": "2026-12-17T09:48:42.818965"
+    },
+    {
+      "id": "e32eee8b88fb",
+      "title": "Бывшему замминистра транспорта Чалику дали четыре года условно за растрату",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187089",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 09:48",
+      "parsed_at": "2026-12-17T09:48:42.818940"
+    },
+    {
+      "id": "849400077aa4",
+      "title": "Британские военные сообщили об атаке на танкер в Ормузском проливе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187081",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 09:48",
+      "parsed_at": "2026-12-17T09:48:42.818908"
+    },
+    {
+      "id": "fb7869430ac7",
+      "title": "Кандидат в президенты Франции может предпочесть судимость отмене приговора",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187076",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 09:48",
+      "parsed_at": "2026-12-17T09:48:42.818875"
+    },
+    {
+      "id": "6ca09eb06e23",
+      "title": "Дмитрий Дризе — о непростом выборе Европы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187083",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 09:48",
+      "parsed_at": "2026-12-17T09:48:42.818837"
+    },
+    {
+      "id": "961c867ade9a",
+      "title": "Зарплаты представителей ряда экспертных профессий выросли на 10–16%",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186794",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 09:48",
+      "parsed_at": "2026-12-17T09:48:42.818784"
+    },
+    {
+      "id": "f24f4a6dbb1a",
+      "title": "ЕС назвал условия для переговоров с Россией",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187103",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 09:48",
+      "parsed_at": "2026-12-17T09:48:42.818740"
+    },
+    {
+      "id": "b25acd87df3e",
+      "title": "ГлавнаяУстав предприятияО предприятии",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#1031c14edeef",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 09:48",
+      "parsed_at": "2026-12-17T09:48:41.786562"
+    },
     {
       "id": "aea4f7754dd8",
       "title": "Количество ликвидаций производителей чая и кофе за год увеличилось на 57,3%",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "08.12 23:40",
       "parsed_at": "2026-12-08T23:40:43.745674"
-    },
-    {
-      "id": "be9497762e00",
-      "title": "В столице Албании прошли столкновения протестующих и полиции",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166583",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 23:40",
-      "parsed_at": "2026-12-08T23:40:43.745651"
-    },
-    {
-      "id": "3f7e7d575b20",
-      "title": "Сотрудники стали больше ценить возможности профессионального роста",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165524",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 11:23",
-      "parsed_at": "2026-12-08T11:23:41.510195"
-    },
-    {
-      "id": "d8dad0fdd2f8",
-      "title": "«Россети» разрабатывают проект линии тока из Красноярского края в Бурятию",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165899",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 11:23",
-      "parsed_at": "2026-12-08T11:23:41.510183"
-    },
-    {
-      "id": "5ee00379ca3c",
-      "title": "Самолет Минюста США улетел из Москвы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165917",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 11:23",
-      "parsed_at": "2026-12-08T11:23:41.510170"
-    },
-    {
-      "id": "634d29413b35",
-      "title": "Как меняется рынок изделий из меха",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165188",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 11:23",
-      "parsed_at": "2026-12-08T11:23:41.510158"
-    },
-    {
-      "id": "6f3a3691c1a2",
-      "title": "NYT подала иск к компании Маска из-за обучения чат-бота Grok по ее публикациям",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165914",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 11:23",
-      "parsed_at": "2026-12-08T11:23:41.510145"
-    },
-    {
-      "id": "9888fc691484",
-      "title": "Смогут ли ЦОДы зарезервировать 10% мощностей под госнужды",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165918",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 11:23",
-      "parsed_at": "2026-12-08T11:23:41.510130"
-    },
-    {
-      "id": "530346bd825b",
-      "title": "Голкипер «Колорадо» Набоков признан второй звездой дня после дебютного матча НХЛ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165927",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 11:23",
-      "parsed_at": "2026-12-08T11:23:41.510107"
     }
   ]
 }
