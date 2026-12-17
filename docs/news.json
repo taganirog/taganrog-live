@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T09:49:11.524810",
+  "last_updated": "2026-12-17T16:56:03.452045",
   "stats": {
     "zhkh": 2,
     "mchs": 4,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "3f5662f90377",
+      "title": "Путин выступил с обращением к совету руководителей спецслужб СНГ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187568",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 16:55",
+      "parsed_at": "2026-12-17T16:55:34.973089"
+    },
+    {
+      "id": "b56bf15c0a61",
+      "title": "Госдума приняла закон о популяризации образа многодетной семьи в рекламе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187569",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 16:55",
+      "parsed_at": "2026-12-17T16:55:34.973073"
+    },
+    {
+      "id": "782af6e4e9fa",
+      "title": "Энди Бернем: Палату лордов заменят на сенат в течение ближайших 10 лет",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187573",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 16:55",
+      "parsed_at": "2026-12-17T16:55:34.973062"
+    },
+    {
+      "id": "ae5c5e888aef",
+      "title": "ЕЦБ повысил ключевые процентные ставки на 0,25 процентного пункта",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187590",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 16:55",
+      "parsed_at": "2026-12-17T16:55:34.973050"
+    },
+    {
+      "id": "58025c34b595",
+      "title": "Песков назвал условие распространения перемирия с Украиной на Черное море",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187588",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 16:55",
+      "parsed_at": "2026-12-17T16:55:34.973037"
+    },
+    {
+      "id": "6a36d487af30",
+      "title": "В Госдуме предложили предоставлять срочникам кредитные каникулы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187593",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 16:55",
+      "parsed_at": "2026-12-17T16:55:34.973024"
+    },
+    {
+      "id": "21bfde5897eb",
+      "title": "Лукашенко: США предложили поставлять зерно с Украины через Белоруссию",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187600",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 16:55",
+      "parsed_at": "2026-12-17T16:55:34.973002"
+    },
     {
       "id": "d2cf0306d10c",
       "title": "Путин заявил о беспокойстве россиян из-за роста тарифов ЖКХ",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "09.12 08:14",
       "parsed_at": "2026-12-09T08:14:56.456003"
-    },
-    {
-      "id": "628813efdc90",
-      "title": "АбонентамИнформация для абонентовГрафики работыРуководящие документыРаскрытие информацииПовышение финансовой грамотности",
-      "desc": "населенияКалькулятор",
-      "url": "https://tgnvoda.ru/avarii.php#734e9ce10602",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 08:14",
-      "parsed_at": "2026-12-09T08:14:56.455967"
-    },
-    {
-      "id": "395509429bc5",
-      "title": "Губернатор Калининградской области заявил о достаточных запасах топлива",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166570",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 23:40",
-      "parsed_at": "2026-12-08T23:40:43.745739"
-    },
-    {
-      "id": "8fcdd1197c3b",
-      "title": "В работе «Билайна» произошел массовый сбой",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166576",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 23:40",
-      "parsed_at": "2026-12-08T23:40:43.745728"
-    },
-    {
-      "id": "5c94f1fc4690",
-      "title": "Один из крупнейших видеохостингов Vevo закрывается после 17-ти лет работы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166571",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 23:40",
-      "parsed_at": "2026-12-08T23:40:43.745716"
-    },
-    {
-      "id": "af46add2efc5",
-      "title": "В Краснодарском крае при атаке БПЛА пострадали пять человек",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166580",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 23:40",
-      "parsed_at": "2026-12-08T23:40:43.745703"
-    },
-    {
-      "id": "2ff7e77cd252",
-      "title": "Депутат Госдумы Андрей Козлов может возглавить Мурманскую область",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166579",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 23:40",
-      "parsed_at": "2026-12-08T23:40:43.745692"
-    },
-    {
-      "id": "7c1042733201",
-      "title": "Нетаньяху призвал выйти на митинг против нового правительства Израиля",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166581",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 23:40",
-      "parsed_at": "2026-12-08T23:40:43.745674"
     }
   ]
 }
