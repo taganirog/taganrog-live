@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T16:56:03.452045",
+  "last_updated": "2026-12-17T21:47:05.967290",
   "stats": {
     "zhkh": 2,
     "mchs": 4,
@@ -9,6 +9,94 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "19b17b295d9e",
+      "title": "Как Верховный главнокомандующий выступил в Национальном центре управления обороной",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187880",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 21:46",
+      "parsed_at": "2026-12-17T21:46:37.422342"
+    },
+    {
+      "id": "77cde9901db4",
+      "title": "Чемпионат России по фигурному катанию открылся высокими оценками выступлений мужчин",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187909",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 21:46",
+      "parsed_at": "2026-12-17T21:46:37.422328"
+    },
+    {
+      "id": "8ddd7ee2799e",
+      "title": "«Локомотив-Кубань» одержал 12-ю победу подряд",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187894",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 21:46",
+      "parsed_at": "2026-12-17T21:46:37.422310"
+    },
+    {
+      "id": "79605879f022",
+      "title": "Главком ВКС России Чайко получил звание генерала армии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187940",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 21:46",
+      "parsed_at": "2026-12-17T21:46:37.422298"
+    },
+    {
+      "id": "bcdf24ea8cee",
+      "title": "Суд арестовал бывшего ректора РХТУ Мажугу по обвинению в хищении",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187953",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 21:46",
+      "parsed_at": "2026-12-17T21:46:37.422284"
+    },
+    {
+      "id": "3e298475a2e7",
+      "title": "Румыния сообщила об усилении систем обороны после попыток диверсий",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187950",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 21:46",
+      "parsed_at": "2026-12-17T21:46:37.422269"
+    },
+    {
+      "id": "629e0735980a",
+      "title": "Крупнейшие энергокомпании Польши подверглись кибератаке",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187947",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 21:46",
+      "parsed_at": "2026-12-17T21:46:37.422248"
+    },
+    {
+      "id": "628813efdc90",
+      "title": "АбонентамИнформация для абонентовГрафики работыРуководящие документыРаскрытие информацииПовышение финансовой грамотности",
+      "desc": "населенияКалькулятор",
+      "url": "https://tgnvoda.ru/avarii.php#734e9ce10602",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 21:46",
+      "parsed_at": "2026-12-17T21:46:36.487347"
+    },
     {
       "id": "3f5662f90377",
       "title": "Путин выступил с обращением к совету руководителей спецслужб СНГ",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "09.12 22:12",
       "parsed_at": "2026-12-09T22:12:54.324361"
-    },
-    {
-      "id": "4ca46ce82b11",
-      "title": "Песков: журналисты из США отказались ехать на пресс-конференцию Путина",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166660",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 08:14",
-      "parsed_at": "2026-12-09T08:14:57.403503"
-    },
-    {
-      "id": "263d294bdf95",
-      "title": "Число вакансий разработчиков ИИ выросло почти на треть",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166477",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 08:14",
-      "parsed_at": "2026-12-09T08:14:57.403485"
-    },
-    {
-      "id": "62d3083a18ae",
-      "title": "Силы ПВО сбили более 50 БПЛА в Ростовской области",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166649",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 08:14",
-      "parsed_at": "2026-12-09T08:14:57.403467"
-    },
-    {
-      "id": "4c5f79536b5a",
-      "title": "В Южной Корее инициировали импичмент председателя Верховного суда",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166669",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 08:14",
-      "parsed_at": "2026-12-09T08:14:57.403449"
-    },
-    {
-      "id": "b9c7af59e771",
-      "title": "Минобороны Эстонии: страны НАТО не смогут воевать с Россией дольше недели",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166671",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 08:14",
-      "parsed_at": "2026-12-09T08:14:57.403422"
-    },
-    {
-      "id": "33d1a64b285e",
-      "title": "Объем вторичного рынка билетов по итогам года может составить 10,8 млрд рублей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166403",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 08:14",
-      "parsed_at": "2026-12-09T08:14:57.403401"
-    },
-    {
-      "id": "7cf07656880a",
-      "title": "Кремль пока не видит готовности Европы к переговорам",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9166676",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 08:14",
-      "parsed_at": "2026-12-09T08:14:57.403371"
-    },
-    {
-      "id": "2f957a2a3529",
-      "title": "Повышение финансовой грамотности населения",
-      "desc": "",
-      "url": "https://tgnvoda.ru/avarii.php#64f7c422ec0d",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "09.12 08:14",
-      "parsed_at": "2026-12-09T08:14:56.456003"
     }
   ]
 }
