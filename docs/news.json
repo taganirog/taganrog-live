@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-16T21:34:34.734851",
+  "last_updated": "2026-12-17T03:42:19.401377",
   "stats": {
     "zhkh": 1,
-    "mchs": 3,
+    "mchs": 4,
     "works": 2,
     "events": 2,
-    "news": 112,
+    "news": 111,
     "total": 120
   },
   "items": [
+    {
+      "id": "aea4f7754dd8",
+      "title": "Количество ликвидаций производителей чая и кофе за год увеличилось на 57,3%",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186813",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 03:41",
+      "parsed_at": "2026-12-17T03:41:50.784212"
+    },
+    {
+      "id": "c329a5d5acc8",
+      "title": "В ЦСР оценили прозрачность нормотворчества",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186876",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 03:41",
+      "parsed_at": "2026-12-17T03:41:50.784199"
+    },
+    {
+      "id": "775c22a9e8d5",
+      "title": "Песков сообщил о каналах общения Москвы с Европой",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186960",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 03:41",
+      "parsed_at": "2026-12-17T03:41:50.784186"
+    },
+    {
+      "id": "ad815e9a9ae8",
+      "title": "На северо-востоке Камчатки произошли два землетрясения",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186961",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 03:41",
+      "parsed_at": "2026-12-17T03:41:50.784174"
+    },
+    {
+      "id": "a2fd66274b98",
+      "title": "CBS узнал о предупреждении Госдепа о контрабанде чипов в Китай",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186962",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "17.12 03:41",
+      "parsed_at": "2026-12-17T03:41:50.784161"
+    },
+    {
+      "id": "904c83206cc0",
+      "title": "Россия запросила закрытые консультации СБ ООН по Косову",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186963",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 03:41",
+      "parsed_at": "2026-12-17T03:41:50.784149"
+    },
+    {
+      "id": "73bcd7b8156a",
+      "title": "Перевозчики сообщили о налоговых рисках из-за неподписания электронных накладных",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186965",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 03:41",
+      "parsed_at": "2026-12-17T03:41:50.784124"
+    },
+    {
+      "id": "182dbd0cbfa6",
+      "title": "культура в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/culture-in-taganrog",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "17.12 03:41",
+      "parsed_at": "2026-12-17T03:41:46.965739"
+    },
     {
       "id": "f554e501f1c6",
       "title": "Центризбирком начал подготовку к следующим выборам президента",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "08.12 11:23",
       "parsed_at": "2026-12-08T11:23:41.510107"
-    },
-    {
-      "id": "b25acd87df3e",
-      "title": "ГлавнаяУстав предприятияО предприятии",
-      "desc": "",
-      "url": "https://tgnvoda.ru/avarii.php#1031c14edeef",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 11:23",
-      "parsed_at": "2026-12-08T11:23:40.770935"
-    },
-    {
-      "id": "0948d7278921",
-      "title": "Российский корпоративный ИТ-рынок за год вырастет на 10%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165537",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 02:06",
-      "parsed_at": "2026-12-08T02:06:41.007867"
-    },
-    {
-      "id": "f0fea0e5cf5a",
-      "title": "Размещать долговые бумаги могут себе позволить только крупные эмитенты",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165576",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 02:06",
-      "parsed_at": "2026-12-08T02:06:41.007850"
-    },
-    {
-      "id": "8757cae8d4b6",
-      "title": "Выручка половины MICE-агентств в 2026 году сократилась",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165577",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 02:06",
-      "parsed_at": "2026-12-08T02:06:41.007832"
-    },
-    {
-      "id": "e6652d3543ea",
-      "title": "ФАС и Минфин предлагают ужесточить правила работы федеральных торговых площадок",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165592",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 02:06",
-      "parsed_at": "2026-12-08T02:06:41.007815"
-    },
-    {
-      "id": "4e8f5e02b242",
-      "title": "У «Четырех лап» нашелся доверительный управляющий",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165636",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 02:06",
-      "parsed_at": "2026-12-08T02:06:41.007797"
-    },
-    {
-      "id": "d0cd6d202b84",
-      "title": "Захарова сообщила о завершающей стадии подготовки исков к странам Прибалтики",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165715",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 02:06",
-      "parsed_at": "2026-12-08T02:06:41.007776"
-    },
-    {
-      "id": "0a63f9b0d923",
-      "title": "SpaceX вывела на орбиту партию европейских интернет-спутников OneWeb",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9165716",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "08.12 02:06",
-      "parsed_at": "2026-12-08T02:06:41.007746"
     }
   ]
 }
