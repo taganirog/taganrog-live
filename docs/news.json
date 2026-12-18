@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-18T01:38:20.005980",
+  "last_updated": "2026-12-18T04:53:58.468895",
   "stats": {
     "zhkh": 2,
-    "mchs": 4,
+    "mchs": 3,
     "works": 3,
     "events": 2,
-    "news": 109,
+    "news": 110,
     "total": 120
   },
   "items": [
+    {
+      "id": "5560d077401e",
+      "title": "Мониторинг статистики",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187849",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 04:53",
+      "parsed_at": "2026-12-18T04:53:29.701439"
+    },
+    {
+      "id": "1d2e72165963",
+      "title": "Режиссера Адольфа Шапиро признали угрозой нацбезопасности и не впустили в Латвию",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188013",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 04:53",
+      "parsed_at": "2026-12-18T04:53:29.701424"
+    },
+    {
+      "id": "8b7c16670f2e",
+      "title": "РБК: председатель правления «Траста» Александр Соколов покинет пост к 2027 году",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188014",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 04:53",
+      "parsed_at": "2026-12-18T04:53:29.701411"
+    },
+    {
+      "id": "9c82732675fd",
+      "title": "Верховный суд не стал пересматривать приговор Блиновской",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188015",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 04:53",
+      "parsed_at": "2026-12-18T04:53:29.701384"
+    },
+    {
+      "id": "045ad86605ae",
+      "title": "В США российскому хакеру дали более восьми лет за кибератаки на энергообъекты",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188016",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 04:53",
+      "parsed_at": "2026-12-18T04:53:29.701371"
+    },
+    {
+      "id": "b99fa038780c",
+      "title": "Новый глава МИД Израиля свой первый зарубежный визит совершил в ОАЭ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188017",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 04:53",
+      "parsed_at": "2026-12-18T04:53:29.701357"
+    },
+    {
+      "id": "00b5ee269ccb",
+      "title": "Защита Мадуро попросила снять с него обвинения из-за президентского иммунитета",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188019",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 04:53",
+      "parsed_at": "2026-12-18T04:53:29.701336"
+    },
     {
       "id": "39ebef8a210d",
       "title": "Чего ожидать в 2027 году и в чем его встречать",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "11.12 04:48",
       "parsed_at": "2026-12-11T04:48:01.075021"
-    },
-    {
-      "id": "6cecd677dd19",
-      "title": "Дубль Грицюка помог «Нью-Джерси» разгромить «Детройт» в матче НХЛ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167782",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "10.12 11:27",
-      "parsed_at": "2026-12-10T11:27:07.774896"
-    },
-    {
-      "id": "739725cecb39",
-      "title": "Очередь журналистов на «Итоги года» с Путиным достигла ста метров",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167787",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "10.12 11:27",
-      "parsed_at": "2026-12-10T11:27:07.774878"
-    },
-    {
-      "id": "f7e3b77f0c53",
-      "title": "Лишь 26% опрошенных видят перспективы у нынешнего работодателя",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167391",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "10.12 11:27",
-      "parsed_at": "2026-12-10T11:27:07.774861"
-    },
-    {
-      "id": "f33d7af2b0e2",
-      "title": "Выручка TSMC в ноябре выросла на 63,5% благодаря спросу на ИИ-чипы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167786",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "10.12 11:27",
-      "parsed_at": "2026-12-10T11:27:07.774842"
-    },
-    {
-      "id": "79b1257b5680",
-      "title": "Армия России заняла Зеленую Долину в Днепропетровской области",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167799",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "10.12 11:27",
-      "parsed_at": "2026-12-10T11:27:07.774823"
-    },
-    {
-      "id": "0a060a9d92b7",
-      "title": "Площадь пожара на складе у Павелецкого вокзала в Москве достигла 600 кв. м",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167793",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "10.12 11:27",
-      "parsed_at": "2026-12-10T11:27:07.774800"
-    },
-    {
-      "id": "624cc6d99301",
-      "title": "Число погибших при атаке ВСУ на Таганрог выросло до девяти",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9167804",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "10.12 11:27",
-      "parsed_at": "2026-12-10T11:27:07.774758"
     }
   ]
 }
