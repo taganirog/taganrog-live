@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T17:34:29.581063",
+  "last_updated": "2026-12-18T22:25:16.968508",
   "stats": {
     "zhkh": 2,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "c5bad391a896",
+      "title": "Путин поручил устранить последствия загрязнения Байкала",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203083",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 22:24",
+      "parsed_at": "2026-12-18T22:24:48.816783"
+    },
+    {
+      "id": "754848a98c45",
+      "title": "Еврокомиссия разъяснила новый порядок проверки россиян при выдаче виз",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203089",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 22:24",
+      "parsed_at": "2026-12-18T22:24:48.816772"
+    },
+    {
+      "id": "558c7ac23007",
+      "title": "Ислам Махачев подписал контракт с американской лигой вольной борьбы RAF",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203092",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 22:24",
+      "parsed_at": "2026-12-18T22:24:48.816761"
+    },
+    {
+      "id": "3da50b00e387",
+      "title": "“Ъ” собрал запоминающиеся кадры 12–18 декабря",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9202945",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 22:24",
+      "parsed_at": "2026-12-18T22:24:48.816749"
+    },
+    {
+      "id": "07217d5ac0ed",
+      "title": "Проезд по Московскому скоростному диаметру подорожает с 1 января в часы пик",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203101",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 22:24",
+      "parsed_at": "2026-12-18T22:24:48.816737"
+    },
+    {
+      "id": "b371d4fb6502",
+      "title": "В Севастополе вернут ограничения на отпуск топлива",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203093",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 22:24",
+      "parsed_at": "2026-12-18T22:24:48.816723"
+    },
+    {
+      "id": "b85891060692",
+      "title": "Число погибших при взрыве на оборонном заводе в Сербии достигло 16",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203100",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 22:24",
+      "parsed_at": "2026-12-18T22:24:48.816704"
+    },
     {
       "id": "e5569cd1c4f8",
       "title": "На Дмитровском кресте восстановят серебряный оклад",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "13.12 03:47",
       "parsed_at": "2026-12-13T03:47:10.552656"
-    },
-    {
-      "id": "393d57e95984",
-      "title": "Bloomberg: США выступает за экономическую блокаду Ирана вместо эскалации",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183586",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 03:47",
-      "parsed_at": "2026-12-13T03:47:10.552636"
-    },
-    {
-      "id": "f761a8d2d7ab",
-      "title": "Собянин сообщил об атаке более 600 беспилотников на Московский регион",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183389",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "12.12 11:54",
-      "parsed_at": "2026-12-12T11:54:17.880214"
-    },
-    {
-      "id": "b61958d4cc6a",
-      "title": "Минобороны сообщило об ударе по дата-центру «Укртелекома»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183391",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "12.12 11:54",
-      "parsed_at": "2026-12-12T11:54:17.880197"
-    },
-    {
-      "id": "6f8ed484b4c1",
-      "title": "При взрыве на оборонном предприятии в Сербии пострадали сотни человек",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183393",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "12.12 11:54",
-      "parsed_at": "2026-12-12T11:54:17.880181"
-    },
-    {
-      "id": "67a04b4e0801",
-      "title": "Spiegel рассказал о ссоре Мерца с главой Саксонии-Анхальт из-за помощи Украине",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183394",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "12.12 11:54",
-      "parsed_at": "2026-12-12T11:54:17.880165"
-    },
-    {
-      "id": "7a5a62de48ce",
-      "title": "Старейшая жительница Земли умерла в возрасте 117 лет",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183397",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "12.12 11:54",
-      "parsed_at": "2026-12-12T11:54:17.880147"
-    },
-    {
-      "id": "db0b1b341324",
-      "title": "Собянин предупредил москвичей о сильном снегопаде",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183398",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "12.12 11:54",
-      "parsed_at": "2026-12-12T11:54:17.880123"
     }
   ]
 }
