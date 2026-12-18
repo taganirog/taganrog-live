@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T04:53:58.468895",
+  "last_updated": "2026-12-18T10:36:10.179573",
   "stats": {
     "zhkh": 2,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "89747cb80be7",
+      "title": "Дмитрий Дризе — о новой попытке улучшить демографию",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188127",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 10:35",
+      "parsed_at": "2026-12-18T10:35:36.971278"
+    },
+    {
+      "id": "f73fb774afee",
+      "title": "Reuters: казахстанская Lavrentyev Group хотела купить бизнес Raiffeisen в России",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188145",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 10:35",
+      "parsed_at": "2026-12-18T10:35:36.971263"
+    },
+    {
+      "id": "bc735c4d87b5",
+      "title": "Работодатели предлагают подработку в периоды повышенной нагрузки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187608",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 10:35",
+      "parsed_at": "2026-12-18T10:35:36.971246"
+    },
+    {
+      "id": "5998df8454e0",
+      "title": "Число судебных споров о нецелевых расходах средств ОМС выросло почти втрое",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186657",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 10:35",
+      "parsed_at": "2026-12-18T10:35:36.971229"
+    },
+    {
+      "id": "10e8176d5458",
+      "title": "Главное на рынке недвижимости к утру 18 декабря",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188078",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 10:35",
+      "parsed_at": "2026-12-18T10:35:36.971211"
+    },
+    {
+      "id": "968b8d4ec428",
+      "title": "Андрей Плахов — к годовщине премьеры легендарного «Фотоувеличения» Антониони",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188108",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 10:35",
+      "parsed_at": "2026-12-18T10:35:36.971194"
+    },
+    {
+      "id": "927d37157579",
+      "title": "В Германии призвали отозвать разрешение на эксплуатацию «Северного потока — 2»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9188160",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 10:35",
+      "parsed_at": "2026-12-18T10:35:36.971166"
+    },
     {
       "id": "5560d077401e",
       "title": "Мониторинг статистики",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "11.12 20:26",
       "parsed_at": "2026-12-11T20:26:07.978556"
-    },
-    {
-      "id": "0aefc62313c6",
-      "title": "ЦБ оштрафовал Райффайзенбанк на 5 млн руб. за нарушение антисанкционных мер",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9182927",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "11.12 20:26",
-      "parsed_at": "2026-12-11T20:26:07.978529"
-    },
-    {
-      "id": "7edf3b539749",
-      "title": "Канада впервые создала собственную службу внешней разведки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9168547",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "11.12 04:48",
-      "parsed_at": "2026-12-11T04:48:01.075080"
-    },
-    {
-      "id": "406ac70584e5",
-      "title": "Аэропорт Пулково обслуживает рейсы с ограничениями",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9168550",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "11.12 04:48",
-      "parsed_at": "2026-12-11T04:48:01.075068"
-    },
-    {
-      "id": "95cf79b35724",
-      "title": "CENTCOM: Иран с конца лета недополучил более $35 млрд из-за блокады",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9168552",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "11.12 04:48",
-      "parsed_at": "2026-12-11T04:48:01.075058"
-    },
-    {
-      "id": "5fce7ad83c35",
-      "title": "От Full Face до Barbie Botox: как меняются возможности ботулинотерапии",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9168496",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "11.12 04:48",
-      "parsed_at": "2026-12-11T04:48:01.075048"
-    },
-    {
-      "id": "13561b09bdd7",
-      "title": "Силы ПВО сбили 8 БПЛА над Ленобластью",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9168553",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "11.12 04:48",
-      "parsed_at": "2026-12-11T04:48:01.075035"
-    },
-    {
-      "id": "97d0fcc956ae",
-      "title": "Semafor: владелец UFC и WWE обсуждал покупку «Формулы-1»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9168554",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "11.12 04:48",
-      "parsed_at": "2026-12-11T04:48:01.075021"
     }
   ]
 }
