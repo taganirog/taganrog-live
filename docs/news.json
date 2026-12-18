@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-18T10:36:10.179573",
+  "last_updated": "2026-12-18T17:34:29.581063",
   "stats": {
     "zhkh": 2,
     "mchs": 3,
     "works": 3,
-    "events": 2,
-    "news": 110,
+    "events": 0,
+    "news": 112,
     "total": 120
   },
   "items": [
+    {
+      "id": "e5569cd1c4f8",
+      "title": "На Дмитровском кресте восстановят серебряный оклад",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9202922",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 17:34",
+      "parsed_at": "2026-12-18T17:34:01.142822"
+    },
+    {
+      "id": "6e72b08690d9",
+      "title": "В прокат вышел фильм «Зима в Простоквашино»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9202886",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 17:34",
+      "parsed_at": "2026-12-18T17:34:01.142800"
+    },
+    {
+      "id": "0abe979ff062",
+      "title": "Что стало причиной массовых списаний у пользователей «Яндекса»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9202885",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 17:34",
+      "parsed_at": "2026-12-18T17:34:01.142788"
+    },
+    {
+      "id": "dedf08fe2b85",
+      "title": "Закупка и обновление процессоров будут определять экономику ЦОД",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9202913",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 17:34",
+      "parsed_at": "2026-12-18T17:34:01.142772"
+    },
+    {
+      "id": "330980525653",
+      "title": "Набиуллина рассказала о перспективах понижения ключевой ставки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9202911",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 17:34",
+      "parsed_at": "2026-12-18T17:34:01.142759"
+    },
+    {
+      "id": "c273611caee1",
+      "title": "Главные события на российском фондовом рынке с 14 по 18 декабря",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9202930",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 17:34",
+      "parsed_at": "2026-12-18T17:34:01.142744"
+    },
+    {
+      "id": "976a3028bf67",
+      "title": "Как Брэд Питт почти полвека остается в первом ряду — с краю",
+      "desc": "",
+      "url": "https://www.myweekend.ru/doc/9186929",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "18.12 17:34",
+      "parsed_at": "2026-12-18T17:34:01.142722"
+    },
     {
       "id": "89747cb80be7",
       "title": "Дмитрий Дризе — о новой попытке улучшить демографию",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "12.12 11:54",
       "parsed_at": "2026-12-12T11:54:17.880123"
-    },
-    {
-      "id": "0b8bf11d7396",
-      "title": "Республика Сербская предложила Сербии помощь после взрыва на заводе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183404",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "12.12 11:54",
-      "parsed_at": "2026-12-12T11:54:17.880087"
-    },
-    {
-      "id": "f8a6c5c38941",
-      "title": "В «Лужниках» пройдет фестиваль «Зимний день московского спорта»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9182795",
-      "source": "kommersant.ru",
-      "category": "events",
-      "is_urgent": false,
-      "published_at": "11.12 20:26",
-      "parsed_at": "2026-12-11T20:26:07.978642"
-    },
-    {
-      "id": "584d39d13937",
-      "title": "Путин сообщил о решении Трампа освободить журналиста Акинченко",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9182944",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "11.12 20:26",
-      "parsed_at": "2026-12-11T20:26:07.978627"
-    },
-    {
-      "id": "1e4173d4c2a2",
-      "title": "Число сбитых на подлете к Москве беспилотников увеличилось до 40",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9182946",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "11.12 20:26",
-      "parsed_at": "2026-12-11T20:26:07.978611"
-    },
-    {
-      "id": "ef603a4d5dcf",
-      "title": "На ВДНХ покажут российские павильоны на всемирных выставках разных лет",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9182790",
-      "source": "kommersant.ru",
-      "category": "events",
-      "is_urgent": false,
-      "published_at": "11.12 20:26",
-      "parsed_at": "2026-12-11T20:26:07.978594"
-    },
-    {
-      "id": "aaea4710a4df",
-      "title": "Трамп: РФ и Украина договорились обменяться военными по формуле «1702 на 1702»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9182952",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "11.12 20:26",
-      "parsed_at": "2026-12-11T20:26:07.978575"
-    },
-    {
-      "id": "6d7677441363",
-      "title": "Фармкомпании столкнулись с трудностями при регистрации препарата по зарубежным данным",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9168304",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "11.12 20:26",
-      "parsed_at": "2026-12-11T20:26:07.978556"
     }
   ]
 }
