@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T22:25:16.968508",
+  "last_updated": "2026-12-19T01:57:42.588742",
   "stats": {
     "zhkh": 2,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "d2c9aa22aafd",
+      "title": "В Сахалинской области объявляли угрозу цунами",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203113",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 01:57",
+      "parsed_at": "2026-12-19T01:57:14.168742"
+    },
+    {
+      "id": "9390c9633896",
+      "title": "Еврокомиссия рекомендовала перепроверить выданные россиянам визы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203115",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 01:57",
+      "parsed_at": "2026-12-19T01:57:14.168727"
+    },
+    {
+      "id": "96634c2bb053",
+      "title": "Каким был Леонид Брежнев",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/2448006",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 01:57",
+      "parsed_at": "2026-12-19T01:57:14.168711"
+    },
+    {
+      "id": "cad078df556c",
+      "title": "Умерла канадская актриса Женевьев Бюжо",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203118",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 01:57",
+      "parsed_at": "2026-12-19T01:57:14.168697"
+    },
+    {
+      "id": "cd76343f2b0d",
+      "title": "17-летний Лев Лазарев выиграл чемпионат России по фигурному катанию",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203119",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 01:57",
+      "parsed_at": "2026-12-19T01:57:14.168681"
+    },
+    {
+      "id": "4a3e3711b735",
+      "title": "Убийцу главы UnitedHealthcare приговорили к 35 годам тюрьмы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203430",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 01:57",
+      "parsed_at": "2026-12-19T01:57:14.168663"
+    },
+    {
+      "id": "3f8fbcae240d",
+      "title": "Беспилотники ударили по Ростову-на-Дону",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203432",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 01:57",
+      "parsed_at": "2026-12-19T01:57:14.168639"
+    },
     {
       "id": "c5bad391a896",
       "title": "Путин поручил устранить последствия загрязнения Байкала",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "13.12 17:01",
       "parsed_at": "2026-12-13T17:01:22.235164"
-    },
-    {
-      "id": "60a7ce9551c8",
-      "title": "Какова обстановка в городе на фоне снегопада",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183771",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 17:01",
-      "parsed_at": "2026-12-13T17:01:22.235138"
-    },
-    {
-      "id": "41f566208894",
-      "title": "Число пострадавших при взрыве в бане в Ставрополье увеличилось до 12",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183581",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 03:47",
-      "parsed_at": "2026-12-13T03:47:10.552721"
-    },
-    {
-      "id": "059df3a64f85",
-      "title": "NYT: США предложили руководству Кубы изгнание в Турции",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183576",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 03:47",
-      "parsed_at": "2026-12-13T03:47:10.552708"
-    },
-    {
-      "id": "d58ccf7b1a5c",
-      "title": "Полиция Рима применила водометы против протестующих",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183582",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 03:47",
-      "parsed_at": "2026-12-13T03:47:10.552695"
-    },
-    {
-      "id": "b64d5749e1ba",
-      "title": "Трамп подписал закон о финансировании правительства",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183583",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 03:47",
-      "parsed_at": "2026-12-13T03:47:10.552683"
-    },
-    {
-      "id": "88e5332bd7c7",
-      "title": "Сторонники Нетаньяху перекрыли шоссе и развели костер",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183584",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 03:47",
-      "parsed_at": "2026-12-13T03:47:10.552670"
-    },
-    {
-      "id": "1168a4066760",
-      "title": "Вэнс заявил о завершении эпохи глобализма",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183585",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 03:47",
-      "parsed_at": "2026-12-13T03:47:10.552656"
     }
   ]
 }
