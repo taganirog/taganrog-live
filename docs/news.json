@@ -1,14 +1,113 @@
 {
-  "last_updated": "2026-12-19T23:46:10.839145",
+  "last_updated": "2026-12-20T02:40:41.563331",
   "stats": {
     "zhkh": 2,
-    "mchs": 9,
-    "works": 3,
+    "mchs": 10,
+    "works": 4,
     "events": 0,
-    "news": 106,
+    "news": 104,
     "total": 120
   },
   "items": [
+    {
+      "id": "09eb56a464c8",
+      "title": "Александра Игнатова выиграла чемпионат России по фигурному катанию",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203688",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 02:40",
+      "parsed_at": "2026-12-20T02:40:12.999487"
+    },
+    {
+      "id": "562f80ef3906",
+      "title": "ТАСС: шесть человек тяжело пострадали при пожаре в ресторане Butler в Москве",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203704",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "20.12 02:40",
+      "parsed_at": "2026-12-20T02:40:12.999469"
+    },
+    {
+      "id": "902a9e6a2d1c",
+      "title": "Дмитриев совершил визит в Ватикан",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203706",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 02:40",
+      "parsed_at": "2026-12-20T02:40:12.999436"
+    },
+    {
+      "id": "a54573b6d0cf",
+      "title": "В Тель-Авиве протестующие заблокировали автомагистраль и участок железной дороги",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203705",
+      "source": "kommersant.ru",
+      "category": "works",
+      "is_urgent": false,
+      "published_at": "20.12 02:40",
+      "parsed_at": "2026-12-20T02:40:12.999419"
+    },
+    {
+      "id": "2863f7365361",
+      "title": "В Пентагоне сообщили о позитивных сигналах в урегулировании конфликта на Украине",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203701",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 02:40",
+      "parsed_at": "2026-12-20T02:40:12.999399"
+    },
+    {
+      "id": "0fec0dca9e96",
+      "title": "В подборку главных фото года от The Times вошел кадр с Путиным с саммита АТЭС",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203708",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 02:40",
+      "parsed_at": "2026-12-20T02:40:12.999376"
+    },
+    {
+      "id": "37e15036dc5e",
+      "title": "Пользователи «Ростелекома» пожаловались на сбои в работе интернета",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203709",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 02:40",
+      "parsed_at": "2026-12-20T02:40:12.999332"
+    },
+    {
+      "id": "71ba29294f6c",
+      "title": "Транспорт в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 02:40",
+      "parsed_at": "2026-12-20T02:40:08.720332"
+    },
+    {
+      "id": "5ebc7cabc5ee",
+      "title": "Погода в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/pogoda-v-taganroge",
+      "source": "mytaganrog.com",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "20.12 02:40",
+      "parsed_at": "2026-12-20T02:40:08.720294"
+    },
     {
       "id": "9673dc308180",
       "title": "В Брянской области при атаке БПЛА погибли два человека",
@@ -1229,105 +1328,6 @@
       "is_urgent": false,
       "published_at": "16.12 21:34",
       "parsed_at": "2026-12-16T21:34:04.639757"
-    },
-    {
-      "id": "894ceb926233",
-      "title": "Google заплатит штраф в $1 млрд в США и создаст поисковик без ИИ для школьников",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186905",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 21:34",
-      "parsed_at": "2026-12-16T21:34:04.639737"
-    },
-    {
-      "id": "f1c1145b159a",
-      "title": "Google согласилась выплатить рекордный штраф за нарушение прав детей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186910",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 21:34",
-      "parsed_at": "2026-12-16T21:34:04.639709"
-    },
-    {
-      "id": "aea370a444ee",
-      "title": "происшествия в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/proishestvia-v-taganroge",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 21:34",
-      "parsed_at": "2026-12-16T21:34:01.459986"
-    },
-    {
-      "id": "2c7952f8718b",
-      "title": "Транспорт в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/transport-in-rostov",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 21:34",
-      "parsed_at": "2026-12-16T21:34:01.459722"
-    },
-    {
-      "id": "a6ce80a572fd",
-      "title": "Расписание рейсов аэропорта Ростова-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/aeroport-rostov-na-donu-raspisanie-reysov-onlayn-tablo-prileta-i-vyleta-samoletov",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 21:34",
-      "parsed_at": "2026-12-16T21:34:01.459701"
-    },
-    {
-      "id": "30e0fde45105",
-      "title": "Погода в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "16.12 21:34",
-      "parsed_at": "2026-12-16T21:34:01.459676"
-    },
-    {
-      "id": "8d9a96d5888b",
-      "title": "В Гомель прибыли первые самолеты с украинскими военнопленными для обмена",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186151",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 10:50",
-      "parsed_at": "2026-12-16T10:50:08.857137"
-    },
-    {
-      "id": "24092bba5737",
-      "title": "Суд дал 20 лет участнику нападения на российских военных в Чечне в 1999 году",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186150",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 10:50",
-      "parsed_at": "2026-12-16T10:50:08.857125"
-    },
-    {
-      "id": "cc7dab16467c",
-      "title": "После взрыва в Верхней Салде разрушены 20 квартир",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186163",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 10:50",
-      "parsed_at": "2026-12-16T10:50:08.857111"
     }
   ]
 }
