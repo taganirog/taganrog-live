@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T04:53:58.692060",
+  "last_updated": "2026-12-19T10:17:18.346754",
   "stats": {
     "zhkh": 3,
     "mchs": 3,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "8b182bd0b0a4",
+      "title": "Минтранс ожидает роста доли беспилотных грузоперевозок до 30%",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203481",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 10:16",
+      "parsed_at": "2026-12-19T10:16:49.615810"
+    },
+    {
+      "id": "9f25eafe59b1",
+      "title": "Кто рисует маршруты для цивилизации",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187983",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 10:16",
+      "parsed_at": "2026-12-19T10:16:49.615800"
+    },
+    {
+      "id": "7ffae337cc49",
+      "title": "Лихачев оценил технологический рубеж «Росатома» на реакторе БН-800",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9202635",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 10:16",
+      "parsed_at": "2026-12-19T10:16:49.615788"
+    },
+    {
+      "id": "2bcb35d29ac7",
+      "title": "Посол России в КНР оценил перспективы трехстороннего диалога",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203485",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 10:16",
+      "parsed_at": "2026-12-19T10:16:49.615776"
+    },
+    {
+      "id": "007a1a6aaf09",
+      "title": "Чем запомнилась неделя 14–19 декабря: цифры, цитаты и факты",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9202986",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 10:16",
+      "parsed_at": "2026-12-19T10:16:49.615765"
+    },
+    {
+      "id": "fda8939c77bc",
+      "title": "Шейкин предупредил о схеме мошенников с бронью квартир до просмотра",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203491",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 10:16",
+      "parsed_at": "2026-12-19T10:16:49.615750"
+    },
+    {
+      "id": "5473ab20bb6d",
+      "title": "В Ростове-на-Дону ввели локальный режим ЧС после атаки БПЛА",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203490",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 10:16",
+      "parsed_at": "2026-12-19T10:16:49.615730"
+    },
     {
       "id": "4e74cfcface2",
       "title": "При атаке БПЛА на Ростов повреждены три многоквартирных дома",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "15.12 02:04",
       "parsed_at": "2026-12-15T02:04:05.118998"
-    },
-    {
-      "id": "afb31f3982f7",
-      "title": "Boeing поставит вьетнамской авиакомпании до 20 самолетов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183977",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "14.12 08:10",
-      "parsed_at": "2026-12-14T08:10:50.884969"
-    },
-    {
-      "id": "7911d1fd40bc",
-      "title": "Правительство Таиланда устояло после парламентских дебатов о вотуме недоверия",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183984",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "14.12 08:10",
-      "parsed_at": "2026-12-14T08:10:50.884956"
-    },
-    {
-      "id": "00d093aaed17",
-      "title": "БПЛА атаковали в Черном море три следовавших в Россию турецких судна",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183990",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "14.12 08:10",
-      "parsed_at": "2026-12-14T08:10:50.884942"
-    },
-    {
-      "id": "082997a5c144",
-      "title": "Стоимость огурцов за год выросла на 15–30%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183485",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "14.12 08:10",
-      "parsed_at": "2026-12-14T08:10:50.884929"
-    },
-    {
-      "id": "b4ad9dd69127",
-      "title": "История непальца, потерявшего зрение на СВО",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183883",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "14.12 08:10",
-      "parsed_at": "2026-12-14T08:10:50.884915"
-    },
-    {
-      "id": "a4ace735b20a",
-      "title": "Владельцы iPhone смогут скачать нацмессенджер из App Store под другим названием",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183988",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "14.12 08:10",
-      "parsed_at": "2026-12-14T08:10:50.884902"
-    },
-    {
-      "id": "fc769771e687",
-      "title": "Предприятиям предложили усилить контроль за действиями руководителей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9182640",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "14.12 08:10",
-      "parsed_at": "2026-12-14T08:10:50.884881"
     }
   ]
 }
