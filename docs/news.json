@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-19T16:28:04.005463",
+  "last_updated": "2026-12-19T20:46:50.794347",
   "stats": {
     "zhkh": 3,
-    "mchs": 8,
+    "mchs": 9,
     "works": 3,
     "events": 0,
-    "news": 106,
+    "news": 105,
     "total": 120
   },
   "items": [
+    {
+      "id": "33e7cbfe8d1a",
+      "title": "Правительство выделило более 4,5 млрд руб. на обмен данными ведомств",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203662",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 20:46",
+      "parsed_at": "2026-12-19T20:46:22.108984"
+    },
+    {
+      "id": "e697c351bc73",
+      "title": "Кошта осудил удары БПЛА на торговые суда в Черном море и обратился к России",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203660",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 20:46",
+      "parsed_at": "2026-12-19T20:46:22.108966"
+    },
+    {
+      "id": "ecbd7dcd9c46",
+      "title": "Кто окажется в проигрыше при санации крупных компаний",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203659",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 20:46",
+      "parsed_at": "2026-12-19T20:46:22.108948"
+    },
+    {
+      "id": "a403d8e50611",
+      "title": "СКР возбудил дело после гибели при пожаре семи контрактников в Волгограде",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203665",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "19.12 20:46",
+      "parsed_at": "2026-12-19T20:46:22.108930"
+    },
+    {
+      "id": "4a334141478a",
+      "title": "ТАСС: пожар в ресторане Butler в центре Москвы мог произойти по вине аниматора",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203666",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "19.12 20:46",
+      "parsed_at": "2026-12-19T20:46:22.108913"
+    },
+    {
+      "id": "ec0144c88f5b",
+      "title": "Главу Кембриджа временно отстранили из-за поцелуя со студентом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203672",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 20:46",
+      "parsed_at": "2026-12-19T20:46:22.108893"
+    },
+    {
+      "id": "d80b60bdbd4b",
+      "title": "В Эстонии ограничат покупку недвижимости для россиян и белорусов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203675",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 20:46",
+      "parsed_at": "2026-12-19T20:46:22.108867"
+    },
     {
       "id": "a0fa63d41a41",
       "title": "СКР возбудил уголовное дело после пожара в ресторане Butler в Москве",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "15.12 19:54",
       "parsed_at": "2026-12-15T19:54:21.310330"
-    },
-    {
-      "id": "7f141a550fea",
-      "title": "Нейросети лучше человека составляют заключения по итогу беседы с пациентом",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185801",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 19:54",
-      "parsed_at": "2026-12-15T19:54:21.310317"
-    },
-    {
-      "id": "c4e2b0a97e0e",
-      "title": "Микрофинансисты массово просят отсрочку от обязательного применения биометрии",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185795",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 19:54",
-      "parsed_at": "2026-12-15T19:54:21.310303"
-    },
-    {
-      "id": "884bb4c7a849",
-      "title": "Замгендиректора ЦБТ Владислав Святик о ходе внедрения биометрической идентификации",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185673",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 19:54",
-      "parsed_at": "2026-12-15T19:54:21.310290"
-    },
-    {
-      "id": "15cf85423051",
-      "title": "Бывшего калининградского чиновника приговорили к 14 годам за сотрудничество с ВСУ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185793",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 19:54",
-      "parsed_at": "2026-12-15T19:54:21.310276"
-    },
-    {
-      "id": "cb47d04dc60d",
-      "title": "Трамп сообщил об устранении разногласий с Турцией по С-400",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185849",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 19:54",
-      "parsed_at": "2026-12-15T19:54:21.310260"
-    },
-    {
-      "id": "85608524da4f",
-      "title": "В кинотеатрах начинают показывать «Времена любви»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185759",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 19:54",
-      "parsed_at": "2026-12-15T19:54:21.310238"
-    },
-    {
-      "id": "5ebc7cabc5ee",
-      "title": "Погода в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/pogoda-v-taganroge",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "15.12 19:54",
-      "parsed_at": "2026-12-15T19:54:16.318641"
     }
   ]
 }
