@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-19T10:17:18.346754",
+  "last_updated": "2026-12-19T16:28:04.005463",
   "stats": {
     "zhkh": 3,
-    "mchs": 3,
+    "mchs": 8,
     "works": 3,
     "events": 0,
-    "news": 111,
+    "news": 106,
     "total": 120
   },
   "items": [
+    {
+      "id": "a0fa63d41a41",
+      "title": "СКР возбудил уголовное дело после пожара в ресторане Butler в Москве",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203611",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "19.12 16:27",
+      "parsed_at": "2026-12-19T16:27:35.257985"
+    },
+    {
+      "id": "30489c8a1456",
+      "title": "Девять человек госпитализированы после пожара в центре Москвы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203615",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "19.12 16:27",
+      "parsed_at": "2026-12-19T16:27:35.257974"
+    },
+    {
+      "id": "9998711120f5",
+      "title": "Во время пожара в ресторане Butler проходил рождественский бранч РБК",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203614",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "19.12 16:27",
+      "parsed_at": "2026-12-19T16:27:35.257962"
+    },
+    {
+      "id": "5ad0da26cb89",
+      "title": "Семь контрактников погибли при пожаре в госпитале в Волгограде",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203616",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "19.12 16:27",
+      "parsed_at": "2026-12-19T16:27:35.257949"
+    },
+    {
+      "id": "78c4ce3456ed",
+      "title": "Открытое горение в ресторане Butler в центре Москвы ликвидировали",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203620",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 16:27",
+      "parsed_at": "2026-12-19T16:27:35.257937"
+    },
+    {
+      "id": "cc752bade55f",
+      "title": "Что известно о пожаре на детском празднике в Москве",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203621",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "19.12 16:27",
+      "parsed_at": "2026-12-19T16:27:35.257922"
+    },
+    {
+      "id": "af2d16125fa2",
+      "title": "Как россиян пытаются отучить курить",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9186477",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 16:27",
+      "parsed_at": "2026-12-19T16:27:35.257901"
+    },
     {
       "id": "8b182bd0b0a4",
       "title": "Минтранс ожидает роста доли беспилотных грузоперевозок до 30%",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "15.12 19:54",
       "parsed_at": "2026-12-15T19:54:16.318641"
-    },
-    {
-      "id": "d31496220a27",
-      "title": "Трамп выразил надежду на постоянное перемирие между Россией и Украиной",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185054",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 02:04",
-      "parsed_at": "2026-12-15T02:04:05.119091"
-    },
-    {
-      "id": "15292e4a1fee",
-      "title": "Sminex потратит 60 млрд руб. на новые площадки под застройку",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9184708",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 02:04",
-      "parsed_at": "2026-12-15T02:04:05.119079"
-    },
-    {
-      "id": "1a0965c42b83",
-      "title": "Стубб заявил о связанной с ИИ катастрофе в ближайшие полгода",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185068",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 02:04",
-      "parsed_at": "2026-12-15T02:04:05.119067"
-    },
-    {
-      "id": "4340f8ba2ef3",
-      "title": "Суд отклонил третью попытку Минюста США обвинить Джеймса Коми",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185071",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 02:04",
-      "parsed_at": "2026-12-15T02:04:05.119054"
-    },
-    {
-      "id": "6dfeb98a3388",
-      "title": "Владелец «Коломенского»: этой осенью продажи хлеба в рознице не росли",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9184801",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 02:04",
-      "parsed_at": "2026-12-15T02:04:05.119041"
-    },
-    {
-      "id": "5b9059b41071",
-      "title": "В США оценили стоимость одного перехватчика «Золотого купола» в $33 млн",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185075",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 02:04",
-      "parsed_at": "2026-12-15T02:04:05.119021"
-    },
-    {
-      "id": "cabdd8cb2641",
-      "title": "Минспорт согласовал Кержакова на пост главы спорткомитета Ленобласти",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185076",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 02:04",
-      "parsed_at": "2026-12-15T02:04:05.118998"
     }
   ]
 }
