@@ -1,14 +1,80 @@
 {
-  "last_updated": "2026-12-19T01:57:42.588742",
+  "last_updated": "2026-12-19T04:53:58.692060",
   "stats": {
-    "zhkh": 2,
+    "zhkh": 3,
     "mchs": 3,
     "works": 3,
     "events": 0,
-    "news": 112,
+    "news": 111,
     "total": 120
   },
   "items": [
+    {
+      "id": "4e74cfcface2",
+      "title": "При атаке БПЛА на Ростов повреждены три многоквартирных дома",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203433",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 04:53",
+      "parsed_at": "2026-12-19T04:53:28.203498"
+    },
+    {
+      "id": "098a4d277a72",
+      "title": "Беспилотники атаковали два судна в территориальных водах Румынии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203434",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "19.12 04:53",
+      "parsed_at": "2026-12-19T04:53:28.203483"
+    },
+    {
+      "id": "b0b4ff090abd",
+      "title": "Спецназовца США признали виновным в мошенничестве из-за ставок на Мадуро",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203435",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 04:53",
+      "parsed_at": "2026-12-19T04:53:28.203474"
+    },
+    {
+      "id": "f2ff20cde190",
+      "title": "Трамп пригрозил вывести войска из Южной Кореи без торговой сделки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203436",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 04:53",
+      "parsed_at": "2026-12-19T04:53:28.203460"
+    },
+    {
+      "id": "0c6744e0dea6",
+      "title": "FT: МИД Украины узнал из СМИ о решении Залужного уйти с должности посла",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203437",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 04:53",
+      "parsed_at": "2026-12-19T04:53:28.203435"
+    },
+    {
+      "id": "50eddd6768f1",
+      "title": "МИД РФ: Москва незамедлительно ответит на закрытие Литвой границы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203439",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 04:53",
+      "parsed_at": "2026-12-19T04:53:28.203416"
+    },
     {
       "id": "d2c9aa22aafd",
       "title": "В Сахалинской области объявляли угрозу цунами",
@@ -1262,72 +1328,6 @@
       "is_urgent": false,
       "published_at": "14.12 08:10",
       "parsed_at": "2026-12-14T08:10:50.884881"
-    },
-    {
-      "id": "1615d24197de",
-      "title": "Какие иски сотрудников и работодателей рассматривают суды",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183752",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 17:01",
-      "parsed_at": "2026-12-13T17:01:22.235255"
-    },
-    {
-      "id": "0edb774a956f",
-      "title": "Путин заявил о готовности России отразить возможную агрессию Европы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183768",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 17:01",
-      "parsed_at": "2026-12-13T17:01:22.235240"
-    },
-    {
-      "id": "180dd6549c58",
-      "title": "Суд отказал в заключении под стражу бывшего замдиректора ГМИИ им. А. С. Пушкина",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183760",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 17:01",
-      "parsed_at": "2026-12-13T17:01:22.235213"
-    },
-    {
-      "id": "9ed10a1c1f89",
-      "title": "Президент Кубы призвал укрепить оборону страны из-за угрозы со стороны США",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183769",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 17:01",
-      "parsed_at": "2026-12-13T17:01:22.235198"
-    },
-    {
-      "id": "cb6b97e33ac3",
-      "title": "WSJ: известному корпоративному рейдеру Карлу Айкану грозит банкротство",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183745",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 17:01",
-      "parsed_at": "2026-12-13T17:01:22.235182"
-    },
-    {
-      "id": "375689f6d31d",
-      "title": "Почему взрывы на сербском оборонном заводе могут быть не случайны: мнения СМИ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9183738",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "13.12 17:01",
-      "parsed_at": "2026-12-13T17:01:22.235164"
     }
   ]
 }
