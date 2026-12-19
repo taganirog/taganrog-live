@@ -1,14 +1,80 @@
 {
-  "last_updated": "2026-12-19T20:46:50.794347",
+  "last_updated": "2026-12-19T23:46:10.839145",
   "stats": {
-    "zhkh": 3,
+    "zhkh": 2,
     "mchs": 9,
     "works": 3,
     "events": 0,
-    "news": 105,
+    "news": 106,
     "total": 120
   },
   "items": [
+    {
+      "id": "9673dc308180",
+      "title": "В Брянской области при атаке БПЛА погибли два человека",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203679",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 23:45",
+      "parsed_at": "2026-12-19T23:45:42.440009"
+    },
+    {
+      "id": "5fbd959a66da",
+      "title": "Александра Бойкова и Дмитрий Козловский стали четырехкратными чемпионами России",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203681",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 23:45",
+      "parsed_at": "2026-12-19T23:45:42.439996"
+    },
+    {
+      "id": "59c893b047bb",
+      "title": "Рубио разрешил выслать из США тысячи сомалийских беженцев",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203683",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 23:45",
+      "parsed_at": "2026-12-19T23:45:42.439980"
+    },
+    {
+      "id": "8ca54355b57e",
+      "title": "IIHF оставила в силе проведение МЧМ-2027 в Канаде без сборной России",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203686",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 23:45",
+      "parsed_at": "2026-12-19T23:45:42.439966"
+    },
+    {
+      "id": "3f81cc0361c3",
+      "title": "Во Франции во время протестов задержали более 660 человек",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203691",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 23:45",
+      "parsed_at": "2026-12-19T23:45:42.439951"
+    },
+    {
+      "id": "ed104f252f16",
+      "title": "В Германии загорелся поезд с 380 пассажирами",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203692",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "19.12 23:45",
+      "parsed_at": "2026-12-19T23:45:42.439929"
+    },
     {
       "id": "33e7cbfe8d1a",
       "title": "Правительство выделило более 4,5 млрд руб. на обмен данными ведомств",
@@ -1262,72 +1328,6 @@
       "is_urgent": false,
       "published_at": "16.12 10:50",
       "parsed_at": "2026-12-16T10:50:08.857111"
-    },
-    {
-      "id": "6de7df299006",
-      "title": "Эстония готова поставить Украине десятки локомотивов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186154",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 10:50",
-      "parsed_at": "2026-12-16T10:50:08.857099"
-    },
-    {
-      "id": "f5695c94117b",
-      "title": "Танкер подорвался на мине к востоку от Ормузского пролива",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186156",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 10:50",
-      "parsed_at": "2026-12-16T10:50:08.857081"
-    },
-    {
-      "id": "dc3c5da9a840",
-      "title": "После взрыва в Верхней Салде прошли обыски в газообслуживающей организации",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186176",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "16.12 10:50",
-      "parsed_at": "2026-12-16T10:50:08.857067"
-    },
-    {
-      "id": "9e4766be896a",
-      "title": "Макрон ответил на вопрос о переходе Трампа на сторону России",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186175",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 10:50",
-      "parsed_at": "2026-12-16T10:50:08.857047"
-    },
-    {
-      "id": "71ba29294f6c",
-      "title": "Транспорт в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "16.12 10:50",
-      "parsed_at": "2026-12-16T10:50:06.008976"
-    },
-    {
-      "id": "9a451cab8566",
-      "title": "Пираты проникли на борт сухогруза в Аденском заливе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9185833",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "15.12 19:54",
-      "parsed_at": "2026-12-15T19:54:21.310330"
     }
   ]
 }
