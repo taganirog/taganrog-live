@@ -1,14 +1,157 @@
 {
-  "last_updated": "2026-12-20T12:38:22.121899",
+  "last_updated": "2026-12-20T18:30:00.859064",
   "stats": {
     "zhkh": 2,
-    "mchs": 9,
+    "mchs": 10,
     "works": 2,
     "events": 0,
-    "news": 107,
+    "news": 106,
     "total": 120
   },
   "items": [
+    {
+      "id": "a31fa2ec98d7",
+      "title": "Reuters: БПЛА ударили по двум танкерам в зоне перекачки нефти в Ираке",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204026",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:32.261581"
+    },
+    {
+      "id": "0f0138d3ef57",
+      "title": "США сообщили об ударе по катеру в Карибском море и гибели четырех «наркотеррористов»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204030",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:32.261563"
+    },
+    {
+      "id": "a32d2f410a05",
+      "title": "Обвинения в адрес ГРУ в Москве назвали гнусными инсинуациями",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203940",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:32.261545"
+    },
+    {
+      "id": "42029be22ad1",
+      "title": "Страновые фонды США привлекли с начала года рекордные $758 млрд",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204016",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:32.261528"
+    },
+    {
+      "id": "d9a6069b3259",
+      "title": "Дело о махинациях с жильем в Сочи закрыто после отбытия фигуранта на СВО",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203990",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:32.261509"
+    },
+    {
+      "id": "d845dcb79b40",
+      "title": "В электробусах Москвы заработала оплата проезда по биометрии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204034",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:32.261488"
+    },
+    {
+      "id": "b898366a6cfb",
+      "title": "Яркие события светской жизни недели",
+      "desc": "",
+      "url": "https://www.myweekend.ru/doc/9203885",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:32.261458"
+    },
+    {
+      "id": "b25acd87df3e",
+      "title": "ГлавнаяУстав предприятияО предприятии",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#1031c14edeef",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:29.609393"
+    },
+    {
+      "id": "182dbd0cbfa6",
+      "title": "культура в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/culture-in-taganrog",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:27.093257"
+    },
+    {
+      "id": "aea370a444ee",
+      "title": "происшествия в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/proishestvia-v-taganroge",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:27.093238"
+    },
+    {
+      "id": "2c7952f8718b",
+      "title": "Транспорт в Ростове-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/transport-in-rostov",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:27.092982"
+    },
+    {
+      "id": "a6ce80a572fd",
+      "title": "Расписание рейсов аэропорта Ростова-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/aeroport-rostov-na-donu-raspisanie-reysov-onlayn-tablo-prileta-i-vyleta-samoletov",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:27.092963"
+    },
+    {
+      "id": "30e0fde45105",
+      "title": "Погода в Ростове-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
+      "source": "mytaganrog.com",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "20.12 18:29",
+      "parsed_at": "2026-12-20T18:29:27.092938"
+    },
     {
       "id": "0f2c18eb88e2",
       "title": "Путин на следующей неделе встретится с лидерами СНГ и поучаствует в саммите ЕАЭС",
@@ -1185,149 +1328,6 @@
       "is_urgent": false,
       "published_at": "17.12 16:55",
       "parsed_at": "2026-12-17T16:55:34.973089"
-    },
-    {
-      "id": "b56bf15c0a61",
-      "title": "Госдума приняла закон о популяризации образа многодетной семьи в рекламе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187569",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 16:55",
-      "parsed_at": "2026-12-17T16:55:34.973073"
-    },
-    {
-      "id": "782af6e4e9fa",
-      "title": "Энди Бернем: Палату лордов заменят на сенат в течение ближайших 10 лет",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187573",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 16:55",
-      "parsed_at": "2026-12-17T16:55:34.973062"
-    },
-    {
-      "id": "ae5c5e888aef",
-      "title": "ЕЦБ повысил ключевые процентные ставки на 0,25 процентного пункта",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187590",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 16:55",
-      "parsed_at": "2026-12-17T16:55:34.973050"
-    },
-    {
-      "id": "58025c34b595",
-      "title": "Песков назвал условие распространения перемирия с Украиной на Черное море",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187588",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 16:55",
-      "parsed_at": "2026-12-17T16:55:34.973037"
-    },
-    {
-      "id": "6a36d487af30",
-      "title": "В Госдуме предложили предоставлять срочникам кредитные каникулы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187593",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 16:55",
-      "parsed_at": "2026-12-17T16:55:34.973024"
-    },
-    {
-      "id": "21bfde5897eb",
-      "title": "Лукашенко: США предложили поставлять зерно с Украины через Белоруссию",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187600",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 16:55",
-      "parsed_at": "2026-12-17T16:55:34.973002"
-    },
-    {
-      "id": "d2cf0306d10c",
-      "title": "Путин заявил о беспокойстве россиян из-за роста тарифов ЖКХ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187071",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "17.12 09:48",
-      "parsed_at": "2026-12-17T09:48:42.818965"
-    },
-    {
-      "id": "e32eee8b88fb",
-      "title": "Бывшему замминистра транспорта Чалику дали четыре года условно за растрату",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187089",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 09:48",
-      "parsed_at": "2026-12-17T09:48:42.818940"
-    },
-    {
-      "id": "849400077aa4",
-      "title": "Британские военные сообщили об атаке на танкер в Ормузском проливе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187081",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 09:48",
-      "parsed_at": "2026-12-17T09:48:42.818908"
-    },
-    {
-      "id": "fb7869430ac7",
-      "title": "Кандидат в президенты Франции может предпочесть судимость отмене приговора",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187076",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 09:48",
-      "parsed_at": "2026-12-17T09:48:42.818875"
-    },
-    {
-      "id": "6ca09eb06e23",
-      "title": "Дмитрий Дризе — о непростом выборе Европы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187083",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 09:48",
-      "parsed_at": "2026-12-17T09:48:42.818837"
-    },
-    {
-      "id": "961c867ade9a",
-      "title": "Зарплаты представителей ряда экспертных профессий выросли на 10–16%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186794",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 09:48",
-      "parsed_at": "2026-12-17T09:48:42.818784"
-    },
-    {
-      "id": "f24f4a6dbb1a",
-      "title": "ЕС назвал условия для переговоров с Россией",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187103",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 09:48",
-      "parsed_at": "2026-12-17T09:48:42.818740"
     }
   ]
 }
