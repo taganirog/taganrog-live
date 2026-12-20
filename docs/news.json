@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-20T18:30:00.859064",
+  "last_updated": "2026-12-20T22:29:33.426987",
   "stats": {
     "zhkh": 2,
     "mchs": 10,
     "works": 2,
-    "events": 0,
-    "news": 106,
+    "events": 1,
+    "news": 105,
     "total": 120
   },
   "items": [
+    {
+      "id": "d7923182e82d",
+      "title": "Организатора праздника задержали по делу об оказании небезопасных услуг",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204031",
+      "source": "kommersant.ru",
+      "category": "events",
+      "is_urgent": false,
+      "published_at": "20.12 22:29",
+      "parsed_at": "2026-12-20T22:29:02.994670"
+    },
+    {
+      "id": "c7da7bf1b56d",
+      "title": "Британия потратит 4 млн фунтов в год на охрану Бёрнема по выходным",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204089",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 22:29",
+      "parsed_at": "2026-12-20T22:29:02.994651"
+    },
+    {
+      "id": "e2eaba83cc34",
+      "title": "Ле Пен опровергла отказ от поддержки Украины в случае ее победы на выборах",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204098",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 22:29",
+      "parsed_at": "2026-12-20T22:29:02.994630"
+    },
+    {
+      "id": "cea1a773d97e",
+      "title": "К 120-летию со дня рождения Леонида Брежнева в Курске открыли памятник",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203973",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 22:29",
+      "parsed_at": "2026-12-20T22:29:02.994606"
+    },
+    {
+      "id": "2f4a5da2f4a4",
+      "title": "Оценка ущерба от кибератаки на Credit Mutuel Arkea выросла вдвое, до €220 млн",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204074",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 22:29",
+      "parsed_at": "2026-12-20T22:29:02.994587"
+    },
+    {
+      "id": "3066bae5e0b5",
+      "title": "Американским сенаторам запретили вступать в отношения с подчиненными",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204073",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 22:29",
+      "parsed_at": "2026-12-20T22:29:02.994566"
+    },
+    {
+      "id": "196c5121451f",
+      "title": "В Валуйках Белгородской области пострадали пять человек при атаке БПЛА",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204102",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 22:29",
+      "parsed_at": "2026-12-20T22:29:02.994537"
+    },
     {
       "id": "a31fa2ec98d7",
       "title": "Reuters: БПЛА ударили по двум танкерам в зоне перекачки нефти в Ираке",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "17.12 21:46",
       "parsed_at": "2026-12-17T21:46:37.422328"
-    },
-    {
-      "id": "8ddd7ee2799e",
-      "title": "«Локомотив-Кубань» одержал 12-ю победу подряд",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187894",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 21:46",
-      "parsed_at": "2026-12-17T21:46:37.422310"
-    },
-    {
-      "id": "79605879f022",
-      "title": "Главком ВКС России Чайко получил звание генерала армии",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187940",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 21:46",
-      "parsed_at": "2026-12-17T21:46:37.422298"
-    },
-    {
-      "id": "bcdf24ea8cee",
-      "title": "Суд арестовал бывшего ректора РХТУ Мажугу по обвинению в хищении",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187953",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 21:46",
-      "parsed_at": "2026-12-17T21:46:37.422284"
-    },
-    {
-      "id": "3e298475a2e7",
-      "title": "Румыния сообщила об усилении систем обороны после попыток диверсий",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187950",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 21:46",
-      "parsed_at": "2026-12-17T21:46:37.422269"
-    },
-    {
-      "id": "629e0735980a",
-      "title": "Крупнейшие энергокомпании Польши подверглись кибератаке",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187947",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 21:46",
-      "parsed_at": "2026-12-17T21:46:37.422248"
-    },
-    {
-      "id": "628813efdc90",
-      "title": "АбонентамИнформация для абонентовГрафики работыРуководящие документыРаскрытие информацииПовышение финансовой грамотности",
-      "desc": "населенияКалькулятор",
-      "url": "https://tgnvoda.ru/avarii.php#734e9ce10602",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 21:46",
-      "parsed_at": "2026-12-17T21:46:36.487347"
-    },
-    {
-      "id": "3f5662f90377",
-      "title": "Путин выступил с обращением к совету руководителей спецслужб СНГ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187568",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 16:55",
-      "parsed_at": "2026-12-17T16:55:34.973089"
     }
   ]
 }
