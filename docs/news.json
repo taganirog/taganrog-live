@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-20T22:29:33.426987",
+  "last_updated": "2026-12-21T01:40:40.457595",
   "stats": {
-    "zhkh": 2,
+    "zhkh": 3,
     "mchs": 10,
-    "works": 2,
+    "works": 1,
     "events": 1,
     "news": 105,
     "total": 120
   },
   "items": [
+    {
+      "id": "792944d26c8e",
+      "title": "Захарова прокомментировала отсутствие Лаврова на общем фото участников G20",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204117",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 01:40",
+      "parsed_at": "2026-12-21T01:40:11.795297"
+    },
+    {
+      "id": "bdf3c69db85d",
+      "title": "Пассажирам задержанных поездов в Крым предложат разместиться в Анапе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204116",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 01:40",
+      "parsed_at": "2026-12-21T01:40:11.795286"
+    },
+    {
+      "id": "15a1b82198b8",
+      "title": "Деловая активность малого бизнеса вновь пошла на спад",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203984",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 01:40",
+      "parsed_at": "2026-12-21T01:40:11.795275"
+    },
+    {
+      "id": "fc489d4f8016",
+      "title": "Директора и главного инженера химзавода задержали в Гатчине после взрыва",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204135",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "21.12 01:40",
+      "parsed_at": "2026-12-21T01:40:11.795261"
+    },
+    {
+      "id": "1114d42c1c14",
+      "title": "Politico: Вэнс намерен баллотироваться в президенты США в 2028 году",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204133",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 01:40",
+      "parsed_at": "2026-12-21T01:40:11.795253"
+    },
+    {
+      "id": "dddaedd84cec",
+      "title": "SpaceX отменила испытания ракеты Starship из-за утечки топлива",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204136",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 01:40",
+      "parsed_at": "2026-12-21T01:40:11.795241"
+    },
+    {
+      "id": "7f1d9b4181c3",
+      "title": "Украинский военный Ил-76 перелетел из Братиславы в Стамбул",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204137",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 01:40",
+      "parsed_at": "2026-12-21T01:40:11.795223"
+    },
+    {
+      "id": "628813efdc90",
+      "title": "АбонентамИнформация для абонентовГрафики работыРуководящие документыРаскрытие информацииПовышение финансовой грамотности",
+      "desc": "населенияКалькулятор",
+      "url": "https://tgnvoda.ru/avarii.php#734e9ce10602",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 01:40",
+      "parsed_at": "2026-12-21T01:40:10.300555"
+    },
     {
       "id": "d7923182e82d",
       "title": "Организатора праздника задержали по делу об оказании небезопасных услуг",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "18.12 01:37",
       "parsed_at": "2026-12-18T01:37:51.602103"
-    },
-    {
-      "id": "20dce568abf6",
-      "title": "Ароматы, средства для ухода и макияжа",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9182609",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 01:37",
-      "parsed_at": "2026-12-18T01:37:51.602087"
-    },
-    {
-      "id": "b8dbb6b6698c",
-      "title": "в Barvikha Hotel & Spa",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9182610",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 01:37",
-      "parsed_at": "2026-12-18T01:37:51.602071"
-    },
-    {
-      "id": "1a649889477c",
-      "title": "Медведев назвал визовый запрет ЕС наградой для участников СВО",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188001",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 01:37",
-      "parsed_at": "2026-12-18T01:37:51.602054"
-    },
-    {
-      "id": "5d5a5ecc7f17",
-      "title": "Сторонники Нетаньяху перекрыли дороги на протестах против правительства Израиля",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188005",
-      "source": "kommersant.ru",
-      "category": "works",
-      "is_urgent": false,
-      "published_at": "18.12 01:37",
-      "parsed_at": "2026-12-18T01:37:51.602037"
-    },
-    {
-      "id": "6c8df39c370e",
-      "title": "В МИД РФ увидели риск провокаций Киева и Кишинева против Приднестровья",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188006",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 01:37",
-      "parsed_at": "2026-12-18T01:37:51.602011"
-    },
-    {
-      "id": "2f957a2a3529",
-      "title": "Повышение финансовой грамотности населения",
-      "desc": "",
-      "url": "https://tgnvoda.ru/avarii.php#64f7c422ec0d",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 01:37",
-      "parsed_at": "2026-12-18T01:37:50.582074"
-    },
-    {
-      "id": "19b17b295d9e",
-      "title": "Как Верховный главнокомандующий выступил в Национальном центре управления обороной",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187880",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 21:46",
-      "parsed_at": "2026-12-17T21:46:37.422342"
-    },
-    {
-      "id": "77cde9901db4",
-      "title": "Чемпионат России по фигурному катанию открылся высокими оценками выступлений мужчин",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187909",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 21:46",
-      "parsed_at": "2026-12-17T21:46:37.422328"
     }
   ]
 }
