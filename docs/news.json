@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-20T06:03:35.074088",
+  "last_updated": "2026-12-20T12:38:22.121899",
   "stats": {
     "zhkh": 2,
-    "mchs": 10,
+    "mchs": 9,
     "works": 2,
     "events": 0,
-    "news": 106,
+    "news": 107,
     "total": 120
   },
   "items": [
+    {
+      "id": "0f2c18eb88e2",
+      "title": "Путин на следующей неделе встретится с лидерами СНГ и поучаствует в саммите ЕАЭС",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203841",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 12:37",
+      "parsed_at": "2026-12-20T12:37:53.690749"
+    },
+    {
+      "id": "34f2c7b42e58",
+      "title": "Российские войска заняли Бережное в Харьковской области",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203846",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 12:37",
+      "parsed_at": "2026-12-20T12:37:53.690713"
+    },
+    {
+      "id": "bedf1c5c227b",
+      "title": "Айзенкот назвал «ознакомительной» предстоящую встречу с Трампом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203844",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 12:37",
+      "parsed_at": "2026-12-20T12:37:53.690694"
+    },
+    {
+      "id": "a9095a8f3db8",
+      "title": "Минобороны сообщило об уничтожении более 1 тыс. БПЛА и 45 ракет за сутки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203848",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 12:37",
+      "parsed_at": "2026-12-20T12:37:53.690673"
+    },
+    {
+      "id": "a66a17fd43b2",
+      "title": "Минобороны сообщило об ударах по аэродромам Украины",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203852",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 12:37",
+      "parsed_at": "2026-12-20T12:37:53.690654"
+    },
+    {
+      "id": "4d6ba7cb32ed",
+      "title": "Поставщика антидронового оборудования осудили условно",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203794",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 12:37",
+      "parsed_at": "2026-12-20T12:37:53.690633"
+    },
+    {
+      "id": "a816023cd93e",
+      "title": "Песков сообщил о предварительном обсуждении Путиным и Трампом саммита G20",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9203863",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "20.12 12:37",
+      "parsed_at": "2026-12-20T12:37:53.690604"
+    },
     {
       "id": "71bc1b02df92",
       "title": "Фицо пообещал защищать интересы Словакии на переговорах о вступлении Украины в ЕС",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "17.12 09:48",
       "parsed_at": "2026-12-17T09:48:42.818740"
-    },
-    {
-      "id": "b25acd87df3e",
-      "title": "ГлавнаяУстав предприятияО предприятии",
-      "desc": "",
-      "url": "https://tgnvoda.ru/avarii.php#1031c14edeef",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 09:48",
-      "parsed_at": "2026-12-17T09:48:41.786562"
-    },
-    {
-      "id": "aea4f7754dd8",
-      "title": "Количество ликвидаций производителей чая и кофе за год увеличилось на 57,3%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186813",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 03:41",
-      "parsed_at": "2026-12-17T03:41:50.784212"
-    },
-    {
-      "id": "c329a5d5acc8",
-      "title": "В ЦСР оценили прозрачность нормотворчества",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186876",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 03:41",
-      "parsed_at": "2026-12-17T03:41:50.784199"
-    },
-    {
-      "id": "775c22a9e8d5",
-      "title": "Песков сообщил о каналах общения Москвы с Европой",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186960",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 03:41",
-      "parsed_at": "2026-12-17T03:41:50.784186"
-    },
-    {
-      "id": "ad815e9a9ae8",
-      "title": "На северо-востоке Камчатки произошли два землетрясения",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186961",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 03:41",
-      "parsed_at": "2026-12-17T03:41:50.784174"
-    },
-    {
-      "id": "a2fd66274b98",
-      "title": "CBS узнал о предупреждении Госдепа о контрабанде чипов в Китай",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186962",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "17.12 03:41",
-      "parsed_at": "2026-12-17T03:41:50.784161"
-    },
-    {
-      "id": "904c83206cc0",
-      "title": "Россия запросила закрытые консультации СБ ООН по Косову",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186963",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "17.12 03:41",
-      "parsed_at": "2026-12-17T03:41:50.784149"
     }
   ]
 }
