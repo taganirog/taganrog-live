@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-21T11:13:26.754726",
+  "last_updated": "2026-12-21T21:03:16.928914",
   "stats": {
     "zhkh": 4,
     "mchs": 11,
     "works": 1,
-    "events": 1,
-    "news": 103,
+    "events": 2,
+    "news": 102,
     "total": 120
   },
   "items": [
+    {
+      "id": "3152bd93cb57",
+      "title": "Путин спрогнозировал товарооборот России и СНГ более чем в $120 млрд в 2026 году",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205197",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 21:02",
+      "parsed_at": "2026-12-21T21:02:48.461986"
+    },
+    {
+      "id": "ed53ad0e87da",
+      "title": "Imperial Brands отклонила предложение о поглощении на $38 млрд",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205207",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 21:02",
+      "parsed_at": "2026-12-21T21:02:48.461967"
+    },
+    {
+      "id": "e20b0a05ae33",
+      "title": "Австрия одобрила разблокировку акций Strabag для возмещения убытков RBI",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205200",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 21:02",
+      "parsed_at": "2026-12-21T21:02:48.461948"
+    },
+    {
+      "id": "a6bb9185eada",
+      "title": "Организатору праздника в сгоревшем ресторане Butler определили меру пресечения",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205193",
+      "source": "kommersant.ru",
+      "category": "events",
+      "is_urgent": false,
+      "published_at": "21.12 21:02",
+      "parsed_at": "2026-12-21T21:02:48.461927"
+    },
+    {
+      "id": "8fab04346006",
+      "title": "То прежде всего для того, чтобы, как и Владимир Путин, прослушать Михаила Ковальчука",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205195",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 21:02",
+      "parsed_at": "2026-12-21T21:02:48.461907"
+    },
+    {
+      "id": "4ae508618372",
+      "title": "Чемпионат Германии удивляет плотностью гонки за титул",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205204",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 21:02",
+      "parsed_at": "2026-12-21T21:02:48.461885"
+    },
+    {
+      "id": "9939139f73d8",
+      "title": "Библиотекам будут рекомендовать книги по истории и спецоперации",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205247",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 21:02",
+      "parsed_at": "2026-12-21T21:02:48.461857"
+    },
     {
       "id": "2bd399fd18e3",
       "title": "Крымскому бизнесу продлили скидки на аренду",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "18.12 17:34",
       "parsed_at": "2026-12-18T17:34:01.142822"
-    },
-    {
-      "id": "6e72b08690d9",
-      "title": "В прокат вышел фильм «Зима в Простоквашино»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9202886",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 17:34",
-      "parsed_at": "2026-12-18T17:34:01.142800"
-    },
-    {
-      "id": "0abe979ff062",
-      "title": "Что стало причиной массовых списаний у пользователей «Яндекса»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9202885",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 17:34",
-      "parsed_at": "2026-12-18T17:34:01.142788"
-    },
-    {
-      "id": "dedf08fe2b85",
-      "title": "Закупка и обновление процессоров будут определять экономику ЦОД",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9202913",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 17:34",
-      "parsed_at": "2026-12-18T17:34:01.142772"
-    },
-    {
-      "id": "330980525653",
-      "title": "Набиуллина рассказала о перспективах понижения ключевой ставки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9202911",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 17:34",
-      "parsed_at": "2026-12-18T17:34:01.142759"
-    },
-    {
-      "id": "c273611caee1",
-      "title": "Главные события на российском фондовом рынке с 14 по 18 декабря",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9202930",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 17:34",
-      "parsed_at": "2026-12-18T17:34:01.142744"
-    },
-    {
-      "id": "976a3028bf67",
-      "title": "Как Брэд Питт почти полвека остается в первом ряду — с краю",
-      "desc": "",
-      "url": "https://www.myweekend.ru/doc/9186929",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 17:34",
-      "parsed_at": "2026-12-18T17:34:01.142722"
-    },
-    {
-      "id": "89747cb80be7",
-      "title": "Дмитрий Дризе — о новой попытке улучшить демографию",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188127",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 10:35",
-      "parsed_at": "2026-12-18T10:35:36.971278"
     }
   ]
 }
