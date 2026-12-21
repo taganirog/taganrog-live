@@ -1,14 +1,80 @@
 {
-  "last_updated": "2026-12-21T04:45:36.390769",
+  "last_updated": "2026-12-21T11:13:26.754726",
   "stats": {
     "zhkh": 4,
-    "mchs": 10,
+    "mchs": 11,
     "works": 1,
     "events": 1,
-    "news": 104,
+    "news": 103,
     "total": 120
   },
   "items": [
+    {
+      "id": "2bd399fd18e3",
+      "title": "Крымскому бизнесу продлили скидки на аренду",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204352",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 11:12",
+      "parsed_at": "2026-12-21T11:12:57.692841"
+    },
+    {
+      "id": "74e7bace6ca4",
+      "title": "В Госдуме предложили создать биржу данных для владельцев ЦОДов и бизнеса",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204345",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 11:12",
+      "parsed_at": "2026-12-21T11:12:57.692825"
+    },
+    {
+      "id": "f86dc2b3fbe0",
+      "title": "Пострадавшего при пожаре в ресторане Butler ребенка выписали из больницы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204379",
+      "source": "kommersant.ru",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "21.12 11:12",
+      "parsed_at": "2026-12-21T11:12:57.692812"
+    },
+    {
+      "id": "b1643a4617ae",
+      "title": "Сингапур расширит расследование в отношении Megaspeed",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204377",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 11:12",
+      "parsed_at": "2026-12-21T11:12:57.692800"
+    },
+    {
+      "id": "84a417112b55",
+      "title": "Какое наказание грозит недобросовестным таксистам",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204310",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 11:12",
+      "parsed_at": "2026-12-21T11:12:57.692786"
+    },
+    {
+      "id": "8767d9db79b6",
+      "title": "Воробьев анонсировал открытие новой станции метро в Подмосковье в 2027 году",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204397",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 11:12",
+      "parsed_at": "2026-12-21T11:12:57.692762"
+    },
     {
       "id": "b7e3261a4ec0",
       "title": "Премьер Ливана предложил провести референдум о разоружении «Хезболлы»",
@@ -1262,72 +1328,6 @@
       "is_urgent": false,
       "published_at": "18.12 10:35",
       "parsed_at": "2026-12-18T10:35:36.971278"
-    },
-    {
-      "id": "f73fb774afee",
-      "title": "Reuters: казахстанская Lavrentyev Group хотела купить бизнес Raiffeisen в России",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188145",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 10:35",
-      "parsed_at": "2026-12-18T10:35:36.971263"
-    },
-    {
-      "id": "bc735c4d87b5",
-      "title": "Работодатели предлагают подработку в периоды повышенной нагрузки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187608",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 10:35",
-      "parsed_at": "2026-12-18T10:35:36.971246"
-    },
-    {
-      "id": "5998df8454e0",
-      "title": "Число судебных споров о нецелевых расходах средств ОМС выросло почти втрое",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186657",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 10:35",
-      "parsed_at": "2026-12-18T10:35:36.971229"
-    },
-    {
-      "id": "10e8176d5458",
-      "title": "Главное на рынке недвижимости к утру 18 декабря",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188078",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 10:35",
-      "parsed_at": "2026-12-18T10:35:36.971211"
-    },
-    {
-      "id": "968b8d4ec428",
-      "title": "Андрей Плахов — к годовщине премьеры легендарного «Фотоувеличения» Антониони",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188108",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 10:35",
-      "parsed_at": "2026-12-18T10:35:36.971194"
-    },
-    {
-      "id": "927d37157579",
-      "title": "В Германии призвали отозвать разрешение на эксплуатацию «Северного потока — 2»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188160",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 10:35",
-      "parsed_at": "2026-12-18T10:35:36.971166"
     }
   ]
 }
