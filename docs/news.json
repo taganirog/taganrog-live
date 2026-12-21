@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-21T01:40:40.457595",
+  "last_updated": "2026-12-21T04:45:36.390769",
   "stats": {
-    "zhkh": 3,
+    "zhkh": 4,
     "mchs": 10,
     "works": 1,
     "events": 1,
-    "news": 105,
+    "news": 104,
     "total": 120
   },
   "items": [
+    {
+      "id": "b7e3261a4ec0",
+      "title": "Премьер Ливана предложил провести референдум о разоружении «Хезболлы»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204149",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 04:45",
+      "parsed_at": "2026-12-21T04:45:02.726312"
+    },
+    {
+      "id": "8a04d9461458",
+      "title": "При взрыве завода под Белградом были разрушены почти 200 домов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204150",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "21.12 04:45",
+      "parsed_at": "2026-12-21T04:45:02.726302"
+    },
+    {
+      "id": "723e6792d424",
+      "title": "Хуситы атаковали порт Джизан в Саудовской Аравии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204152",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 04:45",
+      "parsed_at": "2026-12-21T04:45:02.726293"
+    },
+    {
+      "id": "54134e3035d7",
+      "title": "Против главы Кембриджа выдвинули новые обвинения в домогательствах",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204154",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 04:45",
+      "parsed_at": "2026-12-21T04:45:02.726283"
+    },
+    {
+      "id": "0399c573a716",
+      "title": "Bild нашла родственников Трампа среди членов НСДАП",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204153",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 04:45",
+      "parsed_at": "2026-12-21T04:45:02.726271"
+    },
+    {
+      "id": "631e3587376b",
+      "title": "Минздрав Армении сообщил о состоянии госпитализированного экс-президента Кочаряна",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204156",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 04:45",
+      "parsed_at": "2026-12-21T04:45:02.726259"
+    },
+    {
+      "id": "1f85b7820794",
+      "title": "Израиль дал «Хамасу» три месяца на разоружение",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9204155",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 04:45",
+      "parsed_at": "2026-12-21T04:45:02.726238"
+    },
+    {
+      "id": "2f957a2a3529",
+      "title": "Повышение финансовой грамотности населения",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#64f7c422ec0d",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "21.12 04:45",
+      "parsed_at": "2026-12-21T04:45:01.693352"
+    },
     {
       "id": "792944d26c8e",
       "title": "Захарова прокомментировала отсутствие Лаврова на общем фото участников G20",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "18.12 10:35",
       "parsed_at": "2026-12-18T10:35:36.971166"
-    },
-    {
-      "id": "5560d077401e",
-      "title": "Мониторинг статистики",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187849",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 04:53",
-      "parsed_at": "2026-12-18T04:53:29.701439"
-    },
-    {
-      "id": "1d2e72165963",
-      "title": "Режиссера Адольфа Шапиро признали угрозой нацбезопасности и не впустили в Латвию",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188013",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 04:53",
-      "parsed_at": "2026-12-18T04:53:29.701424"
-    },
-    {
-      "id": "8b7c16670f2e",
-      "title": "РБК: председатель правления «Траста» Александр Соколов покинет пост к 2027 году",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188014",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 04:53",
-      "parsed_at": "2026-12-18T04:53:29.701411"
-    },
-    {
-      "id": "9c82732675fd",
-      "title": "Верховный суд не стал пересматривать приговор Блиновской",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188015",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 04:53",
-      "parsed_at": "2026-12-18T04:53:29.701384"
-    },
-    {
-      "id": "045ad86605ae",
-      "title": "В США российскому хакеру дали более восьми лет за кибератаки на энергообъекты",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188016",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 04:53",
-      "parsed_at": "2026-12-18T04:53:29.701371"
-    },
-    {
-      "id": "b99fa038780c",
-      "title": "Новый глава МИД Израиля свой первый зарубежный визит совершил в ОАЭ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188017",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 04:53",
-      "parsed_at": "2026-12-18T04:53:29.701357"
-    },
-    {
-      "id": "00b5ee269ccb",
-      "title": "Защита Мадуро попросила снять с него обвинения из-за президентского иммунитета",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9188019",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 04:53",
-      "parsed_at": "2026-12-18T04:53:29.701336"
-    },
-    {
-      "id": "39ebef8a210d",
-      "title": "Чего ожидать в 2027 году и в чем его встречать",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9182607",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 01:37",
-      "parsed_at": "2026-12-18T01:37:51.602103"
     }
   ]
 }
