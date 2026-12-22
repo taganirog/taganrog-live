@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T03:54:32.260349",
+  "last_updated": "2026-12-22T10:13:37.849720",
   "stats": {
     "zhkh": 4,
     "mchs": 11,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "4c971352532f",
+      "title": "«Ростех» завершил сертификацию отечественной системы управления SJ-100",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205447",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 10:13",
+      "parsed_at": "2026-12-22T10:13:07.847839"
+    },
+    {
+      "id": "5baf25dff51a",
+      "title": "Дмитрий Дризе — о «топонимической» проблеме",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205452",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 10:13",
+      "parsed_at": "2026-12-22T10:13:07.847823"
+    },
+    {
+      "id": "47dfd88477d6",
+      "title": "Разрыв цен на квартиры в регионах и их столицах за год вырос с 46% до 54%",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205272",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 10:13",
+      "parsed_at": "2026-12-22T10:13:07.847807"
+    },
+    {
+      "id": "8c74a9e3f62f",
+      "title": "«Заказчики все чаще ориентируются на стоимость всего жизненного цикла лифта»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9190834",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 10:13",
+      "parsed_at": "2026-12-22T10:13:07.847790"
+    },
+    {
+      "id": "7ce6e250fd23",
+      "title": "«Солар»: с помощью Hexway ASOC ИИ-агенты помогут снизить нагрузку на AppSec-команду",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205053",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 10:13",
+      "parsed_at": "2026-12-22T10:13:07.847772"
+    },
+    {
+      "id": "faabb7c2a713",
+      "title": "Как масштабный проект на Тверской изменит облик города",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9187543",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 10:13",
+      "parsed_at": "2026-12-22T10:13:07.847752"
+    },
+    {
+      "id": "b0bd7e2b8966",
+      "title": "В Подмосковье задержан подозреваемый в попытке подрыва железнодорожного крана",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205478",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 10:13",
+      "parsed_at": "2026-12-22T10:13:07.847723"
+    },
     {
       "id": "6c4c498e88ef",
       "title": "Малый бизнес назвал факторы удорожания продукции",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "19.12 01:57",
       "parsed_at": "2026-12-19T01:57:14.168742"
-    },
-    {
-      "id": "9390c9633896",
-      "title": "Еврокомиссия рекомендовала перепроверить выданные россиянам визы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203115",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 01:57",
-      "parsed_at": "2026-12-19T01:57:14.168727"
-    },
-    {
-      "id": "96634c2bb053",
-      "title": "Каким был Леонид Брежнев",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/2448006",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 01:57",
-      "parsed_at": "2026-12-19T01:57:14.168711"
-    },
-    {
-      "id": "cad078df556c",
-      "title": "Умерла канадская актриса Женевьев Бюжо",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203118",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 01:57",
-      "parsed_at": "2026-12-19T01:57:14.168697"
-    },
-    {
-      "id": "cd76343f2b0d",
-      "title": "17-летний Лев Лазарев выиграл чемпионат России по фигурному катанию",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203119",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 01:57",
-      "parsed_at": "2026-12-19T01:57:14.168681"
-    },
-    {
-      "id": "4a3e3711b735",
-      "title": "Убийцу главы UnitedHealthcare приговорили к 35 годам тюрьмы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203430",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 01:57",
-      "parsed_at": "2026-12-19T01:57:14.168663"
-    },
-    {
-      "id": "3f8fbcae240d",
-      "title": "Беспилотники ударили по Ростову-на-Дону",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203432",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 01:57",
-      "parsed_at": "2026-12-19T01:57:14.168639"
-    },
-    {
-      "id": "c5bad391a896",
-      "title": "Путин поручил устранить последствия загрязнения Байкала",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203083",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 22:24",
-      "parsed_at": "2026-12-18T22:24:48.816783"
     }
   ]
 }
