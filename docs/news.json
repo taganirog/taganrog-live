@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-22T10:13:37.849720",
+  "last_updated": "2026-12-22T18:11:18.249627",
   "stats": {
-    "zhkh": 4,
+    "zhkh": 3,
     "mchs": 11,
     "works": 1,
     "events": 2,
-    "news": 102,
+    "news": 103,
     "total": 120
   },
   "items": [
+    {
+      "id": "f3a90b76b160",
+      "title": "Суд подтвердил приговор экс-главе RFEF Рубиалесу за поцелуй футболистки Эрмосо",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206174",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 18:10",
+      "parsed_at": "2026-12-22T18:10:47.478163"
+    },
+    {
+      "id": "e6b64c70eb54",
+      "title": "Экс-вратарь сборной России Джанаев выиграл финал года Bandeja Amateur League",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206177",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 18:10",
+      "parsed_at": "2026-12-22T18:10:47.478147"
+    },
+    {
+      "id": "bf855704ac4d",
+      "title": "Путин оценил объем торговли в ЕАЭС более чем в $100 млрд в 2026 году",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206165",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 18:10",
+      "parsed_at": "2026-12-22T18:10:47.478131"
+    },
+    {
+      "id": "de7bf68b4d58",
+      "title": "Ретроспектива Игоря Вулоха открылась в Stella Art Foundation",
+      "desc": "",
+      "url": "https://www.myweekend.ru/doc/9206089",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 18:10",
+      "parsed_at": "2026-12-22T18:10:47.478114"
+    },
+    {
+      "id": "10bdd0a711d3",
+      "title": "Каллас объяснила свое отстранение от переговоров по Украине",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206147",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 18:10",
+      "parsed_at": "2026-12-22T18:10:47.478098"
+    },
+    {
+      "id": "831a07c5c645",
+      "title": "Выгоден ли такой формат для игроков рынка",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206149",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 18:10",
+      "parsed_at": "2026-12-22T18:10:47.478080"
+    },
+    {
+      "id": "9aa83b0395a1",
+      "title": "Компании активнее внедряют новые решения, учитывая предложения сотрудников",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206110",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 18:10",
+      "parsed_at": "2026-12-22T18:10:47.478055"
+    },
     {
       "id": "4c971352532f",
       "title": "«Ростех» завершил сертификацию отечественной системы управления SJ-100",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "19.12 10:16",
       "parsed_at": "2026-12-19T10:16:49.615730"
-    },
-    {
-      "id": "4e74cfcface2",
-      "title": "При атаке БПЛА на Ростов повреждены три многоквартирных дома",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203433",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 04:53",
-      "parsed_at": "2026-12-19T04:53:28.203498"
-    },
-    {
-      "id": "098a4d277a72",
-      "title": "Беспилотники атаковали два судна в территориальных водах Румынии",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203434",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "19.12 04:53",
-      "parsed_at": "2026-12-19T04:53:28.203483"
-    },
-    {
-      "id": "b0b4ff090abd",
-      "title": "Спецназовца США признали виновным в мошенничестве из-за ставок на Мадуро",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203435",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 04:53",
-      "parsed_at": "2026-12-19T04:53:28.203474"
-    },
-    {
-      "id": "f2ff20cde190",
-      "title": "Трамп пригрозил вывести войска из Южной Кореи без торговой сделки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203436",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 04:53",
-      "parsed_at": "2026-12-19T04:53:28.203460"
-    },
-    {
-      "id": "0c6744e0dea6",
-      "title": "FT: МИД Украины узнал из СМИ о решении Залужного уйти с должности посла",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203437",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 04:53",
-      "parsed_at": "2026-12-19T04:53:28.203435"
-    },
-    {
-      "id": "50eddd6768f1",
-      "title": "МИД РФ: Москва незамедлительно ответит на закрытие Литвой границы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203439",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 04:53",
-      "parsed_at": "2026-12-19T04:53:28.203416"
-    },
-    {
-      "id": "d2c9aa22aafd",
-      "title": "В Сахалинской области объявляли угрозу цунами",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203113",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 01:57",
-      "parsed_at": "2026-12-19T01:57:14.168742"
     }
   ]
 }
