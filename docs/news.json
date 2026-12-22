@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T21:03:16.928914",
+  "last_updated": "2026-12-22T03:54:32.260349",
   "stats": {
     "zhkh": 4,
     "mchs": 11,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "6c4c498e88ef",
+      "title": "Малый бизнес назвал факторы удорожания продукции",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205189",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 03:54",
+      "parsed_at": "2026-12-22T03:54:30.865281"
+    },
+    {
+      "id": "755415f9d1c4",
+      "title": "В Общественной палате поговорили о распространении электоральных практик за рубеж",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205191",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 03:54",
+      "parsed_at": "2026-12-22T03:54:30.865272"
+    },
+    {
+      "id": "6e16e420e137",
+      "title": "Кушнер назвал условие США для гарантий безопасности Украине",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205310",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 03:54",
+      "parsed_at": "2026-12-22T03:54:30.865262"
+    },
+    {
+      "id": "4077cbf59270",
+      "title": "В Nvidia предложили упростить отстранение директоров",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205312",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 03:54",
+      "parsed_at": "2026-12-22T03:54:30.865252"
+    },
+    {
+      "id": "17d554e17074",
+      "title": "Nike расторг пожизненный контракт с Кевином Дюрантом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205311",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 03:54",
+      "parsed_at": "2026-12-22T03:54:30.865243"
+    },
+    {
+      "id": "c2fe5420b617",
+      "title": "SpaceX запустила Starship в 16-й испытательный полет вокруг Земли",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205313",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 03:54",
+      "parsed_at": "2026-12-22T03:54:30.865232"
+    },
+    {
+      "id": "9e247106727a",
+      "title": "В ООН предупредили о риске «вакуума безопасности» на юге Ливана",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9205314",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 03:54",
+      "parsed_at": "2026-12-22T03:54:30.865214"
+    },
     {
       "id": "3152bd93cb57",
       "title": "Путин спрогнозировал товарооборот России и СНГ более чем в $120 млрд в 2026 году",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "18.12 22:24",
       "parsed_at": "2026-12-18T22:24:48.816783"
-    },
-    {
-      "id": "754848a98c45",
-      "title": "Еврокомиссия разъяснила новый порядок проверки россиян при выдаче виз",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203089",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 22:24",
-      "parsed_at": "2026-12-18T22:24:48.816772"
-    },
-    {
-      "id": "558c7ac23007",
-      "title": "Ислам Махачев подписал контракт с американской лигой вольной борьбы RAF",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203092",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 22:24",
-      "parsed_at": "2026-12-18T22:24:48.816761"
-    },
-    {
-      "id": "3da50b00e387",
-      "title": "“Ъ” собрал запоминающиеся кадры 12–18 декабря",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9202945",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 22:24",
-      "parsed_at": "2026-12-18T22:24:48.816749"
-    },
-    {
-      "id": "07217d5ac0ed",
-      "title": "Проезд по Московскому скоростному диаметру подорожает с 1 января в часы пик",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203101",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 22:24",
-      "parsed_at": "2026-12-18T22:24:48.816737"
-    },
-    {
-      "id": "b371d4fb6502",
-      "title": "В Севастополе вернут ограничения на отпуск топлива",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203093",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 22:24",
-      "parsed_at": "2026-12-18T22:24:48.816723"
-    },
-    {
-      "id": "b85891060692",
-      "title": "Число погибших при взрыве на оборонном заводе в Сербии достигло 16",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203100",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 22:24",
-      "parsed_at": "2026-12-18T22:24:48.816704"
-    },
-    {
-      "id": "e5569cd1c4f8",
-      "title": "На Дмитровском кресте восстановят серебряный оклад",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9202922",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "18.12 17:34",
-      "parsed_at": "2026-12-18T17:34:01.142822"
     }
   ]
 }
