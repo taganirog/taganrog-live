@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T18:11:18.249627",
+  "last_updated": "2026-12-22T23:56:20.733276",
   "stats": {
     "zhkh": 3,
     "mchs": 11,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "c9fe52633dbf",
+      "title": "Трамп заявил о попытках Нетаньяху саботировать работу правительства Израиля",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206375",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 23:55",
+      "parsed_at": "2026-12-22T23:55:52.216994"
+    },
+    {
+      "id": "3e68252baf81",
+      "title": "Отель Bvlgari в итальянской столице и его полихроматические техники",
+      "desc": "",
+      "url": "https://www.myweekend.ru/doc/9206152",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 23:55",
+      "parsed_at": "2026-12-22T23:55:52.216985"
+    },
+    {
+      "id": "591fad0e075d",
+      "title": "Хуситы сообщили о гибели 19 человек при ударе по столице Йемена",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206377",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 23:55",
+      "parsed_at": "2026-12-22T23:55:52.216976"
+    },
+    {
+      "id": "0394664479df",
+      "title": "Советница Залужного опровергла информацию о подаче иска к Дурову",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206379",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 23:55",
+      "parsed_at": "2026-12-22T23:55:52.216967"
+    },
+    {
+      "id": "8a0efb27dc39",
+      "title": "Минобороны Италии отвергло данные о поставках истребителей Eurofighter Украине",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206378",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 23:55",
+      "parsed_at": "2026-12-22T23:55:52.216957"
+    },
+    {
+      "id": "5f1a85adafe5",
+      "title": "Вблизи Москвы сбиты еще пять беспилотников",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206455",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 23:55",
+      "parsed_at": "2026-12-22T23:55:52.216946"
+    },
+    {
+      "id": "18ffd3a34ba1",
+      "title": "Росавиация сообщила о серьезном инциденте с частным самолетом под Екатеринбургом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206457",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "22.12 23:55",
+      "parsed_at": "2026-12-22T23:55:52.216928"
+    },
     {
       "id": "f3a90b76b160",
       "title": "Суд подтвердил приговор экс-главе RFEF Рубиалесу за поцелуй футболистки Эрмосо",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "19.12 16:27",
       "parsed_at": "2026-12-19T16:27:35.257901"
-    },
-    {
-      "id": "8b182bd0b0a4",
-      "title": "Минтранс ожидает роста доли беспилотных грузоперевозок до 30%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203481",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 10:16",
-      "parsed_at": "2026-12-19T10:16:49.615810"
-    },
-    {
-      "id": "9f25eafe59b1",
-      "title": "Кто рисует маршруты для цивилизации",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187983",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 10:16",
-      "parsed_at": "2026-12-19T10:16:49.615800"
-    },
-    {
-      "id": "7ffae337cc49",
-      "title": "Лихачев оценил технологический рубеж «Росатома» на реакторе БН-800",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9202635",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 10:16",
-      "parsed_at": "2026-12-19T10:16:49.615788"
-    },
-    {
-      "id": "2bcb35d29ac7",
-      "title": "Посол России в КНР оценил перспективы трехстороннего диалога",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203485",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 10:16",
-      "parsed_at": "2026-12-19T10:16:49.615776"
-    },
-    {
-      "id": "007a1a6aaf09",
-      "title": "Чем запомнилась неделя 14–19 декабря: цифры, цитаты и факты",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9202986",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 10:16",
-      "parsed_at": "2026-12-19T10:16:49.615765"
-    },
-    {
-      "id": "fda8939c77bc",
-      "title": "Шейкин предупредил о схеме мошенников с бронью квартир до просмотра",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203491",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 10:16",
-      "parsed_at": "2026-12-19T10:16:49.615750"
-    },
-    {
-      "id": "5473ab20bb6d",
-      "title": "В Ростове-на-Дону ввели локальный режим ЧС после атаки БПЛА",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203490",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 10:16",
-      "parsed_at": "2026-12-19T10:16:49.615730"
     }
   ]
 }
