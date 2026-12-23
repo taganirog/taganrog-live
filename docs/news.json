@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-23T17:33:59.142512",
+  "last_updated": "2026-12-23T23:21:41.244979",
   "stats": {
-    "zhkh": 3,
+    "zhkh": 4,
     "mchs": 3,
-    "works": 1,
+    "works": 0,
     "events": 2,
     "news": 111,
     "total": 120
   },
   "items": [
+    {
+      "id": "a1e2e8180e2a",
+      "title": "Путин встретился с представителями бизнеса",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207492",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 23:21",
+      "parsed_at": "2026-12-23T23:21:12.608168"
+    },
+    {
+      "id": "c21adc20c23e",
+      "title": "В ООН выразили обеспокоенность из-за ужесточения риторики США в адрес Кубы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207489",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 23:21",
+      "parsed_at": "2026-12-23T23:21:12.608159"
+    },
+    {
+      "id": "4ccc7cecde95",
+      "title": "Бывшему главе Центробанка Сербии Шошкичу поручили сформировать правительство",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207490",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 23:21",
+      "parsed_at": "2026-12-23T23:21:12.608148"
+    },
+    {
+      "id": "affa54a09f69",
+      "title": "ВСУ атаковали Ростов-на-Дону и Аксай",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207497",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 23:21",
+      "parsed_at": "2026-12-23T23:21:12.608137"
+    },
+    {
+      "id": "815c0f8e3734",
+      "title": "Никитина назначили главой правкомиссии по беспилотным авиационным системам",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207493",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 23:21",
+      "parsed_at": "2026-12-23T23:21:12.608126"
+    },
+    {
+      "id": "81d7be50523e",
+      "title": "Число погибших при сходе оползня в Перу возросло до 54 человек",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207498",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 23:21",
+      "parsed_at": "2026-12-23T23:21:12.608113"
+    },
+    {
+      "id": "611b9ad96856",
+      "title": "Мирзиеев уволил главу «Узбекнефтегаза» за недостаточную подготовку к зиме",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207495",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "23.12 23:21",
+      "parsed_at": "2026-12-23T23:21:12.608095"
+    },
+    {
+      "id": "5ebc7cabc5ee",
+      "title": "Погода в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/pogoda-v-taganroge",
+      "source": "mytaganrog.com",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "23.12 23:21",
+      "parsed_at": "2026-12-23T23:21:08.729299"
+    },
     {
       "id": "e9e3092c1914",
       "title": "В столице прошел первый за три года Российско-Арабский форум сотрудничества",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "20.12 06:03",
       "parsed_at": "2026-12-20T06:03:04.629139"
-    },
-    {
-      "id": "09eb56a464c8",
-      "title": "Александра Игнатова выиграла чемпионат России по фигурному катанию",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203688",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 02:40",
-      "parsed_at": "2026-12-20T02:40:12.999487"
-    },
-    {
-      "id": "562f80ef3906",
-      "title": "ТАСС: шесть человек тяжело пострадали при пожаре в ресторане Butler в Москве",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203704",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "20.12 02:40",
-      "parsed_at": "2026-12-20T02:40:12.999469"
-    },
-    {
-      "id": "902a9e6a2d1c",
-      "title": "Дмитриев совершил визит в Ватикан",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203706",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 02:40",
-      "parsed_at": "2026-12-20T02:40:12.999436"
-    },
-    {
-      "id": "a54573b6d0cf",
-      "title": "В Тель-Авиве протестующие заблокировали автомагистраль и участок железной дороги",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203705",
-      "source": "kommersant.ru",
-      "category": "works",
-      "is_urgent": false,
-      "published_at": "20.12 02:40",
-      "parsed_at": "2026-12-20T02:40:12.999419"
-    },
-    {
-      "id": "2863f7365361",
-      "title": "В Пентагоне сообщили о позитивных сигналах в урегулировании конфликта на Украине",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203701",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 02:40",
-      "parsed_at": "2026-12-20T02:40:12.999399"
-    },
-    {
-      "id": "0fec0dca9e96",
-      "title": "В подборку главных фото года от The Times вошел кадр с Путиным с саммита АТЭС",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203708",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 02:40",
-      "parsed_at": "2026-12-20T02:40:12.999376"
-    },
-    {
-      "id": "37e15036dc5e",
-      "title": "Пользователи «Ростелекома» пожаловались на сбои в работе интернета",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203709",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 02:40",
-      "parsed_at": "2026-12-20T02:40:12.999332"
-    },
-    {
-      "id": "71ba29294f6c",
-      "title": "Транспорт в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 02:40",
-      "parsed_at": "2026-12-20T02:40:08.720332"
     }
   ]
 }
