@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-23T09:53:25.653741",
+  "last_updated": "2026-12-23T17:33:59.142512",
   "stats": {
     "zhkh": 3,
-    "mchs": 4,
+    "mchs": 3,
     "works": 1,
     "events": 2,
-    "news": 110,
+    "news": 111,
     "total": 120
   },
   "items": [
+    {
+      "id": "e9e3092c1914",
+      "title": "В столице прошел первый за три года Российско-Арабский форум сотрудничества",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207197",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 17:33",
+      "parsed_at": "2026-12-23T17:33:30.718867"
+    },
+    {
+      "id": "c40b33606469",
+      "title": "Альфа-Банк разработал ИИ-модель для более точного понимания финансовых потребностей клиентов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207051",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 17:33",
+      "parsed_at": "2026-12-23T17:33:30.718850"
+    },
+    {
+      "id": "03ff0029cd6f",
+      "title": "Суд РФ проигнорировал иммунитет иностранного инвестора российского банка",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206676",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 17:33",
+      "parsed_at": "2026-12-23T17:33:30.718832"
+    },
+    {
+      "id": "f91db528c68b",
+      "title": "Испания второй год подряд пропустит «Евровидение» из-за участия Израиля",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207273",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 17:33",
+      "parsed_at": "2026-12-23T17:33:30.718814"
+    },
+    {
+      "id": "8e72b8c50725",
+      "title": "В Крыму побит многолетний температурный рекорд",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207281",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 17:33",
+      "parsed_at": "2026-12-23T17:33:30.718796"
+    },
+    {
+      "id": "c2a6e108b7a2",
+      "title": "Агенты украинских спецслужб снова предстали перед судом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207254",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 17:33",
+      "parsed_at": "2026-12-23T17:33:30.718777"
+    },
+    {
+      "id": "2d71a0793792",
+      "title": "Сотрудники, испытывающие трудности при выполнении работы, чаще падают",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207143",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 17:33",
+      "parsed_at": "2026-12-23T17:33:30.718748"
+    },
     {
       "id": "5fbd7f536fb6",
       "title": "В Таиланде задержали россиянина по подозрению в хранении кокаина",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "20.12 02:40",
       "parsed_at": "2026-12-20T02:40:08.720332"
-    },
-    {
-      "id": "5ebc7cabc5ee",
-      "title": "Погода в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/pogoda-v-taganroge",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "20.12 02:40",
-      "parsed_at": "2026-12-20T02:40:08.720294"
-    },
-    {
-      "id": "9673dc308180",
-      "title": "В Брянской области при атаке БПЛА погибли два человека",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203679",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 23:45",
-      "parsed_at": "2026-12-19T23:45:42.440009"
-    },
-    {
-      "id": "5fbd959a66da",
-      "title": "Александра Бойкова и Дмитрий Козловский стали четырехкратными чемпионами России",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203681",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 23:45",
-      "parsed_at": "2026-12-19T23:45:42.439996"
-    },
-    {
-      "id": "59c893b047bb",
-      "title": "Рубио разрешил выслать из США тысячи сомалийских беженцев",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203683",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 23:45",
-      "parsed_at": "2026-12-19T23:45:42.439980"
-    },
-    {
-      "id": "8ca54355b57e",
-      "title": "IIHF оставила в силе проведение МЧМ-2027 в Канаде без сборной России",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203686",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 23:45",
-      "parsed_at": "2026-12-19T23:45:42.439966"
-    },
-    {
-      "id": "3f81cc0361c3",
-      "title": "Во Франции во время протестов задержали более 660 человек",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203691",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 23:45",
-      "parsed_at": "2026-12-19T23:45:42.439951"
-    },
-    {
-      "id": "ed104f252f16",
-      "title": "В Германии загорелся поезд с 380 пассажирами",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203692",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 23:45",
-      "parsed_at": "2026-12-19T23:45:42.439929"
     }
   ]
 }
