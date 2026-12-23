@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-22T23:56:20.733276",
+  "last_updated": "2026-12-23T03:57:27.618124",
   "stats": {
     "zhkh": 3,
-    "mchs": 11,
+    "mchs": 6,
     "works": 1,
     "events": 2,
-    "news": 103,
+    "news": 108,
     "total": 120
   },
   "items": [
+    {
+      "id": "f25aabaa27b1",
+      "title": "Игорь Краснов анонсировал новые форматы работы судей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206333",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 03:56",
+      "parsed_at": "2026-12-23T03:56:57.306523"
+    },
+    {
+      "id": "66a4125963bd",
+      "title": "По делу о взрыве в порту Бейрута обвинили более 50 человек",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206478",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 03:56",
+      "parsed_at": "2026-12-23T03:56:57.306511"
+    },
+    {
+      "id": "919e2617a851",
+      "title": "Россия пригрозила ответить на возможные провокации против Приднестровья",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206481",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 03:56",
+      "parsed_at": "2026-12-23T03:56:57.306498"
+    },
+    {
+      "id": "5da0b46c5d46",
+      "title": "Трамп обсудит с премьером Израиля прекращение американской военной помощи",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206485",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 03:56",
+      "parsed_at": "2026-12-23T03:56:57.306486"
+    },
+    {
+      "id": "ba2cb11648a8",
+      "title": "Число сбитых вблизи Москвы БПЛА достигло 27",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206490",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 03:56",
+      "parsed_at": "2026-12-23T03:56:57.306472"
+    },
+    {
+      "id": "9cc8e463193c",
+      "title": "Умер лауреат Пулитцеровской премии Уильям Кеннеди",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206489",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 03:56",
+      "parsed_at": "2026-12-23T03:56:57.306457"
+    },
+    {
+      "id": "1aad99699f44",
+      "title": "NYT: США планируют возможные удары по Кубе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206486",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 03:56",
+      "parsed_at": "2026-12-23T03:56:57.306435"
+    },
     {
       "id": "c9fe52633dbf",
       "title": "Трамп заявил о попытках Нетаньяху саботировать работу правительства Израиля",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "19.12 20:46",
       "parsed_at": "2026-12-19T20:46:22.108867"
-    },
-    {
-      "id": "a0fa63d41a41",
-      "title": "СКР возбудил уголовное дело после пожара в ресторане Butler в Москве",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203611",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "19.12 16:27",
-      "parsed_at": "2026-12-19T16:27:35.257985"
-    },
-    {
-      "id": "30489c8a1456",
-      "title": "Девять человек госпитализированы после пожара в центре Москвы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203615",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "19.12 16:27",
-      "parsed_at": "2026-12-19T16:27:35.257974"
-    },
-    {
-      "id": "9998711120f5",
-      "title": "Во время пожара в ресторане Butler проходил рождественский бранч РБК",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203614",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "19.12 16:27",
-      "parsed_at": "2026-12-19T16:27:35.257962"
-    },
-    {
-      "id": "5ad0da26cb89",
-      "title": "Семь контрактников погибли при пожаре в госпитале в Волгограде",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203616",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "19.12 16:27",
-      "parsed_at": "2026-12-19T16:27:35.257949"
-    },
-    {
-      "id": "78c4ce3456ed",
-      "title": "Открытое горение в ресторане Butler в центре Москвы ликвидировали",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203620",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 16:27",
-      "parsed_at": "2026-12-19T16:27:35.257937"
-    },
-    {
-      "id": "cc752bade55f",
-      "title": "Что известно о пожаре на детском празднике в Москве",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203621",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "19.12 16:27",
-      "parsed_at": "2026-12-19T16:27:35.257922"
-    },
-    {
-      "id": "af2d16125fa2",
-      "title": "Как россиян пытаются отучить курить",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9186477",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 16:27",
-      "parsed_at": "2026-12-19T16:27:35.257901"
     }
   ]
 }
