@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-23T03:57:27.618124",
+  "last_updated": "2026-12-23T09:53:25.653741",
   "stats": {
     "zhkh": 3,
-    "mchs": 6,
+    "mchs": 4,
     "works": 1,
     "events": 2,
-    "news": 108,
+    "news": 110,
     "total": 120
   },
   "items": [
+    {
+      "id": "5fbd7f536fb6",
+      "title": "В Таиланде задержали россиянина по подозрению в хранении кокаина",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206620",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 09:52",
+      "parsed_at": "2026-12-23T09:52:56.648671"
+    },
+    {
+      "id": "169ffa698ef2",
+      "title": "В Курской области мужчина погиб при взрыве беспилотника",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206635",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 09:52",
+      "parsed_at": "2026-12-23T09:52:56.648656"
+    },
+    {
+      "id": "0a8c0bef94cd",
+      "title": "США сообщили об ударе по судну предполагаемых наркоторговцев в Карибском море",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206639",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 09:52",
+      "parsed_at": "2026-12-23T09:52:56.648645"
+    },
+    {
+      "id": "83367234e52d",
+      "title": "Вучич предположил, что власти Сербии задержат его вслед за другими чиновниками",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206643",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 09:52",
+      "parsed_at": "2026-12-23T09:52:56.648633"
+    },
+    {
+      "id": "c16c7fa646c2",
+      "title": "Дмитрий Дризе — о политических перспективах Валерия Залужного",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206638",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 09:52",
+      "parsed_at": "2026-12-23T09:52:56.648621"
+    },
+    {
+      "id": "e67af3acee25",
+      "title": "На севере Москвы молодой человек ранил девушку и убил ножом ее бабушку",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206650",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 09:52",
+      "parsed_at": "2026-12-23T09:52:56.648607"
+    },
+    {
+      "id": "3383fdb8dfc3",
+      "title": "Лабораторные испытания не гарантируют надежности оборудования на производстве",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9206107",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "23.12 09:52",
+      "parsed_at": "2026-12-23T09:52:56.648584"
+    },
     {
       "id": "f25aabaa27b1",
       "title": "Игорь Краснов анонсировал новые форматы работы судей",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "19.12 23:45",
       "parsed_at": "2026-12-19T23:45:42.439929"
-    },
-    {
-      "id": "33e7cbfe8d1a",
-      "title": "Правительство выделило более 4,5 млрд руб. на обмен данными ведомств",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203662",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 20:46",
-      "parsed_at": "2026-12-19T20:46:22.108984"
-    },
-    {
-      "id": "e697c351bc73",
-      "title": "Кошта осудил удары БПЛА на торговые суда в Черном море и обратился к России",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203660",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 20:46",
-      "parsed_at": "2026-12-19T20:46:22.108966"
-    },
-    {
-      "id": "ecbd7dcd9c46",
-      "title": "Кто окажется в проигрыше при санации крупных компаний",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203659",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 20:46",
-      "parsed_at": "2026-12-19T20:46:22.108948"
-    },
-    {
-      "id": "a403d8e50611",
-      "title": "СКР возбудил дело после гибели при пожаре семи контрактников в Волгограде",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203665",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "19.12 20:46",
-      "parsed_at": "2026-12-19T20:46:22.108930"
-    },
-    {
-      "id": "4a334141478a",
-      "title": "ТАСС: пожар в ресторане Butler в центре Москвы мог произойти по вине аниматора",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203666",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "19.12 20:46",
-      "parsed_at": "2026-12-19T20:46:22.108913"
-    },
-    {
-      "id": "ec0144c88f5b",
-      "title": "Главу Кембриджа временно отстранили из-за поцелуя со студентом",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203672",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 20:46",
-      "parsed_at": "2026-12-19T20:46:22.108893"
-    },
-    {
-      "id": "d80b60bdbd4b",
-      "title": "В Эстонии ограничат покупку недвижимости для россиян и белорусов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203675",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "19.12 20:46",
-      "parsed_at": "2026-12-19T20:46:22.108867"
     }
   ]
 }
