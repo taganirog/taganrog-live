@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-24T03:36:01.655453",
+  "last_updated": "2026-12-24T09:56:54.380545",
   "stats": {
     "zhkh": 4,
-    "mchs": 3,
+    "mchs": 2,
     "works": 0,
     "events": 2,
-    "news": 111,
+    "news": 112,
     "total": 120
   },
   "items": [
+    {
+      "id": "92b01b22ce3c",
+      "title": "В Брянской области при атаке БПЛА погиб мужчина",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207629",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 09:56",
+      "parsed_at": "2026-12-24T09:56:26.205822"
+    },
+    {
+      "id": "fbeb70e5a2ab",
+      "title": "Структуры главы LVMH предложили выкупить акции Christian Dior",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207623",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 09:56",
+      "parsed_at": "2026-12-24T09:56:26.205810"
+    },
+    {
+      "id": "891610cb34bd",
+      "title": "Правительство продлило мораторий на экспортные пошлины на зерно",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207638",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 09:56",
+      "parsed_at": "2026-12-24T09:56:26.205798"
+    },
+    {
+      "id": "bcc127a15273",
+      "title": "Диме Билану исполняется 45 лет",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9168199",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 09:56",
+      "parsed_at": "2026-12-24T09:56:26.205785"
+    },
+    {
+      "id": "92843562db3b",
+      "title": "В Минприроды спрогнозировали воспроизводство запасов нефти на 100% в конце года",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207634",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 09:56",
+      "parsed_at": "2026-12-24T09:56:26.205773"
+    },
+    {
+      "id": "e00a2cfd81d8",
+      "title": "Дмитрий Дризе — о планах Дональда Трампа",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207641",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 09:56",
+      "parsed_at": "2026-12-24T09:56:26.205757"
+    },
+    {
+      "id": "5d967834193d",
+      "title": "Власти Ростова-на-Дону ввели режим ЧС в Первомайском районе после атаки БПЛА",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207668",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 09:56",
+      "parsed_at": "2026-12-24T09:56:26.205737"
+    },
     {
       "id": "09e6262115a1",
       "title": "Аналитики BIS проанализировали причины роста выпуска облигаций в китайской валюте",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "20.12 18:29",
       "parsed_at": "2026-12-20T18:29:27.092963"
-    },
-    {
-      "id": "30e0fde45105",
-      "title": "Погода в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "20.12 18:29",
-      "parsed_at": "2026-12-20T18:29:27.092938"
-    },
-    {
-      "id": "0f2c18eb88e2",
-      "title": "Путин на следующей неделе встретится с лидерами СНГ и поучаствует в саммите ЕАЭС",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203841",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 12:37",
-      "parsed_at": "2026-12-20T12:37:53.690749"
-    },
-    {
-      "id": "34f2c7b42e58",
-      "title": "Российские войска заняли Бережное в Харьковской области",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203846",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 12:37",
-      "parsed_at": "2026-12-20T12:37:53.690713"
-    },
-    {
-      "id": "bedf1c5c227b",
-      "title": "Айзенкот назвал «ознакомительной» предстоящую встречу с Трампом",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203844",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 12:37",
-      "parsed_at": "2026-12-20T12:37:53.690694"
-    },
-    {
-      "id": "a9095a8f3db8",
-      "title": "Минобороны сообщило об уничтожении более 1 тыс. БПЛА и 45 ракет за сутки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203848",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 12:37",
-      "parsed_at": "2026-12-20T12:37:53.690673"
-    },
-    {
-      "id": "a66a17fd43b2",
-      "title": "Минобороны сообщило об ударах по аэродромам Украины",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203852",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 12:37",
-      "parsed_at": "2026-12-20T12:37:53.690654"
-    },
-    {
-      "id": "4d6ba7cb32ed",
-      "title": "Поставщика антидронового оборудования осудили условно",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203794",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 12:37",
-      "parsed_at": "2026-12-20T12:37:53.690633"
     }
   ]
 }
