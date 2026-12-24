@@ -1,14 +1,146 @@
 {
-  "last_updated": "2026-12-24T17:36:53.073114",
+  "last_updated": "2026-12-24T23:25:10.716530",
   "stats": {
     "zhkh": 4,
     "mchs": 3,
-    "works": 0,
-    "events": 2,
+    "works": 1,
+    "events": 1,
     "news": 111,
     "total": 120
   },
   "items": [
+    {
+      "id": "7b531faa4878",
+      "title": "Баку и Ереван ускорят делимитацию границы для реализации проекта TRIPP",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208530",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:40.970330"
+    },
+    {
+      "id": "a13f13801745",
+      "title": "Пашинян предложил Лукашенко рассекретить их разговор с саммита ЕАЭС",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208525",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:40.970309"
+    },
+    {
+      "id": "38b8d6c62326",
+      "title": "В Московском зоопарке начался первый этап капремонта",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207714",
+      "source": "kommersant.ru",
+      "category": "works",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:40.970298"
+    },
+    {
+      "id": "1570216a0bd0",
+      "title": "Морозы до минус 7 градусов прогнозируют в Москве после 5 января",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207716",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:40.970285"
+    },
+    {
+      "id": "b459ccf22372",
+      "title": "В Москве отмечен спад заболеваемости гриппом и ОРВИ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207719",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:40.970274"
+    },
+    {
+      "id": "94495c8628fe",
+      "title": "Россельхознадзор выявил схему продажи крупного рогатого скота через «Авито»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208544",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:40.970261"
+    },
+    {
+      "id": "5f7ee777e032",
+      "title": "ВОЗ созвала группу экспертов из-за случаев заражения инфекцией MERS в Китае",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208543",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:40.970241"
+    },
+    {
+      "id": "b25acd87df3e",
+      "title": "ГлавнаяУстав предприятияО предприятии",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#1031c14edeef",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:40.759908"
+    },
+    {
+      "id": "182dbd0cbfa6",
+      "title": "культура в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/culture-in-taganrog",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:38.624402"
+    },
+    {
+      "id": "aea370a444ee",
+      "title": "происшествия в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/proishestvia-v-taganroge",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:38.624390"
+    },
+    {
+      "id": "2c7952f8718b",
+      "title": "Транспорт в Ростове-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/transport-in-rostov",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:38.624214"
+    },
+    {
+      "id": "a6ce80a572fd",
+      "title": "Расписание рейсов аэропорта Ростова-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/aeroport-rostov-na-donu-raspisanie-reysov-onlayn-tablo-prileta-i-vyleta-samoletov",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 23:24",
+      "parsed_at": "2026-12-24T23:24:38.624200"
+    },
     {
       "id": "ca0834df6682",
       "title": "50 побед мирного атома в 2026 году",
@@ -1196,138 +1328,6 @@
       "is_urgent": false,
       "published_at": "21.12 01:40",
       "parsed_at": "2026-12-21T01:40:11.795223"
-    },
-    {
-      "id": "628813efdc90",
-      "title": "АбонентамИнформация для абонентовГрафики работыРуководящие документыРаскрытие информацииПовышение финансовой грамотности",
-      "desc": "населенияКалькулятор",
-      "url": "https://tgnvoda.ru/avarii.php#734e9ce10602",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 01:40",
-      "parsed_at": "2026-12-21T01:40:10.300555"
-    },
-    {
-      "id": "d7923182e82d",
-      "title": "Организатора праздника задержали по делу об оказании небезопасных услуг",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204031",
-      "source": "kommersant.ru",
-      "category": "events",
-      "is_urgent": false,
-      "published_at": "20.12 22:29",
-      "parsed_at": "2026-12-20T22:29:02.994670"
-    },
-    {
-      "id": "c7da7bf1b56d",
-      "title": "Британия потратит 4 млн фунтов в год на охрану Бёрнема по выходным",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204089",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 22:29",
-      "parsed_at": "2026-12-20T22:29:02.994651"
-    },
-    {
-      "id": "e2eaba83cc34",
-      "title": "Ле Пен опровергла отказ от поддержки Украины в случае ее победы на выборах",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204098",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 22:29",
-      "parsed_at": "2026-12-20T22:29:02.994630"
-    },
-    {
-      "id": "cea1a773d97e",
-      "title": "К 120-летию со дня рождения Леонида Брежнева в Курске открыли памятник",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203973",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 22:29",
-      "parsed_at": "2026-12-20T22:29:02.994606"
-    },
-    {
-      "id": "2f4a5da2f4a4",
-      "title": "Оценка ущерба от кибератаки на Credit Mutuel Arkea выросла вдвое, до €220 млн",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204074",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 22:29",
-      "parsed_at": "2026-12-20T22:29:02.994587"
-    },
-    {
-      "id": "3066bae5e0b5",
-      "title": "Американским сенаторам запретили вступать в отношения с подчиненными",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204073",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 22:29",
-      "parsed_at": "2026-12-20T22:29:02.994566"
-    },
-    {
-      "id": "196c5121451f",
-      "title": "В Валуйках Белгородской области пострадали пять человек при атаке БПЛА",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204102",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 22:29",
-      "parsed_at": "2026-12-20T22:29:02.994537"
-    },
-    {
-      "id": "a31fa2ec98d7",
-      "title": "Reuters: БПЛА ударили по двум танкерам в зоне перекачки нефти в Ираке",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204026",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 18:29",
-      "parsed_at": "2026-12-20T18:29:32.261581"
-    },
-    {
-      "id": "0f0138d3ef57",
-      "title": "США сообщили об ударе по катеру в Карибском море и гибели четырех «наркотеррористов»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204030",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 18:29",
-      "parsed_at": "2026-12-20T18:29:32.261563"
-    },
-    {
-      "id": "a32d2f410a05",
-      "title": "Обвинения в адрес ГРУ в Москве назвали гнусными инсинуациями",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203940",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 18:29",
-      "parsed_at": "2026-12-20T18:29:32.261545"
-    },
-    {
-      "id": "42029be22ad1",
-      "title": "Страновые фонды США привлекли с начала года рекордные $758 млрд",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204016",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 18:29",
-      "parsed_at": "2026-12-20T18:29:32.261528"
     }
   ]
 }
