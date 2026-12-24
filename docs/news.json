@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T23:21:41.244979",
+  "last_updated": "2026-12-24T03:36:01.655453",
   "stats": {
     "zhkh": 4,
     "mchs": 3,
@@ -9,6 +9,94 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "09e6262115a1",
+      "title": "Аналитики BIS проанализировали причины роста выпуска облигаций в китайской валюте",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207318",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 03:35",
+      "parsed_at": "2026-12-24T03:35:32.777158"
+    },
+    {
+      "id": "3ef341edecf1",
+      "title": "Мониторинг мировой экономики",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207331",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 03:35",
+      "parsed_at": "2026-12-24T03:35:32.777140"
+    },
+    {
+      "id": "b6d1ac554211",
+      "title": "Внешнеторговые барьеры меняют влияние сырьевых доходов и курса рубля на инфляцию",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207344",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 03:35",
+      "parsed_at": "2026-12-24T03:35:32.777123"
+    },
+    {
+      "id": "bd4f58a85594",
+      "title": "Фабрика «Мария» договорилась об отсрочке платежей со Сбербанком",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207405",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 03:35",
+      "parsed_at": "2026-12-24T03:35:32.777106"
+    },
+    {
+      "id": "5c44bc201099",
+      "title": "The Economist назвал Майкла Делла лучшим гендиректором 2026 года",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207529",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 03:35",
+      "parsed_at": "2026-12-24T03:35:32.777087"
+    },
+    {
+      "id": "fea67658bcf9",
+      "title": "В Германии осужденный активист АдГ возглавил бюро регионального Минюста",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207531",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 03:35",
+      "parsed_at": "2026-12-24T03:35:32.777067"
+    },
+    {
+      "id": "b3af4fe1ca39",
+      "title": "Трамп назвал рождественское перемирие России и Украины важным шагом к миру",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207534",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 03:35",
+      "parsed_at": "2026-12-24T03:35:32.777039"
+    },
+    {
+      "id": "71ba29294f6c",
+      "title": "Транспорт в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "24.12 03:35",
+      "parsed_at": "2026-12-24T03:35:28.023999"
+    },
     {
       "id": "a1e2e8180e2a",
       "title": "Путин встретился с представителями бизнеса",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "20.12 12:37",
       "parsed_at": "2026-12-20T12:37:53.690633"
-    },
-    {
-      "id": "a816023cd93e",
-      "title": "Песков сообщил о предварительном обсуждении Путиным и Трампом саммита G20",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203863",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 12:37",
-      "parsed_at": "2026-12-20T12:37:53.690604"
-    },
-    {
-      "id": "71bc1b02df92",
-      "title": "Фицо пообещал защищать интересы Словакии на переговорах о вступлении Украины в ЕС",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203712",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 06:03",
-      "parsed_at": "2026-12-20T06:03:04.629234"
-    },
-    {
-      "id": "9050439186e0",
-      "title": "В Запорожской области при ударе БПЛА по автобусу пострадали трое",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203714",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 06:03",
-      "parsed_at": "2026-12-20T06:03:04.629221"
-    },
-    {
-      "id": "89cebb228400",
-      "title": "Нетаньяху раскритиковал власти Израиля в жестокости при разгоне протестующих",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203716",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 06:03",
-      "parsed_at": "2026-12-20T06:03:04.629207"
-    },
-    {
-      "id": "a4e81a444658",
-      "title": "NYT: США подозревают РФ в причастности к взрыву на оборонном заводе в Сербии",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203717",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 06:03",
-      "parsed_at": "2026-12-20T06:03:04.629191"
-    },
-    {
-      "id": "cb6beb0fcb24",
-      "title": "WP рассказала, как глава Nvidia вошел в ближайшее окружение Трампа",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203713",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 06:03",
-      "parsed_at": "2026-12-20T06:03:04.629178"
-    },
-    {
-      "id": "95e5dd1de663",
-      "title": "WSJ: Европа уже не питает надежд на мирный процесс по Украине из-за трений с США",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203748",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 06:03",
-      "parsed_at": "2026-12-20T06:03:04.629163"
-    },
-    {
-      "id": "4390dfa0b2c4",
-      "title": "Аудиоверсия книги Кати Истоминой. Главы 37–38",
-      "desc": "",
-      "url": "https://www.myweekend.ru/doc/8101014",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "20.12 06:03",
-      "parsed_at": "2026-12-20T06:03:04.629139"
     }
   ]
 }
