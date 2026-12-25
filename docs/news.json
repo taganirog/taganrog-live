@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T23:00:21.676163",
+  "last_updated": "2026-12-26T02:47:37.451053",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "d35f66435ec7",
+      "title": "Хельсинки заявил об отсутствии у России намерений ударить ракетой по Финляндии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224496",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 02:47",
+      "parsed_at": "2026-12-26T02:47:09.102054"
+    },
+    {
+      "id": "1e38a28ca316",
+      "title": "«Яндекс» выступил против навязывания суверенного ИИ в отраслях",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224497",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 02:47",
+      "parsed_at": "2026-12-26T02:47:09.102044"
+    },
+    {
+      "id": "f4d269d6e659",
+      "title": "Рождественское перемирие между Россией и Украиной закончилось",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224823",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 02:47",
+      "parsed_at": "2026-12-26T02:47:09.102034"
+    },
+    {
+      "id": "c950cc00082e",
+      "title": "Адвокат назвал дату вынесения приговора россиянину, которому грозит казнь на Бали",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224824",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 02:47",
+      "parsed_at": "2026-12-26T02:47:09.102025"
+    },
+    {
+      "id": "ed7f8909bf81",
+      "title": "Жительнице Рязанской области дали восемь лет за перевод «звезд» в Telegram",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224826",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 02:47",
+      "parsed_at": "2026-12-26T02:47:09.102013"
+    },
+    {
+      "id": "842ac7454270",
+      "title": "ВМС Ирана сообщили о подрыве двух танкеров в Ормузском проливе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224827",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 02:47",
+      "parsed_at": "2026-12-26T02:47:09.102002"
+    },
+    {
+      "id": "bbca97d98960",
+      "title": "WSJ: Куба начала учения на случай возможного вторжения США",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224829",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 02:47",
+      "parsed_at": "2026-12-26T02:47:09.101984"
+    },
     {
       "id": "4f49f5c52022",
       "title": "Российский хостинг-провайдер SpaceWeb сообщил о попытке взлома",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "22.12 10:13",
       "parsed_at": "2026-12-22T10:13:07.847772"
-    },
-    {
-      "id": "faabb7c2a713",
-      "title": "Как масштабный проект на Тверской изменит облик города",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9187543",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 10:13",
-      "parsed_at": "2026-12-22T10:13:07.847752"
-    },
-    {
-      "id": "b0bd7e2b8966",
-      "title": "В Подмосковье задержан подозреваемый в попытке подрыва железнодорожного крана",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205478",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 10:13",
-      "parsed_at": "2026-12-22T10:13:07.847723"
-    },
-    {
-      "id": "6c4c498e88ef",
-      "title": "Малый бизнес назвал факторы удорожания продукции",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205189",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 03:54",
-      "parsed_at": "2026-12-22T03:54:30.865281"
-    },
-    {
-      "id": "755415f9d1c4",
-      "title": "В Общественной палате поговорили о распространении электоральных практик за рубеж",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205191",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 03:54",
-      "parsed_at": "2026-12-22T03:54:30.865272"
-    },
-    {
-      "id": "6e16e420e137",
-      "title": "Кушнер назвал условие США для гарантий безопасности Украине",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205310",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 03:54",
-      "parsed_at": "2026-12-22T03:54:30.865262"
-    },
-    {
-      "id": "4077cbf59270",
-      "title": "В Nvidia предложили упростить отстранение директоров",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205312",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 03:54",
-      "parsed_at": "2026-12-22T03:54:30.865252"
-    },
-    {
-      "id": "17d554e17074",
-      "title": "Nike расторг пожизненный контракт с Кевином Дюрантом",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205311",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 03:54",
-      "parsed_at": "2026-12-22T03:54:30.865243"
     }
   ]
 }
