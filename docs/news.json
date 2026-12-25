@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-25T17:27:28.185288",
+  "last_updated": "2026-12-25T23:00:21.676163",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
     "works": 1,
-    "events": 1,
-    "news": 113,
+    "events": 0,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "4f49f5c52022",
+      "title": "Российский хостинг-провайдер SpaceWeb сообщил о попытке взлома",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224488",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 22:59",
+      "parsed_at": "2026-12-25T22:59:53.154381"
+    },
+    {
+      "id": "c9e29024b8d5",
+      "title": "Путин поздравил Трампа с Рождеством",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224491",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 22:59",
+      "parsed_at": "2026-12-25T22:59:53.154370"
+    },
+    {
+      "id": "d19ac2dae833",
+      "title": "РПЦ причислила полководца Александра Суворова к лику святых",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224484",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 22:59",
+      "parsed_at": "2026-12-25T22:59:53.154358"
+    },
+    {
+      "id": "d2465ec6e7bc",
+      "title": "Акционеры «Роснефти» утвердили дивиденды за девять месяцев",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224490",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 22:59",
+      "parsed_at": "2026-12-25T22:59:53.154345"
+    },
+    {
+      "id": "b3dd0e2c3891",
+      "title": "Минцифры предложило сделать отечественный ИИ обязательным в четырех сферах",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224494",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 22:59",
+      "parsed_at": "2026-12-25T22:59:53.154334"
+    },
+    {
+      "id": "24cb7072f739",
+      "title": "В Кувейте заявили об атаке беспилотников с территории Ирака",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224493",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 22:59",
+      "parsed_at": "2026-12-25T22:59:53.154321"
+    },
+    {
+      "id": "d20dd234449c",
+      "title": "В Москве задержали разыскиваемого в Грузии криминального авторитета",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224495",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 22:59",
+      "parsed_at": "2026-12-25T22:59:53.154300"
+    },
     {
       "id": "4c1385bfb4bb",
       "title": "Жителям Дудинки компенсируют счета за свет и ЖКУ после коммунальной аварии",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "22.12 03:54",
       "parsed_at": "2026-12-22T03:54:30.865243"
-    },
-    {
-      "id": "c2fe5420b617",
-      "title": "SpaceX запустила Starship в 16-й испытательный полет вокруг Земли",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205313",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 03:54",
-      "parsed_at": "2026-12-22T03:54:30.865232"
-    },
-    {
-      "id": "9e247106727a",
-      "title": "В ООН предупредили о риске «вакуума безопасности» на юге Ливана",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205314",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 03:54",
-      "parsed_at": "2026-12-22T03:54:30.865214"
-    },
-    {
-      "id": "3152bd93cb57",
-      "title": "Путин спрогнозировал товарооборот России и СНГ более чем в $120 млрд в 2026 году",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205197",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 21:02",
-      "parsed_at": "2026-12-21T21:02:48.461986"
-    },
-    {
-      "id": "ed53ad0e87da",
-      "title": "Imperial Brands отклонила предложение о поглощении на $38 млрд",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205207",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 21:02",
-      "parsed_at": "2026-12-21T21:02:48.461967"
-    },
-    {
-      "id": "e20b0a05ae33",
-      "title": "Австрия одобрила разблокировку акций Strabag для возмещения убытков RBI",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205200",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 21:02",
-      "parsed_at": "2026-12-21T21:02:48.461948"
-    },
-    {
-      "id": "a6bb9185eada",
-      "title": "Организатору праздника в сгоревшем ресторане Butler определили меру пресечения",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205193",
-      "source": "kommersant.ru",
-      "category": "events",
-      "is_urgent": false,
-      "published_at": "21.12 21:02",
-      "parsed_at": "2026-12-21T21:02:48.461927"
-    },
-    {
-      "id": "8fab04346006",
-      "title": "То прежде всего для того, чтобы, как и Владимир Путин, прослушать Михаила Ковальчука",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205195",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 21:02",
-      "parsed_at": "2026-12-21T21:02:48.461907"
     }
   ]
 }
