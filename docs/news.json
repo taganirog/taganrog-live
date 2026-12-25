@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-24T23:25:10.716530",
+  "last_updated": "2026-12-25T03:29:43.344764",
   "stats": {
-    "zhkh": 4,
+    "zhkh": 3,
     "mchs": 3,
     "works": 1,
     "events": 1,
-    "news": 111,
+    "news": 112,
     "total": 120
   },
   "items": [
+    {
+      "id": "89045c90e8c3",
+      "title": "Русская промышленная компания выкупила «Донуголь» у Ахмета Паланкоева",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208468",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 03:29",
+      "parsed_at": "2026-12-25T03:29:15.114618"
+    },
+    {
+      "id": "d2d447ad69fb",
+      "title": "Минэкономики оценило качество нормотворчества в регионах",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208505",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 03:29",
+      "parsed_at": "2026-12-25T03:29:15.114601"
+    },
+    {
+      "id": "3b340887abf5",
+      "title": "Трамп надеется на соблюдение перемирия между Россией и Украиной",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208576",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 03:29",
+      "parsed_at": "2026-12-25T03:29:15.114582"
+    },
+    {
+      "id": "4a51f82e82b9",
+      "title": "Риелторы предложили пересмотреть закон об отсрочке выплат неустоек застройщиками",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208575",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 03:29",
+      "parsed_at": "2026-12-25T03:29:15.114561"
+    },
+    {
+      "id": "347bba6a4c4a",
+      "title": "«2х2» прекратит показывать «Губку Боба» с 2027 года",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208577",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 03:29",
+      "parsed_at": "2026-12-25T03:29:15.114542"
+    },
+    {
+      "id": "dbad0fcbae24",
+      "title": "Лев XIV выразил надежду на распространение «рождественского мира»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208578",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 03:29",
+      "parsed_at": "2026-12-25T03:29:15.114520"
+    },
+    {
+      "id": "815521d64390",
+      "title": "Трамп пообещал подписать закон об ограничении поставок чипов в Китай",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208579",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 03:29",
+      "parsed_at": "2026-12-25T03:29:15.114482"
+    },
+    {
+      "id": "628813efdc90",
+      "title": "АбонентамИнформация для абонентовГрафики работыРуководящие документыРаскрытие информацииПовышение финансовой грамотности",
+      "desc": "населенияКалькулятор",
+      "url": "https://tgnvoda.ru/avarii.php#734e9ce10602",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 03:29",
+      "parsed_at": "2026-12-25T03:29:14.128972"
+    },
     {
       "id": "7b531faa4878",
       "title": "Баку и Ереван ускорят делимитацию границы для реализации проекта TRIPP",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "21.12 04:45",
       "parsed_at": "2026-12-21T04:45:02.726238"
-    },
-    {
-      "id": "2f957a2a3529",
-      "title": "Повышение финансовой грамотности населения",
-      "desc": "",
-      "url": "https://tgnvoda.ru/avarii.php#64f7c422ec0d",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 04:45",
-      "parsed_at": "2026-12-21T04:45:01.693352"
-    },
-    {
-      "id": "792944d26c8e",
-      "title": "Захарова прокомментировала отсутствие Лаврова на общем фото участников G20",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204117",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 01:40",
-      "parsed_at": "2026-12-21T01:40:11.795297"
-    },
-    {
-      "id": "bdf3c69db85d",
-      "title": "Пассажирам задержанных поездов в Крым предложат разместиться в Анапе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204116",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 01:40",
-      "parsed_at": "2026-12-21T01:40:11.795286"
-    },
-    {
-      "id": "15a1b82198b8",
-      "title": "Деловая активность малого бизнеса вновь пошла на спад",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9203984",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 01:40",
-      "parsed_at": "2026-12-21T01:40:11.795275"
-    },
-    {
-      "id": "fc489d4f8016",
-      "title": "Директора и главного инженера химзавода задержали в Гатчине после взрыва",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204135",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "21.12 01:40",
-      "parsed_at": "2026-12-21T01:40:11.795261"
-    },
-    {
-      "id": "1114d42c1c14",
-      "title": "Politico: Вэнс намерен баллотироваться в президенты США в 2028 году",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204133",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 01:40",
-      "parsed_at": "2026-12-21T01:40:11.795253"
-    },
-    {
-      "id": "dddaedd84cec",
-      "title": "SpaceX отменила испытания ракеты Starship из-за утечки топлива",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204136",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 01:40",
-      "parsed_at": "2026-12-21T01:40:11.795241"
-    },
-    {
-      "id": "7f1d9b4181c3",
-      "title": "Украинский военный Ил-76 перелетел из Братиславы в Стамбул",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204137",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 01:40",
-      "parsed_at": "2026-12-21T01:40:11.795223"
     }
   ]
 }
