@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-25T09:47:15.497239",
+  "last_updated": "2026-12-25T17:27:28.185288",
   "stats": {
-    "zhkh": 2,
-    "mchs": 3,
+    "zhkh": 3,
+    "mchs": 2,
     "works": 1,
     "events": 1,
     "news": 113,
     "total": 120
   },
   "items": [
+    {
+      "id": "4c1385bfb4bb",
+      "title": "Жителям Дудинки компенсируют счета за свет и ЖКУ после коммунальной аварии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224327",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "25.12 17:26",
+      "parsed_at": "2026-12-25T17:26:59.870201"
+    },
+    {
+      "id": "561b033c611f",
+      "title": "Где искать покупателей премиальной и элитной недвижимости",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208859",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 17:26",
+      "parsed_at": "2026-12-25T17:26:59.870189"
+    },
+    {
+      "id": "01eb2cddf234",
+      "title": "Глава думского комитета по ИИ объяснил значимость суверенных моделей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224324",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 17:26",
+      "parsed_at": "2026-12-25T17:26:59.870175"
+    },
+    {
+      "id": "e760999adcc9",
+      "title": "Сойжин Жамбалова поставила в Театре наций спектакль «Казнь»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224322",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 17:26",
+      "parsed_at": "2026-12-25T17:26:59.870160"
+    },
+    {
+      "id": "2e736917ec3e",
+      "title": "Севастопольского подрядчика обвинили в хищении 1,3 млрд рублей из бюджета",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224336",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 17:26",
+      "parsed_at": "2026-12-25T17:26:59.870145"
+    },
+    {
+      "id": "b1977e89028a",
+      "title": "На сколько и почему в России вырос оборот бумажных денег",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224343",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 17:26",
+      "parsed_at": "2026-12-25T17:26:59.870128"
+    },
+    {
+      "id": "c8d481639f6d",
+      "title": "Мишустин назвал 2026 год непростым для России из-за санкций",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224295",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 17:26",
+      "parsed_at": "2026-12-25T17:26:59.870105"
+    },
     {
       "id": "dfff41998990",
       "title": "Различия сохраняются при сопоставимом числе рабочих часов",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "21.12 21:02",
       "parsed_at": "2026-12-21T21:02:48.461907"
-    },
-    {
-      "id": "4ae508618372",
-      "title": "Чемпионат Германии удивляет плотностью гонки за титул",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205204",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 21:02",
-      "parsed_at": "2026-12-21T21:02:48.461885"
-    },
-    {
-      "id": "9939139f73d8",
-      "title": "Библиотекам будут рекомендовать книги по истории и спецоперации",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205247",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 21:02",
-      "parsed_at": "2026-12-21T21:02:48.461857"
-    },
-    {
-      "id": "2bd399fd18e3",
-      "title": "Крымскому бизнесу продлили скидки на аренду",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204352",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 11:12",
-      "parsed_at": "2026-12-21T11:12:57.692841"
-    },
-    {
-      "id": "74e7bace6ca4",
-      "title": "В Госдуме предложили создать биржу данных для владельцев ЦОДов и бизнеса",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204345",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 11:12",
-      "parsed_at": "2026-12-21T11:12:57.692825"
-    },
-    {
-      "id": "f86dc2b3fbe0",
-      "title": "Пострадавшего при пожаре в ресторане Butler ребенка выписали из больницы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204379",
-      "source": "kommersant.ru",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "21.12 11:12",
-      "parsed_at": "2026-12-21T11:12:57.692812"
-    },
-    {
-      "id": "b1643a4617ae",
-      "title": "Сингапур расширит расследование в отношении Megaspeed",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204377",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 11:12",
-      "parsed_at": "2026-12-21T11:12:57.692800"
-    },
-    {
-      "id": "84a417112b55",
-      "title": "Какое наказание грозит недобросовестным таксистам",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204310",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 11:12",
-      "parsed_at": "2026-12-21T11:12:57.692786"
     }
   ]
 }
