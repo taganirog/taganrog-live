@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-25T03:29:43.344764",
+  "last_updated": "2026-12-25T09:47:15.497239",
   "stats": {
-    "zhkh": 3,
+    "zhkh": 2,
     "mchs": 3,
     "works": 1,
     "events": 1,
-    "news": 112,
+    "news": 113,
     "total": 120
   },
   "items": [
+    {
+      "id": "dfff41998990",
+      "title": "Различия сохраняются при сопоставимом числе рабочих часов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208315",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 09:46",
+      "parsed_at": "2026-12-25T09:46:45.049091"
+    },
+    {
+      "id": "ce5c40d2edd6",
+      "title": "Трамп отверг предположение о причастности России ко взрыву на заводе в Сербии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208690",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 09:46",
+      "parsed_at": "2026-12-25T09:46:45.049076"
+    },
+    {
+      "id": "146992198e9b",
+      "title": "Компании, учитывающие климатические риски, чаще сокращают удельные выбросы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208206",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 09:46",
+      "parsed_at": "2026-12-25T09:46:45.049059"
+    },
+    {
+      "id": "b97d2f2e95b7",
+      "title": "Совладелец холдинга «Инвитро» Роман Мирончик о том, как меняется рынок диагностики",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208289",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 09:46",
+      "parsed_at": "2026-12-25T09:46:45.049043"
+    },
+    {
+      "id": "7d1511393671",
+      "title": "Мосбиржа начала дискретный аукцион по акциям «Евротранса» из-за снижения цены",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208714",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 09:46",
+      "parsed_at": "2026-12-25T09:46:45.049027"
+    },
+    {
+      "id": "4e36b545ca4a",
+      "title": "Губернатор пообещал, что жалобы жителей Дудинки не останутся без внимания",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208718",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 09:46",
+      "parsed_at": "2026-12-25T09:46:45.049009"
+    },
+    {
+      "id": "31890e31fb9c",
+      "title": "Зачем дизайн-студия выпустила бесплатный шрифт и что получила взамен",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9207500",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 09:46",
+      "parsed_at": "2026-12-25T09:46:45.048981"
+    },
+    {
+      "id": "2f957a2a3529",
+      "title": "Повышение финансовой грамотности населения",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#64f7c422ec0d",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "25.12 09:46",
+      "parsed_at": "2026-12-25T09:46:43.570835"
+    },
     {
       "id": "89045c90e8c3",
       "title": "Русская промышленная компания выкупила «Донуголь» у Ахмета Паланкоева",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "21.12 11:12",
       "parsed_at": "2026-12-21T11:12:57.692786"
-    },
-    {
-      "id": "8767d9db79b6",
-      "title": "Воробьев анонсировал открытие новой станции метро в Подмосковье в 2027 году",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204397",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 11:12",
-      "parsed_at": "2026-12-21T11:12:57.692762"
-    },
-    {
-      "id": "b7e3261a4ec0",
-      "title": "Премьер Ливана предложил провести референдум о разоружении «Хезболлы»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204149",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 04:45",
-      "parsed_at": "2026-12-21T04:45:02.726312"
-    },
-    {
-      "id": "8a04d9461458",
-      "title": "При взрыве завода под Белградом были разрушены почти 200 домов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204150",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "21.12 04:45",
-      "parsed_at": "2026-12-21T04:45:02.726302"
-    },
-    {
-      "id": "723e6792d424",
-      "title": "Хуситы атаковали порт Джизан в Саудовской Аравии",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204152",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 04:45",
-      "parsed_at": "2026-12-21T04:45:02.726293"
-    },
-    {
-      "id": "54134e3035d7",
-      "title": "Против главы Кембриджа выдвинули новые обвинения в домогательствах",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204154",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 04:45",
-      "parsed_at": "2026-12-21T04:45:02.726283"
-    },
-    {
-      "id": "0399c573a716",
-      "title": "Bild нашла родственников Трампа среди членов НСДАП",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204153",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 04:45",
-      "parsed_at": "2026-12-21T04:45:02.726271"
-    },
-    {
-      "id": "631e3587376b",
-      "title": "Минздрав Армении сообщил о состоянии госпитализированного экс-президента Кочаряна",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204156",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 04:45",
-      "parsed_at": "2026-12-21T04:45:02.726259"
-    },
-    {
-      "id": "1f85b7820794",
-      "title": "Израиль дал «Хамасу» три месяца на разоружение",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9204155",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "21.12 04:45",
-      "parsed_at": "2026-12-21T04:45:02.726238"
     }
   ]
 }
