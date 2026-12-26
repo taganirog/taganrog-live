@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T07:01:05.622419",
+  "last_updated": "2026-12-26T14:11:08.276584",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
@@ -9,6 +9,72 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "44472bcbf621",
+      "title": "Соблюдают ли на Мальдивах запрет на празднование Рождества",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224948",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 14:10",
+      "parsed_at": "2026-12-26T14:10:39.471527"
+    },
+    {
+      "id": "fc300c100e51",
+      "title": "Россия предложила США взаимно снять ограничения на авиасообщение",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224954",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 14:10",
+      "parsed_at": "2026-12-26T14:10:39.471515"
+    },
+    {
+      "id": "cc354ac0b01a",
+      "title": "Задержан теневой финансист Сергей Магин",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224944",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 14:10",
+      "parsed_at": "2026-12-26T14:10:39.471502"
+    },
+    {
+      "id": "bfe6ca8e8d3f",
+      "title": "Telegraph узнала о планах Британии поднять золото с затонувшего корабля",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224963",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 14:10",
+      "parsed_at": "2026-12-26T14:10:39.471483"
+    },
+    {
+      "id": "867265d43f23",
+      "title": "Космические войска запустили с Плесецка ракету «Союз-2.1б»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224962",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 14:10",
+      "parsed_at": "2026-12-26T14:10:39.471471"
+    },
+    {
+      "id": "7fd0d309db05",
+      "title": "115 лет назад родилась Луиз Буржуа",
+      "desc": "",
+      "url": "https://www.myweekend.ru/doc/9206303",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 14:10",
+      "parsed_at": "2026-12-26T14:10:39.471451"
+    },
     {
       "id": "3ff1371baa36",
       "title": "Аракчи: Иран сейчас не ведет серьезные переговоры с США",
@@ -1262,72 +1328,6 @@
       "is_urgent": false,
       "published_at": "22.12 23:55",
       "parsed_at": "2026-12-22T23:55:52.216946"
-    },
-    {
-      "id": "18ffd3a34ba1",
-      "title": "Росавиация сообщила о серьезном инциденте с частным самолетом под Екатеринбургом",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206457",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 23:55",
-      "parsed_at": "2026-12-22T23:55:52.216928"
-    },
-    {
-      "id": "f3a90b76b160",
-      "title": "Суд подтвердил приговор экс-главе RFEF Рубиалесу за поцелуй футболистки Эрмосо",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206174",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 18:10",
-      "parsed_at": "2026-12-22T18:10:47.478163"
-    },
-    {
-      "id": "e6b64c70eb54",
-      "title": "Экс-вратарь сборной России Джанаев выиграл финал года Bandeja Amateur League",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206177",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 18:10",
-      "parsed_at": "2026-12-22T18:10:47.478147"
-    },
-    {
-      "id": "bf855704ac4d",
-      "title": "Путин оценил объем торговли в ЕАЭС более чем в $100 млрд в 2026 году",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206165",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 18:10",
-      "parsed_at": "2026-12-22T18:10:47.478131"
-    },
-    {
-      "id": "de7bf68b4d58",
-      "title": "Ретроспектива Игоря Вулоха открылась в Stella Art Foundation",
-      "desc": "",
-      "url": "https://www.myweekend.ru/doc/9206089",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 18:10",
-      "parsed_at": "2026-12-22T18:10:47.478114"
-    },
-    {
-      "id": "10bdd0a711d3",
-      "title": "Каллас объяснила свое отстранение от переговоров по Украине",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206147",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 18:10",
-      "parsed_at": "2026-12-22T18:10:47.478098"
     }
   ]
 }
