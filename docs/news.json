@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T02:47:37.451053",
+  "last_updated": "2026-12-26T07:01:05.622419",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "3ff1371baa36",
+      "title": "Аракчи: Иран сейчас не ведет серьезные переговоры с США",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224835",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 07:00",
+      "parsed_at": "2026-12-26T07:00:32.781102"
+    },
+    {
+      "id": "7d80b86cfb38",
+      "title": "Француженка потребовала от банков €74 млн за дореволюционные российские займы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224839",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 07:00",
+      "parsed_at": "2026-12-26T07:00:32.781092"
+    },
+    {
+      "id": "7bbc0dea5b3b",
+      "title": "С криптобиржи Coinbase вывели более $80 млн из-за уязвимости",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224840",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 07:00",
+      "parsed_at": "2026-12-26T07:00:32.781080"
+    },
+    {
+      "id": "ce83b19b381c",
+      "title": "Reuters: китайские синтетические алмазы обрушили мировой рынок бриллиантов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224841",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 07:00",
+      "parsed_at": "2026-12-26T07:00:32.781063"
+    },
+    {
+      "id": "3b93384e69d2",
+      "title": "26 декабря 40 лет актеру Киту Харингтону",
+      "desc": "",
+      "url": "https://www.myweekend.ru/doc/9208423",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 07:00",
+      "parsed_at": "2026-12-26T07:00:32.781051"
+    },
+    {
+      "id": "ad85c1c65b7b",
+      "title": "К работам по ликвидации ЧС в Дудинке привлекли более 440 человек",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224844",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 07:00",
+      "parsed_at": "2026-12-26T07:00:32.781040"
+    },
+    {
+      "id": "dce98576e8f7",
+      "title": "Над Ростовской областью сбили около 50 БПЛА за ночь",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224847",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 07:00",
+      "parsed_at": "2026-12-26T07:00:32.781018"
+    },
     {
       "id": "d35f66435ec7",
       "title": "Хельсинки заявил об отсутствии у России намерений ударить ракетой по Финляндии",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "22.12 18:10",
       "parsed_at": "2026-12-22T18:10:47.478098"
-    },
-    {
-      "id": "831a07c5c645",
-      "title": "Выгоден ли такой формат для игроков рынка",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206149",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 18:10",
-      "parsed_at": "2026-12-22T18:10:47.478080"
-    },
-    {
-      "id": "9aa83b0395a1",
-      "title": "Компании активнее внедряют новые решения, учитывая предложения сотрудников",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206110",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 18:10",
-      "parsed_at": "2026-12-22T18:10:47.478055"
-    },
-    {
-      "id": "4c971352532f",
-      "title": "«Ростех» завершил сертификацию отечественной системы управления SJ-100",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205447",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 10:13",
-      "parsed_at": "2026-12-22T10:13:07.847839"
-    },
-    {
-      "id": "5baf25dff51a",
-      "title": "Дмитрий Дризе — о «топонимической» проблеме",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205452",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 10:13",
-      "parsed_at": "2026-12-22T10:13:07.847823"
-    },
-    {
-      "id": "47dfd88477d6",
-      "title": "Разрыв цен на квартиры в регионах и их столицах за год вырос с 46% до 54%",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205272",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 10:13",
-      "parsed_at": "2026-12-22T10:13:07.847807"
-    },
-    {
-      "id": "8c74a9e3f62f",
-      "title": "«Заказчики все чаще ориентируются на стоимость всего жизненного цикла лифта»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9190834",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 10:13",
-      "parsed_at": "2026-12-22T10:13:07.847790"
-    },
-    {
-      "id": "7ce6e250fd23",
-      "title": "«Солар»: с помощью Hexway ASOC ИИ-агенты помогут снизить нагрузку на AppSec-команду",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9205053",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 10:13",
-      "parsed_at": "2026-12-22T10:13:07.847772"
     }
   ]
 }
