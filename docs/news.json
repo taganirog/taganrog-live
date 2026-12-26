@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-26T14:11:08.276584",
+  "last_updated": "2026-12-26T19:55:55.743045",
   "stats": {
-    "zhkh": 3,
+    "zhkh": 4,
     "mchs": 2,
     "works": 1,
     "events": 0,
-    "news": 114,
+    "news": 113,
     "total": 120
   },
   "items": [
+    {
+      "id": "f7558553dc6e",
+      "title": "Мизулина предупредила о проверках полиции из-за мема о «расстреле» россиян",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225025",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 19:55",
+      "parsed_at": "2026-12-26T19:55:26.925785"
+    },
+    {
+      "id": "ca564785bc18",
+      "title": "Посол РФ заявил о приближении Нидерландов к статусу стороны конфликта на Украине",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225031",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 19:55",
+      "parsed_at": "2026-12-26T19:55:26.925768"
+    },
+    {
+      "id": "77d7c19ea61e",
+      "title": "В Эр-Рияде две женщины погибли при атаке хуситов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225029",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 19:55",
+      "parsed_at": "2026-12-26T19:55:26.925754"
+    },
+    {
+      "id": "90aa1ffea72d",
+      "title": "Volga K50 назвали «лучшим кроссовером для путешествий»",
+      "desc": "",
+      "url": "https://www.autopilot.ru/doc/9225032",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 19:55",
+      "parsed_at": "2026-12-26T19:55:26.925742"
+    },
+    {
+      "id": "65228ccec2dc",
+      "title": "Южная Корея начала разработку собственных атомных подлодок",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225033",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 19:55",
+      "parsed_at": "2026-12-26T19:55:26.925729"
+    },
+    {
+      "id": "3d67a1d7dc12",
+      "title": "В Дудинке после коммунальной аварии вернули тепло в социальные учреждения",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225034",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "26.12 19:55",
+      "parsed_at": "2026-12-26T19:55:26.925715"
+    },
+    {
+      "id": "c7b9cfd2b4ab",
+      "title": "В Казахстане опровергли передачу MERS-CoV в Китай через верблюдов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225037",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 19:55",
+      "parsed_at": "2026-12-26T19:55:26.925696"
+    },
     {
       "id": "44472bcbf621",
       "title": "Соблюдают ли на Мальдивах запрет на празднование Рождества",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "23.12 03:56",
       "parsed_at": "2026-12-23T03:56:57.306457"
-    },
-    {
-      "id": "1aad99699f44",
-      "title": "NYT: США планируют возможные удары по Кубе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206486",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 03:56",
-      "parsed_at": "2026-12-23T03:56:57.306435"
-    },
-    {
-      "id": "c9fe52633dbf",
-      "title": "Трамп заявил о попытках Нетаньяху саботировать работу правительства Израиля",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206375",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 23:55",
-      "parsed_at": "2026-12-22T23:55:52.216994"
-    },
-    {
-      "id": "3e68252baf81",
-      "title": "Отель Bvlgari в итальянской столице и его полихроматические техники",
-      "desc": "",
-      "url": "https://www.myweekend.ru/doc/9206152",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 23:55",
-      "parsed_at": "2026-12-22T23:55:52.216985"
-    },
-    {
-      "id": "591fad0e075d",
-      "title": "Хуситы сообщили о гибели 19 человек при ударе по столице Йемена",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206377",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 23:55",
-      "parsed_at": "2026-12-22T23:55:52.216976"
-    },
-    {
-      "id": "0394664479df",
-      "title": "Советница Залужного опровергла информацию о подаче иска к Дурову",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206379",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 23:55",
-      "parsed_at": "2026-12-22T23:55:52.216967"
-    },
-    {
-      "id": "8a0efb27dc39",
-      "title": "Минобороны Италии отвергло данные о поставках истребителей Eurofighter Украине",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206378",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 23:55",
-      "parsed_at": "2026-12-22T23:55:52.216957"
-    },
-    {
-      "id": "5f1a85adafe5",
-      "title": "Вблизи Москвы сбиты еще пять беспилотников",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206455",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "22.12 23:55",
-      "parsed_at": "2026-12-22T23:55:52.216946"
     }
   ]
 }
