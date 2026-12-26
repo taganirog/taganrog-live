@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T19:55:55.743045",
+  "last_updated": "2026-12-26T23:36:24.108712",
   "stats": {
     "zhkh": 4,
     "mchs": 2,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "4e13a17fb734",
+      "title": "Минобороны отчиталось об уничтожении 172 БПЛА над регионами за день",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225039",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 23:35",
+      "parsed_at": "2026-12-26T23:35:55.300188"
+    },
+    {
+      "id": "d6706b3f77ff",
+      "title": "Ирак перевел армию в режим повышенной готовности из-за угроз проиранской группировки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225041",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 23:35",
+      "parsed_at": "2026-12-26T23:35:55.300175"
+    },
+    {
+      "id": "732dfe4a7df0",
+      "title": "МИД Судана назвал атаку мятежников с территории Эфиопии объявлением войны",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225042",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 23:35",
+      "parsed_at": "2026-12-26T23:35:55.300165"
+    },
+    {
+      "id": "ed03619b3df9",
+      "title": "В Петербурге задержали троих подростков по делу об убийстве мужчины битами",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225043",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 23:35",
+      "parsed_at": "2026-12-26T23:35:55.300155"
+    },
+    {
+      "id": "3f5b05893ad8",
+      "title": "При атаке беспилотника на автобус в Запорожской области погибли три человека",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225044",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 23:35",
+      "parsed_at": "2026-12-26T23:35:55.300144"
+    },
+    {
+      "id": "7861da887b82",
+      "title": "Котюков заявил о недостоверных отчетах УК по подаче тепла в Дудинке",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225046",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 23:35",
+      "parsed_at": "2026-12-26T23:35:55.300133"
+    },
+    {
+      "id": "226b25ff64ca",
+      "title": "Новое приложение «VK Видео» в App Store удалили меньше чем за сутки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225047",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "26.12 23:35",
+      "parsed_at": "2026-12-26T23:35:55.300116"
+    },
     {
       "id": "f7558553dc6e",
       "title": "Мизулина предупредила о проверках полиции из-за мема о «расстреле» россиян",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "23.12 09:52",
       "parsed_at": "2026-12-23T09:52:56.648607"
-    },
-    {
-      "id": "3383fdb8dfc3",
-      "title": "Лабораторные испытания не гарантируют надежности оборудования на производстве",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206107",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 09:52",
-      "parsed_at": "2026-12-23T09:52:56.648584"
-    },
-    {
-      "id": "f25aabaa27b1",
-      "title": "Игорь Краснов анонсировал новые форматы работы судей",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206333",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 03:56",
-      "parsed_at": "2026-12-23T03:56:57.306523"
-    },
-    {
-      "id": "66a4125963bd",
-      "title": "По делу о взрыве в порту Бейрута обвинили более 50 человек",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206478",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 03:56",
-      "parsed_at": "2026-12-23T03:56:57.306511"
-    },
-    {
-      "id": "919e2617a851",
-      "title": "Россия пригрозила ответить на возможные провокации против Приднестровья",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206481",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 03:56",
-      "parsed_at": "2026-12-23T03:56:57.306498"
-    },
-    {
-      "id": "5da0b46c5d46",
-      "title": "Трамп обсудит с премьером Израиля прекращение американской военной помощи",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206485",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 03:56",
-      "parsed_at": "2026-12-23T03:56:57.306486"
-    },
-    {
-      "id": "ba2cb11648a8",
-      "title": "Число сбитых вблизи Москвы БПЛА достигло 27",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206490",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 03:56",
-      "parsed_at": "2026-12-23T03:56:57.306472"
-    },
-    {
-      "id": "9cc8e463193c",
-      "title": "Умер лауреат Пулитцеровской премии Уильям Кеннеди",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206489",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 03:56",
-      "parsed_at": "2026-12-23T03:56:57.306457"
     }
   ]
 }
