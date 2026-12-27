@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T16:46:49.109581",
+  "last_updated": "2026-12-27T21:40:23.748356",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
@@ -9,6 +9,94 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "6fdd2e7afcce",
+      "title": "ЦСКА в гостях крупно обыграл УНИКС",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225224",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 21:39",
+      "parsed_at": "2026-12-27T21:39:51.447307"
+    },
+    {
+      "id": "7951b0e5fe80",
+      "title": "Путин выразил соболезнования семье Татьяны Тарасовой",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225228",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 21:39",
+      "parsed_at": "2026-12-27T21:39:51.447285"
+    },
+    {
+      "id": "0e89c28b75c3",
+      "title": "МВД Латвии предложило запретить детям двойное гражданство с Россией и Белоруссией",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225232",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 21:39",
+      "parsed_at": "2026-12-27T21:39:51.447268"
+    },
+    {
+      "id": "dd6df4ee3186",
+      "title": "Песков назвал шутку о «расстреле с 1 января» проявлением самоиронии россиян",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225235",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 21:39",
+      "parsed_at": "2026-12-27T21:39:51.447251"
+    },
+    {
+      "id": "a17f6c2a3ace",
+      "title": "Умерла Татьяна Тарасова",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225227",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 21:39",
+      "parsed_at": "2026-12-27T21:39:51.447233"
+    },
+    {
+      "id": "b3b393ae106a",
+      "title": "Трамп запретит мигрантам из Сомали выводить американские пособия из страны",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225282",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 21:39",
+      "parsed_at": "2026-12-27T21:39:51.447214"
+    },
+    {
+      "id": "d0a47796ea9c",
+      "title": "РКН не увидел нарушений в сцене о депортации крымских татар в сериале «Сталин»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225283",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 21:39",
+      "parsed_at": "2026-12-27T21:39:51.447187"
+    },
+    {
+      "id": "71ba29294f6c",
+      "title": "Транспорт в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 21:39",
+      "parsed_at": "2026-12-27T21:39:47.322086"
+    },
     {
       "id": "1e7b00bfce3d",
       "title": "Минцифры получило доступ к закрытым данным ФНС о налогоплательщиках",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "24.12 09:56",
       "parsed_at": "2026-12-24T09:56:26.205757"
-    },
-    {
-      "id": "5d967834193d",
-      "title": "Власти Ростова-на-Дону ввели режим ЧС в Первомайском районе после атаки БПЛА",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207668",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 09:56",
-      "parsed_at": "2026-12-24T09:56:26.205737"
-    },
-    {
-      "id": "09e6262115a1",
-      "title": "Аналитики BIS проанализировали причины роста выпуска облигаций в китайской валюте",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207318",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 03:35",
-      "parsed_at": "2026-12-24T03:35:32.777158"
-    },
-    {
-      "id": "3ef341edecf1",
-      "title": "Мониторинг мировой экономики",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207331",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 03:35",
-      "parsed_at": "2026-12-24T03:35:32.777140"
-    },
-    {
-      "id": "b6d1ac554211",
-      "title": "Внешнеторговые барьеры меняют влияние сырьевых доходов и курса рубля на инфляцию",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207344",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 03:35",
-      "parsed_at": "2026-12-24T03:35:32.777123"
-    },
-    {
-      "id": "bd4f58a85594",
-      "title": "Фабрика «Мария» договорилась об отсрочке платежей со Сбербанком",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207405",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 03:35",
-      "parsed_at": "2026-12-24T03:35:32.777106"
-    },
-    {
-      "id": "5c44bc201099",
-      "title": "The Economist назвал Майкла Делла лучшим гендиректором 2026 года",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207529",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 03:35",
-      "parsed_at": "2026-12-24T03:35:32.777087"
-    },
-    {
-      "id": "fea67658bcf9",
-      "title": "В Германии осужденный активист АдГ возглавил бюро регионального Минюста",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207531",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 03:35",
-      "parsed_at": "2026-12-24T03:35:32.777067"
-    },
-    {
-      "id": "b3af4fe1ca39",
-      "title": "Трамп назвал рождественское перемирие России и Украины важным шагом к миру",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207534",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 03:35",
-      "parsed_at": "2026-12-24T03:35:32.777039"
     }
   ]
 }
