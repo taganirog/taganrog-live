@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T23:36:24.108712",
+  "last_updated": "2026-12-27T03:17:04.285482",
   "stats": {
     "zhkh": 4,
     "mchs": 2,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "5d31757d0a04",
+      "title": "Путин призвал спасателей работать на упреждение после аварии в Дудинке",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225049",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 03:16",
+      "parsed_at": "2026-12-27T03:16:35.402009"
+    },
+    {
+      "id": "a8c3677993ea",
+      "title": "Московские аэропорты приостанавливали работу",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225050",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 03:16",
+      "parsed_at": "2026-12-27T03:16:35.401992"
+    },
+    {
+      "id": "1589a9b29177",
+      "title": "Власти Польши заявили о падении российского беспилотника на территории страны",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225051",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 03:16",
+      "parsed_at": "2026-12-27T03:16:35.401977"
+    },
+    {
+      "id": "816ad97c3a35",
+      "title": "При беспорядках в Тель-Авиве пострадали как минимум 67 человек",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225052",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 03:16",
+      "parsed_at": "2026-12-27T03:16:35.401961"
+    },
+    {
+      "id": "bdefb3d8300a",
+      "title": "В МИД РФ рассказали о попытках Украины ограничить права России в МАГАТЭ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225053",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 03:16",
+      "parsed_at": "2026-12-27T03:16:35.401944"
+    },
+    {
+      "id": "e2f319c2bce4",
+      "title": "Какие задачи индустрии благотворительности предстоит решать в 2027 год",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224416",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 03:16",
+      "parsed_at": "2026-12-27T03:16:35.401925"
+    },
+    {
+      "id": "a62c99eaf9d9",
+      "title": "Польские истребители сопроводили российский Ил-20 над Балтийским морем",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225054",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 03:16",
+      "parsed_at": "2026-12-27T03:16:35.401899"
+    },
     {
       "id": "4e13a17fb734",
       "title": "Минобороны отчиталось об уничтожении 172 БПЛА над регионами за день",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "23.12 17:33",
       "parsed_at": "2026-12-23T17:33:30.718777"
-    },
-    {
-      "id": "2d71a0793792",
-      "title": "Сотрудники, испытывающие трудности при выполнении работы, чаще падают",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207143",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 17:33",
-      "parsed_at": "2026-12-23T17:33:30.718748"
-    },
-    {
-      "id": "5fbd7f536fb6",
-      "title": "В Таиланде задержали россиянина по подозрению в хранении кокаина",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206620",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 09:52",
-      "parsed_at": "2026-12-23T09:52:56.648671"
-    },
-    {
-      "id": "169ffa698ef2",
-      "title": "В Курской области мужчина погиб при взрыве беспилотника",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206635",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 09:52",
-      "parsed_at": "2026-12-23T09:52:56.648656"
-    },
-    {
-      "id": "0a8c0bef94cd",
-      "title": "США сообщили об ударе по судну предполагаемых наркоторговцев в Карибском море",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206639",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 09:52",
-      "parsed_at": "2026-12-23T09:52:56.648645"
-    },
-    {
-      "id": "83367234e52d",
-      "title": "Вучич предположил, что власти Сербии задержат его вслед за другими чиновниками",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206643",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 09:52",
-      "parsed_at": "2026-12-23T09:52:56.648633"
-    },
-    {
-      "id": "c16c7fa646c2",
-      "title": "Дмитрий Дризе — о политических перспективах Валерия Залужного",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206638",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 09:52",
-      "parsed_at": "2026-12-23T09:52:56.648621"
-    },
-    {
-      "id": "e67af3acee25",
-      "title": "На севере Москвы молодой человек ранил девушку и убил ножом ее бабушку",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206650",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 09:52",
-      "parsed_at": "2026-12-23T09:52:56.648607"
     }
   ]
 }
