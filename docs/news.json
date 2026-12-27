@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-27T21:40:23.748356",
+  "last_updated": "2026-12-28T01:44:39.967260",
   "stats": {
     "zhkh": 3,
-    "mchs": 2,
+    "mchs": 1,
     "works": 1,
     "events": 0,
-    "news": 114,
+    "news": 115,
     "total": 120
   },
   "items": [
+    {
+      "id": "7fc430874cce",
+      "title": "Поздравление от министра внутренних дел РФ Владимира Колокольцева",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208367",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 01:44",
+      "parsed_at": "2026-12-28T01:44:11.589535"
+    },
+    {
+      "id": "2609a81ade70",
+      "title": "Борьба с VPN в России вышла на новый уровень",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208451",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 01:44",
+      "parsed_at": "2026-12-28T01:44:11.589524"
+    },
+    {
+      "id": "368b468a4c6a",
+      "title": "В России создают Объединенную микроэлектронную компанию",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208452",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 01:44",
+      "parsed_at": "2026-12-28T01:44:11.589514"
+    },
+    {
+      "id": "6e0a832aab2e",
+      "title": "Средний балл поступивших на платные места увеличился благодаря госрегулированию",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9208493",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 01:44",
+      "parsed_at": "2026-12-28T01:44:11.589504"
+    },
+    {
+      "id": "bd2413874329",
+      "title": "РНПК в аварийном порядке увеличила тарифы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224191",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 01:44",
+      "parsed_at": "2026-12-28T01:44:11.589492"
+    },
+    {
+      "id": "6062bbaad8cd",
+      "title": "Поздравление от полпреда президента в СКФО Юрия Чайки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224481",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 01:44",
+      "parsed_at": "2026-12-28T01:44:11.589481"
+    },
+    {
+      "id": "61fa4ee02074",
+      "title": "Сторонников экс-премьера Бангладеш заподозрили в нападениях на полицию по всей стране",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225320",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 01:44",
+      "parsed_at": "2026-12-28T01:44:11.589461"
+    },
     {
       "id": "6fdd2e7afcce",
       "title": "ЦСКА в гостях крупно обыграл УНИКС",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "24.12 17:36",
       "parsed_at": "2026-12-24T17:36:24.628150"
-    },
-    {
-      "id": "30e0fde45105",
-      "title": "Погода в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "24.12 17:36",
-      "parsed_at": "2026-12-24T17:36:18.038140"
-    },
-    {
-      "id": "92b01b22ce3c",
-      "title": "В Брянской области при атаке БПЛА погиб мужчина",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207629",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 09:56",
-      "parsed_at": "2026-12-24T09:56:26.205822"
-    },
-    {
-      "id": "fbeb70e5a2ab",
-      "title": "Структуры главы LVMH предложили выкупить акции Christian Dior",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207623",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 09:56",
-      "parsed_at": "2026-12-24T09:56:26.205810"
-    },
-    {
-      "id": "891610cb34bd",
-      "title": "Правительство продлило мораторий на экспортные пошлины на зерно",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207638",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 09:56",
-      "parsed_at": "2026-12-24T09:56:26.205798"
-    },
-    {
-      "id": "bcc127a15273",
-      "title": "Диме Билану исполняется 45 лет",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9168199",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 09:56",
-      "parsed_at": "2026-12-24T09:56:26.205785"
-    },
-    {
-      "id": "92843562db3b",
-      "title": "В Минприроды спрогнозировали воспроизводство запасов нефти на 100% в конце года",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207634",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 09:56",
-      "parsed_at": "2026-12-24T09:56:26.205773"
-    },
-    {
-      "id": "e00a2cfd81d8",
-      "title": "Дмитрий Дризе — о планах Дональда Трампа",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207641",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 09:56",
-      "parsed_at": "2026-12-24T09:56:26.205757"
     }
   ]
 }
