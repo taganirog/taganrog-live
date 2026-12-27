@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-27T09:13:43.982241",
+  "last_updated": "2026-12-27T16:46:49.109581",
   "stats": {
-    "zhkh": 4,
-    "mchs": 1,
+    "zhkh": 3,
+    "mchs": 2,
     "works": 1,
     "events": 0,
     "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "1e7b00bfce3d",
+      "title": "Минцифры получило доступ к закрытым данным ФНС о налогоплательщиках",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225180",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 16:46",
+      "parsed_at": "2026-12-27T16:46:20.488105"
+    },
+    {
+      "id": "b28b7543908f",
+      "title": "Канцлер Австрии призвал готовиться к возможной войне ЕС с Россией",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225186",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 16:46",
+      "parsed_at": "2026-12-27T16:46:20.488088"
+    },
+    {
+      "id": "af97679ed592",
+      "title": "Как введение «утильсбора на смартфоны» изменит рынок электроники",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225185",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 16:46",
+      "parsed_at": "2026-12-27T16:46:20.488071"
+    },
+    {
+      "id": "a9b598e12f2a",
+      "title": "Губернатор Брянской области рассказал о последствиях ракетного удара по Карачеву",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225193",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 16:46",
+      "parsed_at": "2026-12-27T16:46:20.488054"
+    },
+    {
+      "id": "b97ac484261a",
+      "title": "Израиль уничтожил крупного военачальника «Хезболлы» — оценки СМИ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225181",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 16:46",
+      "parsed_at": "2026-12-27T16:46:20.488034"
+    },
+    {
+      "id": "dabdfeb353d2",
+      "title": "Врио губернатора Мурманской области Машкауцана представят в регионе 28 декабря",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225182",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 16:46",
+      "parsed_at": "2026-12-27T16:46:20.488014"
+    },
+    {
+      "id": "62f226f01e6c",
+      "title": "Достижения Татьяны Тарасовой",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225183",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 16:46",
+      "parsed_at": "2026-12-27T16:46:20.487983"
+    },
+    {
+      "id": "5ebc7cabc5ee",
+      "title": "Погода в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/pogoda-v-taganroge",
+      "source": "mytaganrog.com",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "27.12 16:46",
+      "parsed_at": "2026-12-27T16:46:16.612856"
+    },
     {
       "id": "e78d063239fa",
       "title": "Правительство РФ разрешило «Промомеду» выпускать аналог «Оземпика»",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "24.12 03:35",
       "parsed_at": "2026-12-24T03:35:32.777039"
-    },
-    {
-      "id": "71ba29294f6c",
-      "title": "Транспорт в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 03:35",
-      "parsed_at": "2026-12-24T03:35:28.023999"
-    },
-    {
-      "id": "a1e2e8180e2a",
-      "title": "Путин встретился с представителями бизнеса",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207492",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 23:21",
-      "parsed_at": "2026-12-23T23:21:12.608168"
-    },
-    {
-      "id": "c21adc20c23e",
-      "title": "В ООН выразили обеспокоенность из-за ужесточения риторики США в адрес Кубы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207489",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 23:21",
-      "parsed_at": "2026-12-23T23:21:12.608159"
-    },
-    {
-      "id": "4ccc7cecde95",
-      "title": "Бывшему главе Центробанка Сербии Шошкичу поручили сформировать правительство",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207490",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 23:21",
-      "parsed_at": "2026-12-23T23:21:12.608148"
-    },
-    {
-      "id": "affa54a09f69",
-      "title": "ВСУ атаковали Ростов-на-Дону и Аксай",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207497",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 23:21",
-      "parsed_at": "2026-12-23T23:21:12.608137"
-    },
-    {
-      "id": "815c0f8e3734",
-      "title": "Никитина назначили главой правкомиссии по беспилотным авиационным системам",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207493",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 23:21",
-      "parsed_at": "2026-12-23T23:21:12.608126"
-    },
-    {
-      "id": "81d7be50523e",
-      "title": "Число погибших при сходе оползня в Перу возросло до 54 человек",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207498",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 23:21",
-      "parsed_at": "2026-12-23T23:21:12.608113"
-    },
-    {
-      "id": "611b9ad96856",
-      "title": "Мирзиеев уволил главу «Узбекнефтегаза» за недостаточную подготовку к зиме",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207495",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "23.12 23:21",
-      "parsed_at": "2026-12-23T23:21:12.608095"
     }
   ]
 }
