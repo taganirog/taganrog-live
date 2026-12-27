@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-27T03:17:04.285482",
+  "last_updated": "2026-12-27T09:13:43.982241",
   "stats": {
     "zhkh": 4,
-    "mchs": 2,
+    "mchs": 1,
     "works": 1,
     "events": 0,
-    "news": 113,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "e78d063239fa",
+      "title": "Правительство РФ разрешило «Промомеду» выпускать аналог «Оземпика»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225069",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 09:13",
+      "parsed_at": "2026-12-27T09:13:15.341749"
+    },
+    {
+      "id": "bf7d37cebe15",
+      "title": "Чемезов: авиакомпании уже скоро получат импортозамещенные МС-21 и SJ-100",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225070",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 09:13",
+      "parsed_at": "2026-12-27T09:13:15.341734"
+    },
+    {
+      "id": "52bd5c77f977",
+      "title": "При ударах БПЛА по Новороссийску загорелась крыша детского сада",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225072",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 09:13",
+      "parsed_at": "2026-12-27T09:13:15.341718"
+    },
+    {
+      "id": "22c1fa4bef9a",
+      "title": "Росавиация отменила ограничения в аэропорту Перми",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225074",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 09:13",
+      "parsed_at": "2026-12-27T09:13:15.341702"
+    },
+    {
+      "id": "b27a7b7ac798",
+      "title": "С начала суток воздушная тревога затронула 15 регионов России",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225075",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 09:13",
+      "parsed_at": "2026-12-27T09:13:15.341687"
+    },
+    {
+      "id": "44d87c5c2bde",
+      "title": "Россиян предупредили об опасности виртуальных поздравлений от Деда Мороза",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225076",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 09:13",
+      "parsed_at": "2026-12-27T09:13:15.341669"
+    },
+    {
+      "id": "47fbf02bdbe0",
+      "title": "Минобороны отчиталось об ударах по заводу «Супер» и сухогрузу в Черном море",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225077",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "27.12 09:13",
+      "parsed_at": "2026-12-27T09:13:15.341638"
+    },
     {
       "id": "5d31757d0a04",
       "title": "Путин призвал спасателей работать на упреждение после аварии в Дудинке",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "23.12 23:21",
       "parsed_at": "2026-12-23T23:21:12.608095"
-    },
-    {
-      "id": "5ebc7cabc5ee",
-      "title": "Погода в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/pogoda-v-taganroge",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "23.12 23:21",
-      "parsed_at": "2026-12-23T23:21:08.729299"
-    },
-    {
-      "id": "e9e3092c1914",
-      "title": "В столице прошел первый за три года Российско-Арабский форум сотрудничества",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207197",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 17:33",
-      "parsed_at": "2026-12-23T17:33:30.718867"
-    },
-    {
-      "id": "c40b33606469",
-      "title": "Альфа-Банк разработал ИИ-модель для более точного понимания финансовых потребностей клиентов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207051",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 17:33",
-      "parsed_at": "2026-12-23T17:33:30.718850"
-    },
-    {
-      "id": "03ff0029cd6f",
-      "title": "Суд РФ проигнорировал иммунитет иностранного инвестора российского банка",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9206676",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 17:33",
-      "parsed_at": "2026-12-23T17:33:30.718832"
-    },
-    {
-      "id": "f91db528c68b",
-      "title": "Испания второй год подряд пропустит «Евровидение» из-за участия Израиля",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207273",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 17:33",
-      "parsed_at": "2026-12-23T17:33:30.718814"
-    },
-    {
-      "id": "8e72b8c50725",
-      "title": "В Крыму побит многолетний температурный рекорд",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207281",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 17:33",
-      "parsed_at": "2026-12-23T17:33:30.718796"
-    },
-    {
-      "id": "c2a6e108b7a2",
-      "title": "Агенты украинских спецслужб снова предстали перед судом",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207254",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "23.12 17:33",
-      "parsed_at": "2026-12-23T17:33:30.718777"
     }
   ]
 }
