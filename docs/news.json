@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-28T13:41:54.369560",
+  "last_updated": "2026-12-29T00:17:38.189536",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
-    "works": 1,
+    "works": 0,
     "events": 0,
-    "news": 114,
+    "news": 115,
     "total": 120
   },
   "items": [
+    {
+      "id": "578bc9e1b518",
+      "title": "США предъявят новые обвинения Николасу Мадуро",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226012",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 00:17",
+      "parsed_at": "2026-12-29T00:17:09.791345"
+    },
+    {
+      "id": "af444b618a0c",
+      "title": "Президент Кубы исключил нападение на США",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226015",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 00:17",
+      "parsed_at": "2026-12-29T00:17:09.791332"
+    },
+    {
+      "id": "8f0be8cec0dd",
+      "title": "TotalEnergies продолжит продавать российский СПГ после запрета на поставки в ЕС",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226017",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 00:17",
+      "parsed_at": "2026-12-29T00:17:09.791317"
+    },
+    {
+      "id": "8ee23f2c491e",
+      "title": "Путин увеличил лимит оплачиваемого больничного по уходу за детьми",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226016",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 00:17",
+      "parsed_at": "2026-12-29T00:17:09.791296"
+    },
+    {
+      "id": "f06d79506262",
+      "title": "Постпредство России при ООН подтвердило созыв экстренного заседания по Кубе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226020",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 00:17",
+      "parsed_at": "2026-12-29T00:17:09.791282"
+    },
+    {
+      "id": "a1a8e4de49e9",
+      "title": "Роналду призвал мировых лидеров остановить войны",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226023",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 00:17",
+      "parsed_at": "2026-12-29T00:17:09.791265"
+    },
+    {
+      "id": "36efe789fb59",
+      "title": "Volga приехала в Чебоксары",
+      "desc": "",
+      "url": "https://www.autopilot.ru/doc/9226022",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 00:17",
+      "parsed_at": "2026-12-29T00:17:09.791238"
+    },
+    {
+      "id": "b25acd87df3e",
+      "title": "ГлавнаяУстав предприятияО предприятии",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#1031c14edeef",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 00:17",
+      "parsed_at": "2026-12-29T00:17:08.507951"
+    },
     {
       "id": "3a34ce6fbe5b",
       "title": "Фицо заявил о потребности ЕС в контактах с Россией",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "25.12 03:29",
       "parsed_at": "2026-12-25T03:29:15.114582"
-    },
-    {
-      "id": "4a51f82e82b9",
-      "title": "Риелторы предложили пересмотреть закон об отсрочке выплат неустоек застройщиками",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208575",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 03:29",
-      "parsed_at": "2026-12-25T03:29:15.114561"
-    },
-    {
-      "id": "347bba6a4c4a",
-      "title": "«2х2» прекратит показывать «Губку Боба» с 2027 года",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208577",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 03:29",
-      "parsed_at": "2026-12-25T03:29:15.114542"
-    },
-    {
-      "id": "dbad0fcbae24",
-      "title": "Лев XIV выразил надежду на распространение «рождественского мира»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208578",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 03:29",
-      "parsed_at": "2026-12-25T03:29:15.114520"
-    },
-    {
-      "id": "815521d64390",
-      "title": "Трамп пообещал подписать закон об ограничении поставок чипов в Китай",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208579",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 03:29",
-      "parsed_at": "2026-12-25T03:29:15.114482"
-    },
-    {
-      "id": "628813efdc90",
-      "title": "АбонентамИнформация для абонентовГрафики работыРуководящие документыРаскрытие информацииПовышение финансовой грамотности",
-      "desc": "населенияКалькулятор",
-      "url": "https://tgnvoda.ru/avarii.php#734e9ce10602",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 03:29",
-      "parsed_at": "2026-12-25T03:29:14.128972"
-    },
-    {
-      "id": "7b531faa4878",
-      "title": "Баку и Ереван ускорят делимитацию границы для реализации проекта TRIPP",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208530",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 23:24",
-      "parsed_at": "2026-12-24T23:24:40.970330"
-    },
-    {
-      "id": "a13f13801745",
-      "title": "Пашинян предложил Лукашенко рассекретить их разговор с саммита ЕАЭС",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208525",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 23:24",
-      "parsed_at": "2026-12-24T23:24:40.970309"
-    },
-    {
-      "id": "38b8d6c62326",
-      "title": "В Московском зоопарке начался первый этап капремонта",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207714",
-      "source": "kommersant.ru",
-      "category": "works",
-      "is_urgent": false,
-      "published_at": "24.12 23:24",
-      "parsed_at": "2026-12-24T23:24:40.970298"
     }
   ]
 }
