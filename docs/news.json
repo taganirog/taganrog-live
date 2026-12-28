@@ -1,14 +1,102 @@
 {
-  "last_updated": "2026-12-28T05:34:40.178883",
+  "last_updated": "2026-12-28T13:41:54.369560",
   "stats": {
-    "zhkh": 2,
+    "zhkh": 3,
     "mchs": 2,
     "works": 1,
     "events": 0,
-    "news": 115,
+    "news": 114,
     "total": 120
   },
   "items": [
+    {
+      "id": "3a34ce6fbe5b",
+      "title": "Фицо заявил о потребности ЕС в контактах с Россией",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225654",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 13:41",
+      "parsed_at": "2026-12-28T13:41:25.866114"
+    },
+    {
+      "id": "9c1ee75e82d7",
+      "title": "На третий поток «Времени героев» записались более 30 тыс. участников СВО",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225659",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 13:41",
+      "parsed_at": "2026-12-28T13:41:25.866088"
+    },
+    {
+      "id": "eddb4467bd05",
+      "title": "Правительство намерено сократить срок оформления загранпаспортов детям до 14 лет",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225665",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 13:41",
+      "parsed_at": "2026-12-28T13:41:25.866051"
+    },
+    {
+      "id": "27226c4fc75d",
+      "title": "МИД Кубы заявил об отсутствии угрозы Вашингтону со стороны Гаваны",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225670",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 13:41",
+      "parsed_at": "2026-12-28T13:41:25.866032"
+    },
+    {
+      "id": "82dd24723efb",
+      "title": "Светлана Бардина — о сокращении площади элитных квартир в Москве",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225611",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "28.12 13:41",
+      "parsed_at": "2026-12-28T13:41:25.866012"
+    },
+    {
+      "id": "5f55ef73b675",
+      "title": "С молотка уйдет редкий Porsche 911 Turbo в стиле Ferrari Testarossa",
+      "desc": "",
+      "url": "https://www.autopilot.ru/doc/9225668",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 13:41",
+      "parsed_at": "2026-12-28T13:41:25.865993"
+    },
+    {
+      "id": "5495ed4c640f",
+      "title": "Владимир Осипов — о том, как менялась профессия спортивного комментатора",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225610",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 13:41",
+      "parsed_at": "2026-12-28T13:41:25.865956"
+    },
+    {
+      "id": "a6ce80a572fd",
+      "title": "Расписание рейсов аэропорта Ростова-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/aeroport-rostov-na-donu-raspisanie-reysov-onlayn-tablo-prileta-i-vyleta-samoletov",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "28.12 13:41",
+      "parsed_at": "2026-12-28T13:41:21.944355"
+    },
     {
       "id": "88f056251d28",
       "title": "Reuters: Иран не ответил на предложение США о прямых переговорах",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "24.12 23:24",
       "parsed_at": "2026-12-24T23:24:40.970298"
-    },
-    {
-      "id": "1570216a0bd0",
-      "title": "Морозы до минус 7 градусов прогнозируют в Москве после 5 января",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207716",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 23:24",
-      "parsed_at": "2026-12-24T23:24:40.970285"
-    },
-    {
-      "id": "b459ccf22372",
-      "title": "В Москве отмечен спад заболеваемости гриппом и ОРВИ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9207719",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 23:24",
-      "parsed_at": "2026-12-24T23:24:40.970274"
-    },
-    {
-      "id": "94495c8628fe",
-      "title": "Россельхознадзор выявил схему продажи крупного рогатого скота через «Авито»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208544",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 23:24",
-      "parsed_at": "2026-12-24T23:24:40.970261"
-    },
-    {
-      "id": "5f7ee777e032",
-      "title": "ВОЗ созвала группу экспертов из-за случаев заражения инфекцией MERS в Китае",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208543",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 23:24",
-      "parsed_at": "2026-12-24T23:24:40.970241"
-    },
-    {
-      "id": "b25acd87df3e",
-      "title": "ГлавнаяУстав предприятияО предприятии",
-      "desc": "",
-      "url": "https://tgnvoda.ru/avarii.php#1031c14edeef",
-      "source": "tgnvoda.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 23:24",
-      "parsed_at": "2026-12-24T23:24:40.759908"
-    },
-    {
-      "id": "182dbd0cbfa6",
-      "title": "культура в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/culture-in-taganrog",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 23:24",
-      "parsed_at": "2026-12-24T23:24:38.624402"
-    },
-    {
-      "id": "aea370a444ee",
-      "title": "происшествия в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/proishestvia-v-taganroge",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 23:24",
-      "parsed_at": "2026-12-24T23:24:38.624390"
-    },
-    {
-      "id": "2c7952f8718b",
-      "title": "Транспорт в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/transport-in-rostov",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "24.12 23:24",
-      "parsed_at": "2026-12-24T23:24:38.624214"
     }
   ]
 }
