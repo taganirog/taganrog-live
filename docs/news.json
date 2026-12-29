@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-29T14:54:52.323829",
+  "last_updated": "2026-12-29T22:30:06.901137",
   "stats": {
-    "zhkh": 2,
+    "zhkh": 3,
     "mchs": 2,
     "works": 0,
     "events": 0,
-    "news": 116,
+    "news": 115,
     "total": 120
   },
   "items": [
+    {
+      "id": "33f7eabd3a38",
+      "title": "У Google украли код двух моделей ИИ Gemini",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226811",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 22:29",
+      "parsed_at": "2026-12-29T22:29:38.325615"
+    },
+    {
+      "id": "c9e48a3f92db",
+      "title": "Коммунальные системы Дудинки перейдут под управление «Норникеля»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226812",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "29.12 22:29",
+      "parsed_at": "2026-12-29T22:29:38.325603"
+    },
+    {
+      "id": "08f5cbcf42e8",
+      "title": "ВСУ атаковали рейсовый автобус в Запорожской области",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226807",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 22:29",
+      "parsed_at": "2026-12-29T22:29:38.325593"
+    },
+    {
+      "id": "590d4d98ae2e",
+      "title": "Котюков: в Дудинке без отопления остаются 15 домов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226814",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 22:29",
+      "parsed_at": "2026-12-29T22:29:38.325580"
+    },
+    {
+      "id": "82e224a96858",
+      "title": "Три жителя ДНР пострадали при атаке БПЛА",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226808",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 22:29",
+      "parsed_at": "2026-12-29T22:29:38.325567"
+    },
+    {
+      "id": "e71e616d89f9",
+      "title": "В японской Итикаве планируют установить памятник макаке Панчу",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226817",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 22:29",
+      "parsed_at": "2026-12-29T22:29:38.325553"
+    },
+    {
+      "id": "e46fd4c9db5d",
+      "title": "Правительство РФ продлило разрешение «Герофармы» на выпуск аналога «Оземпика»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226819",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "29.12 22:29",
+      "parsed_at": "2026-12-29T22:29:38.325531"
+    },
     {
       "id": "4383af92e7c9",
       "title": "WP: при ударе США по Кубе разрушено и повреждено восемь зданий",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "26.12 02:47",
       "parsed_at": "2026-12-26T02:47:09.101984"
-    },
-    {
-      "id": "4f49f5c52022",
-      "title": "Российский хостинг-провайдер SpaceWeb сообщил о попытке взлома",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224488",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 22:59",
-      "parsed_at": "2026-12-25T22:59:53.154381"
-    },
-    {
-      "id": "c9e29024b8d5",
-      "title": "Путин поздравил Трампа с Рождеством",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224491",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 22:59",
-      "parsed_at": "2026-12-25T22:59:53.154370"
-    },
-    {
-      "id": "d19ac2dae833",
-      "title": "РПЦ причислила полководца Александра Суворова к лику святых",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224484",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 22:59",
-      "parsed_at": "2026-12-25T22:59:53.154358"
-    },
-    {
-      "id": "d2465ec6e7bc",
-      "title": "Акционеры «Роснефти» утвердили дивиденды за девять месяцев",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224490",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 22:59",
-      "parsed_at": "2026-12-25T22:59:53.154345"
-    },
-    {
-      "id": "b3dd0e2c3891",
-      "title": "Минцифры предложило сделать отечественный ИИ обязательным в четырех сферах",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224494",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 22:59",
-      "parsed_at": "2026-12-25T22:59:53.154334"
-    },
-    {
-      "id": "24cb7072f739",
-      "title": "В Кувейте заявили об атаке беспилотников с территории Ирака",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224493",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 22:59",
-      "parsed_at": "2026-12-25T22:59:53.154321"
-    },
-    {
-      "id": "d20dd234449c",
-      "title": "В Москве задержали разыскиваемого в Грузии криминального авторитета",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224495",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "25.12 22:59",
-      "parsed_at": "2026-12-25T22:59:53.154300"
     }
   ]
 }
