@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T22:30:06.901137",
+  "last_updated": "2026-12-30T03:55:27.953249",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
@@ -9,6 +9,94 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "0a79086d252c",
+      "title": "Алиханову разрешили войти в набсовет управляющей компании ФРП",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226836",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 03:54",
+      "parsed_at": "2026-12-30T03:54:59.565434"
+    },
+    {
+      "id": "17ed6bef97cb",
+      "title": "В США столкнулись два истребителя F-16",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226837",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 03:54",
+      "parsed_at": "2026-12-30T03:54:59.565422"
+    },
+    {
+      "id": "963133f0c6c9",
+      "title": "Бывший замминистра обороны может стать фигурантом еще одного расследования",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226810",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 03:54",
+      "parsed_at": "2026-12-30T03:54:59.565404"
+    },
+    {
+      "id": "ead6fcabccff",
+      "title": "Лавров назвал риторику Европы по Украине неконструктивной",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226841",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 03:54",
+      "parsed_at": "2026-12-30T03:54:59.565391"
+    },
+    {
+      "id": "8d51bef37160",
+      "title": "Хуситы заявили об ударе по объекту Saudi Aramco",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226842",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 03:54",
+      "parsed_at": "2026-12-30T03:54:59.565379"
+    },
+    {
+      "id": "f6d44946ebf9",
+      "title": "Ким Чен Ын пообещал поддерживать Россию в устранении причин конфликта на Украине",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226846",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 03:54",
+      "parsed_at": "2026-12-30T03:54:59.565365"
+    },
+    {
+      "id": "af6517d5c084",
+      "title": "В Ираке восьмерых россиян приговорили к пожизненному заключению",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226843",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 03:54",
+      "parsed_at": "2026-12-30T03:54:59.565342"
+    },
+    {
+      "id": "2f957a2a3529",
+      "title": "Повышение финансовой грамотности населения",
+      "desc": "",
+      "url": "https://tgnvoda.ru/avarii.php#64f7c422ec0d",
+      "source": "tgnvoda.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 03:54",
+      "parsed_at": "2026-12-30T03:54:58.851599"
+    },
     {
       "id": "33f7eabd3a38",
       "title": "У Google украли код двух моделей ИИ Gemini",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "26.12 07:00",
       "parsed_at": "2026-12-26T07:00:32.781040"
-    },
-    {
-      "id": "dce98576e8f7",
-      "title": "Над Ростовской областью сбили около 50 БПЛА за ночь",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224847",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 07:00",
-      "parsed_at": "2026-12-26T07:00:32.781018"
-    },
-    {
-      "id": "d35f66435ec7",
-      "title": "Хельсинки заявил об отсутствии у России намерений ударить ракетой по Финляндии",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224496",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 02:47",
-      "parsed_at": "2026-12-26T02:47:09.102054"
-    },
-    {
-      "id": "1e38a28ca316",
-      "title": "«Яндекс» выступил против навязывания суверенного ИИ в отраслях",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224497",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 02:47",
-      "parsed_at": "2026-12-26T02:47:09.102044"
-    },
-    {
-      "id": "f4d269d6e659",
-      "title": "Рождественское перемирие между Россией и Украиной закончилось",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224823",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 02:47",
-      "parsed_at": "2026-12-26T02:47:09.102034"
-    },
-    {
-      "id": "c950cc00082e",
-      "title": "Адвокат назвал дату вынесения приговора россиянину, которому грозит казнь на Бали",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224824",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 02:47",
-      "parsed_at": "2026-12-26T02:47:09.102025"
-    },
-    {
-      "id": "ed7f8909bf81",
-      "title": "Жительнице Рязанской области дали восемь лет за перевод «звезд» в Telegram",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224826",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 02:47",
-      "parsed_at": "2026-12-26T02:47:09.102013"
-    },
-    {
-      "id": "842ac7454270",
-      "title": "ВМС Ирана сообщили о подрыве двух танкеров в Ормузском проливе",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224827",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 02:47",
-      "parsed_at": "2026-12-26T02:47:09.102002"
-    },
-    {
-      "id": "bbca97d98960",
-      "title": "WSJ: Куба начала учения на случай возможного вторжения США",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224829",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 02:47",
-      "parsed_at": "2026-12-26T02:47:09.101984"
     }
   ]
 }
