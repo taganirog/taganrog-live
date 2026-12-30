@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-30T10:32:25.782082",
+  "last_updated": "2026-12-30T18:55:25.372916",
   "stats": {
-    "zhkh": 3,
+    "zhkh": 2,
     "mchs": 2,
     "works": 0,
     "events": 0,
-    "news": 115,
+    "news": 116,
     "total": 120
   },
   "items": [
+    {
+      "id": "3a964471a4b8",
+      "title": "Путин передал Трампу предложения президента Кубы по снижению напряженности",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227393",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 18:54",
+      "parsed_at": "2026-12-30T18:54:56.793646"
+    },
+    {
+      "id": "30d7e5daa177",
+      "title": "Топ-30 брендов алкоголя подорожали в РФ на 6,2% за год",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227377",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 18:54",
+      "parsed_at": "2026-12-30T18:54:56.793632"
+    },
+    {
+      "id": "9f3dfe648234",
+      "title": "Путин и Трамп договорились о новом раунде переговоров по Украине в январе",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227401",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 18:54",
+      "parsed_at": "2026-12-30T18:54:56.793619"
+    },
+    {
+      "id": "e7cfd0ce3c7c",
+      "title": "ДоброFON подвел итоги года на крыше БСА «Лужники»",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227384",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 18:54",
+      "parsed_at": "2026-12-30T18:54:56.793603"
+    },
+    {
+      "id": "8ef70c53ec21",
+      "title": "Спор о нужности локальных сортов российскому виноделию стал трендом года",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227237",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 18:54",
+      "parsed_at": "2026-12-30T18:54:56.793591"
+    },
+    {
+      "id": "c2dbca69ac98",
+      "title": "Карачаево-Черкесия запретит продажу вейпов с 1 марта 2027 года",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227405",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 18:54",
+      "parsed_at": "2026-12-30T18:54:56.793577"
+    },
+    {
+      "id": "d695752b2aa4",
+      "title": "Массовый способ производства игристых в России нашел применение в премиальном сегменте.",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227239",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 18:54",
+      "parsed_at": "2026-12-30T18:54:56.793554"
+    },
     {
       "id": "4f81204ac98e",
       "title": "Ким Чен Ын заявил о крупнейшем кризисе со времен Второй мировой войны",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "26.12 19:55",
       "parsed_at": "2026-12-26T19:55:26.925729"
-    },
-    {
-      "id": "3d67a1d7dc12",
-      "title": "В Дудинке после коммунальной аварии вернули тепло в социальные учреждения",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225034",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "26.12 19:55",
-      "parsed_at": "2026-12-26T19:55:26.925715"
-    },
-    {
-      "id": "c7b9cfd2b4ab",
-      "title": "В Казахстане опровергли передачу MERS-CoV в Китай через верблюдов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225037",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 19:55",
-      "parsed_at": "2026-12-26T19:55:26.925696"
-    },
-    {
-      "id": "44472bcbf621",
-      "title": "Соблюдают ли на Мальдивах запрет на празднование Рождества",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224948",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 14:10",
-      "parsed_at": "2026-12-26T14:10:39.471527"
-    },
-    {
-      "id": "fc300c100e51",
-      "title": "Россия предложила США взаимно снять ограничения на авиасообщение",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224954",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 14:10",
-      "parsed_at": "2026-12-26T14:10:39.471515"
-    },
-    {
-      "id": "cc354ac0b01a",
-      "title": "Задержан теневой финансист Сергей Магин",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224944",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 14:10",
-      "parsed_at": "2026-12-26T14:10:39.471502"
-    },
-    {
-      "id": "bfe6ca8e8d3f",
-      "title": "Telegraph узнала о планах Британии поднять золото с затонувшего корабля",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224963",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 14:10",
-      "parsed_at": "2026-12-26T14:10:39.471483"
-    },
-    {
-      "id": "867265d43f23",
-      "title": "Космические войска запустили с Плесецка ракету «Союз-2.1б»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224962",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 14:10",
-      "parsed_at": "2026-12-26T14:10:39.471471"
     }
   ]
 }
