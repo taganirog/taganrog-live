@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T03:55:27.953249",
+  "last_updated": "2026-12-30T10:32:25.782082",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "4f81204ac98e",
+      "title": "Ким Чен Ын заявил о крупнейшем кризисе со времен Второй мировой войны",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226912",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 10:31",
+      "parsed_at": "2026-12-30T10:31:56.241581"
+    },
+    {
+      "id": "cc7b9723c53d",
+      "title": "Краткий обзор основных законодательных изменений",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9224291",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 10:31",
+      "parsed_at": "2026-12-30T10:31:56.241570"
+    },
+    {
+      "id": "01c0d749e81a",
+      "title": "В Белгородской области при атаках ВСУ погиб человек, девять пострадали",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226968",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 10:31",
+      "parsed_at": "2026-12-30T10:31:56.241559"
+    },
+    {
+      "id": "6306a48b16d1",
+      "title": "МВД предупредило о новогодних схемах мошенничества",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226970",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 10:31",
+      "parsed_at": "2026-12-30T10:31:56.241548"
+    },
+    {
+      "id": "a717bd27f521",
+      "title": "Во Франции взломали сайты Нацсобрания и парламентских выборов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226974",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 10:31",
+      "parsed_at": "2026-12-30T10:31:56.241537"
+    },
+    {
+      "id": "f6c38d4dcaf0",
+      "title": "Расходы на карты продовольственного ритейла выросли на 34%",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9225828",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 10:31",
+      "parsed_at": "2026-12-30T10:31:56.241524"
+    },
+    {
+      "id": "f4bc4ac006c0",
+      "title": "Минобороны РФ ударило по электроподстанциям в Львовской и Киевской областях",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226976",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "30.12 10:31",
+      "parsed_at": "2026-12-30T10:31:56.241502"
+    },
     {
       "id": "0a79086d252c",
       "title": "Алиханову разрешили войти в набсовет управляющей компании ФРП",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "26.12 14:10",
       "parsed_at": "2026-12-26T14:10:39.471471"
-    },
-    {
-      "id": "7fd0d309db05",
-      "title": "115 лет назад родилась Луиз Буржуа",
-      "desc": "",
-      "url": "https://www.myweekend.ru/doc/9206303",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 14:10",
-      "parsed_at": "2026-12-26T14:10:39.471451"
-    },
-    {
-      "id": "3ff1371baa36",
-      "title": "Аракчи: Иран сейчас не ведет серьезные переговоры с США",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224835",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 07:00",
-      "parsed_at": "2026-12-26T07:00:32.781102"
-    },
-    {
-      "id": "7d80b86cfb38",
-      "title": "Француженка потребовала от банков €74 млн за дореволюционные российские займы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224839",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 07:00",
-      "parsed_at": "2026-12-26T07:00:32.781092"
-    },
-    {
-      "id": "7bbc0dea5b3b",
-      "title": "С криптобиржи Coinbase вывели более $80 млн из-за уязвимости",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224840",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 07:00",
-      "parsed_at": "2026-12-26T07:00:32.781080"
-    },
-    {
-      "id": "ce83b19b381c",
-      "title": "Reuters: китайские синтетические алмазы обрушили мировой рынок бриллиантов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224841",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 07:00",
-      "parsed_at": "2026-12-26T07:00:32.781063"
-    },
-    {
-      "id": "3b93384e69d2",
-      "title": "26 декабря 40 лет актеру Киту Харингтону",
-      "desc": "",
-      "url": "https://www.myweekend.ru/doc/9208423",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 07:00",
-      "parsed_at": "2026-12-26T07:00:32.781051"
-    },
-    {
-      "id": "ad85c1c65b7b",
-      "title": "К работам по ликвидации ЧС в Дудинке привлекли более 440 человек",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224844",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 07:00",
-      "parsed_at": "2026-12-26T07:00:32.781040"
     }
   ]
 }
