@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T18:55:25.372916",
+  "last_updated": "2026-12-31T00:46:39.829647",
   "stats": {
     "zhkh": 2,
     "mchs": 2,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "5d9708894570",
+      "title": "«Промомеду» разрешили выпуск препаратов от ВИЧ в обход западных патентов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227455",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 00:46",
+      "parsed_at": "2026-12-31T00:46:10.793216"
+    },
+    {
+      "id": "8837215af53e",
+      "title": "Россия и Украина договорились провести гуманитарную акцию в Алешках до Рождества",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227456",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 00:46",
+      "parsed_at": "2026-12-31T00:46:10.793205"
+    },
+    {
+      "id": "b4d097cd5656",
+      "title": "Маркетплейс объявил о сборе вещей и продуктов для пострадавших жителей",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227457",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 00:46",
+      "parsed_at": "2026-12-31T00:46:10.793193"
+    },
+    {
+      "id": "68e910219fe2",
+      "title": "Лантратова готовит обращение в ООН после атаки ВСУ на Льгов",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227461",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 00:46",
+      "parsed_at": "2026-12-31T00:46:10.793181"
+    },
+    {
+      "id": "ef8998a212b4",
+      "title": "Самолет с освобожденными российскими военнопленными сел в Подмосковье",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227462",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 00:46",
+      "parsed_at": "2026-12-31T00:46:10.793168"
+    },
+    {
+      "id": "8b40e834587e",
+      "title": "Между Россией и Украиной началось новогоднее перемирие",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227463",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 00:46",
+      "parsed_at": "2026-12-31T00:46:10.793155"
+    },
+    {
+      "id": "554de2351513",
+      "title": "Зюганов заявил о взломе аккаунта после поста об ограничениях на обмен валюты",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227464",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 00:46",
+      "parsed_at": "2026-12-31T00:46:10.793133"
+    },
     {
       "id": "3a964471a4b8",
       "title": "Путин передал Трампу предложения президента Кубы по снижению напряженности",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "26.12 23:35",
       "parsed_at": "2026-12-26T23:35:55.300144"
-    },
-    {
-      "id": "7861da887b82",
-      "title": "Котюков заявил о недостоверных отчетах УК по подаче тепла в Дудинке",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225046",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 23:35",
-      "parsed_at": "2026-12-26T23:35:55.300133"
-    },
-    {
-      "id": "226b25ff64ca",
-      "title": "Новое приложение «VK Видео» в App Store удалили меньше чем за сутки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225047",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 23:35",
-      "parsed_at": "2026-12-26T23:35:55.300116"
-    },
-    {
-      "id": "f7558553dc6e",
-      "title": "Мизулина предупредила о проверках полиции из-за мема о «расстреле» россиян",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225025",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 19:55",
-      "parsed_at": "2026-12-26T19:55:26.925785"
-    },
-    {
-      "id": "ca564785bc18",
-      "title": "Посол РФ заявил о приближении Нидерландов к статусу стороны конфликта на Украине",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225031",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 19:55",
-      "parsed_at": "2026-12-26T19:55:26.925768"
-    },
-    {
-      "id": "77d7c19ea61e",
-      "title": "В Эр-Рияде две женщины погибли при атаке хуситов",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225029",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 19:55",
-      "parsed_at": "2026-12-26T19:55:26.925754"
-    },
-    {
-      "id": "90aa1ffea72d",
-      "title": "Volga K50 назвали «лучшим кроссовером для путешествий»",
-      "desc": "",
-      "url": "https://www.autopilot.ru/doc/9225032",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 19:55",
-      "parsed_at": "2026-12-26T19:55:26.925742"
-    },
-    {
-      "id": "65228ccec2dc",
-      "title": "Южная Корея начала разработку собственных атомных подлодок",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225033",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 19:55",
-      "parsed_at": "2026-12-26T19:55:26.925729"
     }
   ]
 }
