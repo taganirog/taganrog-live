@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T00:46:39.829647",
+  "last_updated": "2026-12-31T05:05:42.516475",
   "stats": {
     "zhkh": 2,
     "mchs": 2,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "86dfdd7c473c",
+      "title": "Мишустин освободил от должности первого замминистра сельского хозяйства Фастову",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227469",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 05:05",
+      "parsed_at": "2026-12-31T05:05:14.109954"
+    },
+    {
+      "id": "c7c44b994735",
+      "title": "Более 30 тыс. человек остались без воды из-за прорыва трубы в Ростовской области",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227470",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": true,
+      "published_at": "31.12 05:05",
+      "parsed_at": "2026-12-31T05:05:14.109942"
+    },
+    {
+      "id": "4dc8397b4a9d",
+      "title": "В МИД РФ заявили о готовности рассмотреть предложения Европы по Украине",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227471",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 05:05",
+      "parsed_at": "2026-12-31T05:05:14.109929"
+    },
+    {
+      "id": "3726df1bcd44",
+      "title": "Идущая пешком из Москвы пара финишировала во Владивостоке на 347-й день пути",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227472",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 05:05",
+      "parsed_at": "2026-12-31T05:05:14.109916"
+    },
+    {
+      "id": "72fc92094d77",
+      "title": "Знаменитого российского хоккеиста дисквалифицировали перед обменом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227465",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 05:05",
+      "parsed_at": "2026-12-31T05:05:14.109903"
+    },
+    {
+      "id": "25051df55074",
+      "title": "Военный самолет врезался в терминал аэропорта в Эквадоре",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227473",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 05:05",
+      "parsed_at": "2026-12-31T05:05:14.109889"
+    },
+    {
+      "id": "07a7590fa337",
+      "title": "Пентагон «ждет деталей» о вывозе российских С-400 из Турции",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227476",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 05:05",
+      "parsed_at": "2026-12-31T05:05:14.109860"
+    },
     {
       "id": "5d9708894570",
       "title": "«Промомеду» разрешили выпуск препаратов от ВИЧ в обход западных патентов",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "27.12 03:16",
       "parsed_at": "2026-12-27T03:16:35.401944"
-    },
-    {
-      "id": "e2f319c2bce4",
-      "title": "Какие задачи индустрии благотворительности предстоит решать в 2027 год",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224416",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 03:16",
-      "parsed_at": "2026-12-27T03:16:35.401925"
-    },
-    {
-      "id": "a62c99eaf9d9",
-      "title": "Польские истребители сопроводили российский Ил-20 над Балтийским морем",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225054",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 03:16",
-      "parsed_at": "2026-12-27T03:16:35.401899"
-    },
-    {
-      "id": "4e13a17fb734",
-      "title": "Минобороны отчиталось об уничтожении 172 БПЛА над регионами за день",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225039",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 23:35",
-      "parsed_at": "2026-12-26T23:35:55.300188"
-    },
-    {
-      "id": "d6706b3f77ff",
-      "title": "Ирак перевел армию в режим повышенной готовности из-за угроз проиранской группировки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225041",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 23:35",
-      "parsed_at": "2026-12-26T23:35:55.300175"
-    },
-    {
-      "id": "732dfe4a7df0",
-      "title": "МИД Судана назвал атаку мятежников с территории Эфиопии объявлением войны",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225042",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 23:35",
-      "parsed_at": "2026-12-26T23:35:55.300165"
-    },
-    {
-      "id": "ed03619b3df9",
-      "title": "В Петербурге задержали троих подростков по делу об убийстве мужчины битами",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225043",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 23:35",
-      "parsed_at": "2026-12-26T23:35:55.300155"
-    },
-    {
-      "id": "3f5b05893ad8",
-      "title": "При атаке беспилотника на автобус в Запорожской области погибли три человека",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225044",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "26.12 23:35",
-      "parsed_at": "2026-12-26T23:35:55.300144"
     }
   ]
 }
