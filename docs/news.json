@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-31T12:41:33.523148",
+  "last_updated": "2026-12-31T20:40:02.842504",
   "stats": {
-    "zhkh": 2,
-    "mchs": 2,
+    "zhkh": 3,
+    "mchs": 1,
     "works": 1,
     "events": 0,
     "news": 115,
     "total": 120
   },
   "items": [
+    {
+      "id": "79271d7a210f",
+      "title": "Котюков записал новогоднее обращение из заполярной Дудинки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227662",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 20:39",
+      "parsed_at": "2026-12-31T20:39:34.054701"
+    },
+    {
+      "id": "3edc0eb626e6",
+      "title": "Аравийская коалиция обнаружила 26 мин в Красном море",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227664",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 20:39",
+      "parsed_at": "2026-12-31T20:39:34.054690"
+    },
+    {
+      "id": "2dba95d1cf26",
+      "title": "Специальный корреспондент “‌Ъ‌” Андрей Колесников поздравляет читателей с наступающим Новым годом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227656",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 20:39",
+      "parsed_at": "2026-12-31T20:39:34.054679"
+    },
+    {
+      "id": "124d2b2bd38b",
+      "title": "Путин разрешил «Газпрому» сделки с «дочками» без участия недружественных стран",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227666",
+      "source": "kommersant.ru",
+      "category": "zhkh",
+      "is_urgent": false,
+      "published_at": "31.12 20:39",
+      "parsed_at": "2026-12-31T20:39:34.054666"
+    },
+    {
+      "id": "e714b1843f60",
+      "title": "Путин разрешил сотрудникам Центробанка работать за рубежом",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227669",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 20:39",
+      "parsed_at": "2026-12-31T20:39:34.054655"
+    },
+    {
+      "id": "c503697100a6",
+      "title": "Путин созвонился с Котюковым и Файзуллиным для обсуждения ситуации в Дудинке",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227670",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 20:39",
+      "parsed_at": "2026-12-31T20:39:34.054639"
+    },
+    {
+      "id": "02c5fbc8a202",
+      "title": "“Ъ” поздравляет вас с Новым годом!",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227347",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 20:39",
+      "parsed_at": "2026-12-31T20:39:34.054618"
+    },
     {
       "id": "4dfd2efbd060",
       "title": "Правильная организация труда может снизить физическую нагрузку",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "27.12 16:46",
       "parsed_at": "2026-12-27T16:46:20.488014"
-    },
-    {
-      "id": "62f226f01e6c",
-      "title": "Достижения Татьяны Тарасовой",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225183",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 16:46",
-      "parsed_at": "2026-12-27T16:46:20.487983"
-    },
-    {
-      "id": "5ebc7cabc5ee",
-      "title": "Погода в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/pogoda-v-taganroge",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "27.12 16:46",
-      "parsed_at": "2026-12-27T16:46:16.612856"
-    },
-    {
-      "id": "e78d063239fa",
-      "title": "Правительство РФ разрешило «Промомеду» выпускать аналог «Оземпика»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225069",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 09:13",
-      "parsed_at": "2026-12-27T09:13:15.341749"
-    },
-    {
-      "id": "bf7d37cebe15",
-      "title": "Чемезов: авиакомпании уже скоро получат импортозамещенные МС-21 и SJ-100",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225070",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 09:13",
-      "parsed_at": "2026-12-27T09:13:15.341734"
-    },
-    {
-      "id": "52bd5c77f977",
-      "title": "При ударах БПЛА по Новороссийску загорелась крыша детского сада",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225072",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 09:13",
-      "parsed_at": "2026-12-27T09:13:15.341718"
-    },
-    {
-      "id": "22c1fa4bef9a",
-      "title": "Росавиация отменила ограничения в аэропорту Перми",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225074",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 09:13",
-      "parsed_at": "2026-12-27T09:13:15.341702"
-    },
-    {
-      "id": "b27a7b7ac798",
-      "title": "С начала суток воздушная тревога затронула 15 регионов России",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225075",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 09:13",
-      "parsed_at": "2026-12-27T09:13:15.341687"
     }
   ]
 }
