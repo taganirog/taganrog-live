@@ -1,14 +1,91 @@
 {
-  "last_updated": "2026-12-31T05:05:42.516475",
+  "last_updated": "2026-12-31T12:41:33.523148",
   "stats": {
     "zhkh": 2,
     "mchs": 2,
-    "works": 0,
+    "works": 1,
     "events": 0,
-    "news": 116,
+    "news": 115,
     "total": 120
   },
   "items": [
+    {
+      "id": "4dfd2efbd060",
+      "title": "Правильная организация труда может снизить физическую нагрузку",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9226620",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 12:41",
+      "parsed_at": "2026-12-31T12:41:05.307198"
+    },
+    {
+      "id": "ce107e903188",
+      "title": "Трамп запретил ввоз в США автомобилей из России и Китая",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227550",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 12:41",
+      "parsed_at": "2026-12-31T12:41:05.307182"
+    },
+    {
+      "id": "eee13a233235",
+      "title": "В Красноярском крае 11 туристов застряли в пещере после обвала",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227554",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 12:41",
+      "parsed_at": "2026-12-31T12:41:05.307166"
+    },
+    {
+      "id": "56d454d37066",
+      "title": "Глава Кашмира сообщил о возможной гибели около 60 человек под лавиной",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227557",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 12:41",
+      "parsed_at": "2026-12-31T12:41:05.307150"
+    },
+    {
+      "id": "7871729fdedc",
+      "title": "Что может грозить за новогоднее украшение автомобиля",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227551",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 12:41",
+      "parsed_at": "2026-12-31T12:41:05.307134"
+    },
+    {
+      "id": "7fc29af19fe1",
+      "title": "Сторонники «Хезболлы» перекрыли дороги у Центробанка в Бейруте",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227559",
+      "source": "kommersant.ru",
+      "category": "works",
+      "is_urgent": false,
+      "published_at": "31.12 12:41",
+      "parsed_at": "2026-12-31T12:41:05.307117"
+    },
+    {
+      "id": "d61090cb0f5d",
+      "title": "Россия и Украина планируют новую доставку гумпомощи в Алешки",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227564",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "31.12 12:41",
+      "parsed_at": "2026-12-31T12:41:05.307091"
+    },
     {
       "id": "86dfdd7c473c",
       "title": "Мишустин освободил от должности первого замминистра сельского хозяйства Фастову",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "27.12 09:13",
       "parsed_at": "2026-12-27T09:13:15.341687"
-    },
-    {
-      "id": "44d87c5c2bde",
-      "title": "Россиян предупредили об опасности виртуальных поздравлений от Деда Мороза",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225076",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 09:13",
-      "parsed_at": "2026-12-27T09:13:15.341669"
-    },
-    {
-      "id": "47fbf02bdbe0",
-      "title": "Минобороны отчиталось об ударах по заводу «Супер» и сухогрузу в Черном море",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225077",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 09:13",
-      "parsed_at": "2026-12-27T09:13:15.341638"
-    },
-    {
-      "id": "5d31757d0a04",
-      "title": "Путин призвал спасателей работать на упреждение после аварии в Дудинке",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225049",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 03:16",
-      "parsed_at": "2026-12-27T03:16:35.402009"
-    },
-    {
-      "id": "a8c3677993ea",
-      "title": "Московские аэропорты приостанавливали работу",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225050",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 03:16",
-      "parsed_at": "2026-12-27T03:16:35.401992"
-    },
-    {
-      "id": "1589a9b29177",
-      "title": "Власти Польши заявили о падении российского беспилотника на территории страны",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225051",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 03:16",
-      "parsed_at": "2026-12-27T03:16:35.401977"
-    },
-    {
-      "id": "816ad97c3a35",
-      "title": "При беспорядках в Тель-Авиве пострадали как минимум 67 человек",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225052",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 03:16",
-      "parsed_at": "2026-12-27T03:16:35.401961"
-    },
-    {
-      "id": "bdefb3d8300a",
-      "title": "В МИД РФ рассказали о попытках Украины ограничить права России в МАГАТЭ",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225053",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 03:16",
-      "parsed_at": "2026-12-27T03:16:35.401944"
     }
   ]
 }
