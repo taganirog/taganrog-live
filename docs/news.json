@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T02:01:13.788212",
+  "last_updated": "2027-01-01T06:39:13.619435",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
@@ -9,6 +9,17 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "847751afb0b5",
+      "title": "Weekend о самом главным — в 2026-м и на все времена",
+      "desc": "",
+      "url": "https://www.myweekend.ru/doc/9226833",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 06:38",
+      "parsed_at": "2027-01-01T06:38:44.863949"
+    },
     {
       "id": "772533b3bc2a",
       "title": "90 лет Юлию Киму — и его Ким-танго",
@@ -1317,17 +1328,6 @@
       "is_urgent": false,
       "published_at": "27.12 16:46",
       "parsed_at": "2026-12-27T16:46:20.488071"
-    },
-    {
-      "id": "a9b598e12f2a",
-      "title": "Губернатор Брянской области рассказал о последствиях ракетного удара по Карачеву",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225193",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 16:46",
-      "parsed_at": "2026-12-27T16:46:20.488054"
     }
   ]
 }
