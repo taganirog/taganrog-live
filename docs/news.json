@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T06:39:13.619435",
+  "last_updated": "2027-01-01T15:01:40.821327",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
@@ -9,6 +9,83 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "115ee1dbaac5",
+      "title": "Часть пригорода Владивостока обесточена из-за аварии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227754",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 15:01",
+      "parsed_at": "2027-01-01T15:01:12.404082"
+    },
+    {
+      "id": "acec32a933c2",
+      "title": "Фильмы «Дракула» и «Франкенштейн» перешли в общественное достояние в США",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227762",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 15:01",
+      "parsed_at": "2027-01-01T15:01:12.404064"
+    },
+    {
+      "id": "9b4081c65c58",
+      "title": "Обзор иностранной прессы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227757",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 15:01",
+      "parsed_at": "2027-01-01T15:01:12.404045"
+    },
+    {
+      "id": "cdebe036a30e",
+      "title": "В ЕС увидели угрозу в учениях Китая близ Тайваня",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227766",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 15:01",
+      "parsed_at": "2027-01-01T15:01:12.404026"
+    },
+    {
+      "id": "707481147d1e",
+      "title": "Йемен сообщил о гибели 11 человек при атаке со стороны Саудовской Аравии",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227774",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 15:01",
+      "parsed_at": "2027-01-01T15:01:12.404008"
+    },
+    {
+      "id": "5e90063d784b",
+      "title": "Тест Weekend: разбираетесь ли вы в русской кухне?",
+      "desc": "",
+      "url": "https://www.myweekend.ru/doc/9208409",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 15:01",
+      "parsed_at": "2027-01-01T15:01:12.403986"
+    },
+    {
+      "id": "e2c5d0429bfe",
+      "title": "Председатель совета Фонда развития и поддержки клуба «Валдай» Андрей Быстрицкий о новом элементе в противостоянии Запада и России",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9220250",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 15:01",
+      "parsed_at": "2027-01-01T15:01:12.403957"
+    },
     {
       "id": "847751afb0b5",
       "title": "Weekend о самом главным — в 2026-м и на все времена",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "27.12 21:39",
       "parsed_at": "2026-12-27T21:39:51.447251"
-    },
-    {
-      "id": "a17f6c2a3ace",
-      "title": "Умерла Татьяна Тарасова",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225227",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 21:39",
-      "parsed_at": "2026-12-27T21:39:51.447233"
-    },
-    {
-      "id": "b3b393ae106a",
-      "title": "Трамп запретит мигрантам из Сомали выводить американские пособия из страны",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225282",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 21:39",
-      "parsed_at": "2026-12-27T21:39:51.447214"
-    },
-    {
-      "id": "d0a47796ea9c",
-      "title": "РКН не увидел нарушений в сцене о депортации крымских татар в сериале «Сталин»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225283",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 21:39",
-      "parsed_at": "2026-12-27T21:39:51.447187"
-    },
-    {
-      "id": "71ba29294f6c",
-      "title": "Транспорт в Таганроге",
-      "desc": "",
-      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 21:39",
-      "parsed_at": "2026-12-27T21:39:47.322086"
-    },
-    {
-      "id": "1e7b00bfce3d",
-      "title": "Минцифры получило доступ к закрытым данным ФНС о налогоплательщиках",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225180",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 16:46",
-      "parsed_at": "2026-12-27T16:46:20.488105"
-    },
-    {
-      "id": "b28b7543908f",
-      "title": "Канцлер Австрии призвал готовиться к возможной войне ЕС с Россией",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225186",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 16:46",
-      "parsed_at": "2026-12-27T16:46:20.488088"
-    },
-    {
-      "id": "af97679ed592",
-      "title": "Как введение «утильсбора на смартфоны» изменит рынок электроники",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225185",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 16:46",
-      "parsed_at": "2026-12-27T16:46:20.488071"
     }
   ]
 }
