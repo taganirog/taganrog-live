@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T15:01:40.821327",
+  "last_updated": "2027-01-01T23:13:13.967377",
   "stats": {
     "zhkh": 3,
     "mchs": 2,
@@ -9,6 +9,94 @@
     "total": 120
   },
   "items": [
+    {
+      "id": "ceaa95c468f3",
+      "title": "Reuters: Куба больше года проводила испытания подводных БПЛА",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227838",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 23:12",
+      "parsed_at": "2027-01-01T23:12:45.796450"
+    },
+    {
+      "id": "a28ff0b3bc7a",
+      "title": "Финляндия присоединилась к системе воздушного наблюдения НАТО",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227840",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 23:12",
+      "parsed_at": "2027-01-01T23:12:45.796436"
+    },
+    {
+      "id": "fef16a7c7d11",
+      "title": "Лидер венесуэльской оппозиции призвала к протестам с требованием провести выборы",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227842",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 23:12",
+      "parsed_at": "2027-01-01T23:12:45.796423"
+    },
+    {
+      "id": "dba5809679a3",
+      "title": "Великобритания отозвала сотрудников посольства из Ирана",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227843",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 23:12",
+      "parsed_at": "2027-01-01T23:12:45.796408"
+    },
+    {
+      "id": "274ff5dbf40f",
+      "title": "Число погибших при сходе лавин на севере Индии достигло 72",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227844",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 23:12",
+      "parsed_at": "2027-01-01T23:12:45.796394"
+    },
+    {
+      "id": "c091bd7982d7",
+      "title": "Хакеры взломали внутреннюю платформу партии Мерца и призвали к его отставке",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227845",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 23:12",
+      "parsed_at": "2027-01-01T23:12:45.796378"
+    },
+    {
+      "id": "eb87ea4787d2",
+      "title": "Более 1 тыс. иностранцев оказались в полиции по итогам рейда в центре Петербурга",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227846",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 23:12",
+      "parsed_at": "2027-01-01T23:12:45.796351"
+    },
+    {
+      "id": "71ba29294f6c",
+      "title": "Транспорт в Таганроге",
+      "desc": "",
+      "url": "https://mytaganrog.com/taganrog_news/transport-in-taganrog",
+      "source": "mytaganrog.com",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "01.01 23:12",
+      "parsed_at": "2027-01-01T23:12:42.302575"
+    },
     {
       "id": "115ee1dbaac5",
       "title": "Часть пригорода Владивостока обесточена из-за аварии",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "28.12 01:44",
       "parsed_at": "2026-12-28T01:44:11.589514"
-    },
-    {
-      "id": "6e0a832aab2e",
-      "title": "Средний балл поступивших на платные места увеличился благодаря госрегулированию",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208493",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 01:44",
-      "parsed_at": "2026-12-28T01:44:11.589504"
-    },
-    {
-      "id": "bd2413874329",
-      "title": "РНПК в аварийном порядке увеличила тарифы",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224191",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 01:44",
-      "parsed_at": "2026-12-28T01:44:11.589492"
-    },
-    {
-      "id": "6062bbaad8cd",
-      "title": "Поздравление от полпреда президента в СКФО Юрия Чайки",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9224481",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 01:44",
-      "parsed_at": "2026-12-28T01:44:11.589481"
-    },
-    {
-      "id": "61fa4ee02074",
-      "title": "Сторонников экс-премьера Бангладеш заподозрили в нападениях на полицию по всей стране",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225320",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 01:44",
-      "parsed_at": "2026-12-28T01:44:11.589461"
-    },
-    {
-      "id": "6fdd2e7afcce",
-      "title": "ЦСКА в гостях крупно обыграл УНИКС",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225224",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 21:39",
-      "parsed_at": "2026-12-27T21:39:51.447307"
-    },
-    {
-      "id": "7951b0e5fe80",
-      "title": "Путин выразил соболезнования семье Татьяны Тарасовой",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225228",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 21:39",
-      "parsed_at": "2026-12-27T21:39:51.447285"
-    },
-    {
-      "id": "0e89c28b75c3",
-      "title": "МВД Латвии предложило запретить детям двойное гражданство с Россией и Белоруссией",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225232",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 21:39",
-      "parsed_at": "2026-12-27T21:39:51.447268"
-    },
-    {
-      "id": "dd6df4ee3186",
-      "title": "Песков назвал шутку о «расстреле с 1 января» проявлением самоиронии россиян",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225235",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "27.12 21:39",
-      "parsed_at": "2026-12-27T21:39:51.447251"
     }
   ]
 }
