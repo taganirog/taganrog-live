@@ -1,14 +1,91 @@
 {
-  "last_updated": "2027-01-01T23:13:13.967377",
+  "last_updated": "2027-01-02T04:24:33.961988",
   "stats": {
     "zhkh": 3,
-    "mchs": 2,
+    "mchs": 1,
     "works": 1,
     "events": 0,
-    "news": 114,
+    "news": 115,
     "total": 120
   },
   "items": [
+    {
+      "id": "27cde5bd2ca9",
+      "title": "Axios: Израиль совершил покушение на верховного лидера Ирана Моджтабу Хаменеи",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227853",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 04:24",
+      "parsed_at": "2027-01-02T04:24:03.616963"
+    },
+    {
+      "id": "0c0459cab58c",
+      "title": "Израиль и США объявили о начале операции «Истинный союз» против Ирана",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227854",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 04:24",
+      "parsed_at": "2027-01-02T04:24:03.616945"
+    },
+    {
+      "id": "9585d6533554",
+      "title": "Трамп прокомментировал возобновление ударов по Ирану",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227855",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 04:24",
+      "parsed_at": "2027-01-02T04:24:03.616927"
+    },
+    {
+      "id": "7ac4a5141569",
+      "title": "Саудовская Аравия призвала возобновить посреднические усилия по Ирану",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227858",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 04:24",
+      "parsed_at": "2027-01-02T04:24:03.616909"
+    },
+    {
+      "id": "8c512637023c",
+      "title": "«Истинный альянс»: что известно о новой операции США и Израиля против Ирана",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227857",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 04:24",
+      "parsed_at": "2027-01-02T04:24:03.616890"
+    },
+    {
+      "id": "0bcbbc85ea2e",
+      "title": "Демократы намерены добиться прекращения войны с Ираном и импичмента Трампа",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227859",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 04:24",
+      "parsed_at": "2027-01-02T04:24:03.616868"
+    },
+    {
+      "id": "704ded66923c",
+      "title": "В аэорорту Внуково ввели ограничения на полеты",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227860",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 04:24",
+      "parsed_at": "2027-01-02T04:24:03.616838"
+    },
     {
       "id": "ceaa95c468f3",
       "title": "Reuters: Куба больше года проводила испытания подводных БПЛА",
@@ -1251,83 +1328,6 @@
       "is_urgent": false,
       "published_at": "28.12 05:34",
       "parsed_at": "2026-12-28T05:34:11.775142"
-    },
-    {
-      "id": "3ec31ab1722a",
-      "title": "Ученые призвали OpenAI и Anthropic объяснить решения задач тысячелетия",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225337",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 05:34",
-      "parsed_at": "2026-12-28T05:34:11.775129"
-    },
-    {
-      "id": "3e33825aa229",
-      "title": "В Краснодаре включили сирены из-за атаки БПЛА",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225339",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 05:34",
-      "parsed_at": "2026-12-28T05:34:11.775114"
-    },
-    {
-      "id": "f07a08c06e46",
-      "title": "Трамп: США и Иран продолжают вести переговоры через посредников",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225330",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 05:34",
-      "parsed_at": "2026-12-28T05:34:11.775090"
-    },
-    {
-      "id": "30e0fde45105",
-      "title": "Погода в Ростове-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
-      "source": "mytaganrog.com",
-      "category": "mchs",
-      "is_urgent": false,
-      "published_at": "28.12 05:34",
-      "parsed_at": "2026-12-28T05:34:07.707945"
-    },
-    {
-      "id": "7fc430874cce",
-      "title": "Поздравление от министра внутренних дел РФ Владимира Колокольцева",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208367",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 01:44",
-      "parsed_at": "2026-12-28T01:44:11.589535"
-    },
-    {
-      "id": "2609a81ade70",
-      "title": "Борьба с VPN в России вышла на новый уровень",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208451",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 01:44",
-      "parsed_at": "2026-12-28T01:44:11.589524"
-    },
-    {
-      "id": "368b468a4c6a",
-      "title": "В России создают Объединенную микроэлектронную компанию",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9208452",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 01:44",
-      "parsed_at": "2026-12-28T01:44:11.589514"
     }
   ]
 }
