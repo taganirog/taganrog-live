@@ -1,14 +1,102 @@
 {
-  "last_updated": "2027-01-02T04:24:33.961988",
+  "last_updated": "2027-01-02T11:00:12.567907",
   "stats": {
-    "zhkh": 3,
-    "mchs": 1,
+    "zhkh": 2,
+    "mchs": 2,
     "works": 1,
     "events": 0,
     "news": 115,
     "total": 120
   },
   "items": [
+    {
+      "id": "73dd1c8363de",
+      "title": "Силы ПВО за ночь сбили над Россией 91 БПЛА",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227882",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 10:59",
+      "parsed_at": "2027-01-02T10:59:44.194414"
+    },
+    {
+      "id": "a4a911d99617",
+      "title": "При падении обломков на здание в Дубае погиб один человек",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227879",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 10:59",
+      "parsed_at": "2027-01-02T10:59:44.194397"
+    },
+    {
+      "id": "8749424d2382",
+      "title": "В Германии заявили об отказе 11 сборных играть с россиянами на ЧМ по хоккею",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227886",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 10:59",
+      "parsed_at": "2027-01-02T10:59:44.194380"
+    },
+    {
+      "id": "83ee974e90b2",
+      "title": "С кем и о чем Weekend говорил в 2026-м",
+      "desc": "",
+      "url": "https://www.myweekend.ru/doc/9226845",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 10:59",
+      "parsed_at": "2027-01-02T10:59:44.194361"
+    },
+    {
+      "id": "73ecacf2d6d4",
+      "title": "Вышла книга об истории дома Gucci «Жизнь форм: Новая философия моды»",
+      "desc": "",
+      "url": "https://www.myweekend.ru/doc/9204699",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 10:59",
+      "parsed_at": "2027-01-02T10:59:44.194343"
+    },
+    {
+      "id": "90c1f5f18c3c",
+      "title": "Часть Курской области осталась без воды из-за атак ВСУ",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227905",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": true,
+      "published_at": "02.01 10:59",
+      "parsed_at": "2027-01-02T10:59:44.194321"
+    },
+    {
+      "id": "c793c0e4b6ae",
+      "title": "США и Израиль возобновили удары по Ирану. Онлайн-трансляция",
+      "desc": "",
+      "url": "https://www.kommersant.ru/doc/9227856",
+      "source": "kommersant.ru",
+      "category": "news",
+      "is_urgent": false,
+      "published_at": "02.01 10:59",
+      "parsed_at": "2027-01-02T10:59:44.194285"
+    },
+    {
+      "id": "30e0fde45105",
+      "title": "Погода в Ростове-на-Дону",
+      "desc": "",
+      "url": "https://mytaganrog.com/novosti-rostova/pogoda-v-rostove-na-donu",
+      "source": "mytaganrog.com",
+      "category": "mchs",
+      "is_urgent": false,
+      "published_at": "02.01 10:59",
+      "parsed_at": "2027-01-02T10:59:39.731176"
+    },
     {
       "id": "27cde5bd2ca9",
       "title": "Axios: Израиль совершил покушение на верховного лидера Ирана Моджтабу Хаменеи",
@@ -1240,94 +1328,6 @@
       "is_urgent": false,
       "published_at": "28.12 13:41",
       "parsed_at": "2026-12-28T13:41:25.866032"
-    },
-    {
-      "id": "82dd24723efb",
-      "title": "Светлана Бардина — о сокращении площади элитных квартир в Москве",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225611",
-      "source": "kommersant.ru",
-      "category": "zhkh",
-      "is_urgent": false,
-      "published_at": "28.12 13:41",
-      "parsed_at": "2026-12-28T13:41:25.866012"
-    },
-    {
-      "id": "5f55ef73b675",
-      "title": "С молотка уйдет редкий Porsche 911 Turbo в стиле Ferrari Testarossa",
-      "desc": "",
-      "url": "https://www.autopilot.ru/doc/9225668",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 13:41",
-      "parsed_at": "2026-12-28T13:41:25.865993"
-    },
-    {
-      "id": "5495ed4c640f",
-      "title": "Владимир Осипов — о том, как менялась профессия спортивного комментатора",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225610",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 13:41",
-      "parsed_at": "2026-12-28T13:41:25.865956"
-    },
-    {
-      "id": "a6ce80a572fd",
-      "title": "Расписание рейсов аэропорта Ростова-на-Дону",
-      "desc": "",
-      "url": "https://mytaganrog.com/novosti-rostova/aeroport-rostov-na-donu-raspisanie-reysov-onlayn-tablo-prileta-i-vyleta-samoletov",
-      "source": "mytaganrog.com",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 13:41",
-      "parsed_at": "2026-12-28T13:41:21.944355"
-    },
-    {
-      "id": "88f056251d28",
-      "title": "Reuters: Иран не ответил на предложение США о прямых переговорах",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225324",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 05:34",
-      "parsed_at": "2026-12-28T05:34:11.775187"
-    },
-    {
-      "id": "22f47b7a0373",
-      "title": "Трамп заявил о шансе «освободить Кубу»",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225335",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 05:34",
-      "parsed_at": "2026-12-28T05:34:11.775172"
-    },
-    {
-      "id": "b5e5d479f7e8",
-      "title": "Беспилотники ударили по промзоне Невинномысска",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225336",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 05:34",
-      "parsed_at": "2026-12-28T05:34:11.775154"
-    },
-    {
-      "id": "f30f2583917c",
-      "title": "Сын «крабового короля» Кана заочно приговорен к 12 годам колонии",
-      "desc": "",
-      "url": "https://www.kommersant.ru/doc/9225338",
-      "source": "kommersant.ru",
-      "category": "news",
-      "is_urgent": false,
-      "published_at": "28.12 05:34",
-      "parsed_at": "2026-12-28T05:34:11.775142"
     }
   ]
 }
